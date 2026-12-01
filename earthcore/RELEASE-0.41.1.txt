@@ -1,0 +1,15 @@
+ANONHUB 0.41.1 - NIGHT VISION AND MOVEMENT RANGE
+
+Fullbright now raises ambient light, sets daytime lighting, disables shadows,
+reduces fog/atmosphere haze and temporarily disables darkening color correction
+effects under Lighting and CurrentCamera. Optional green night-vision tint.
+Intensity remains adjustable. Captured lighting/effect properties are restored
+when disabled, stopped or unloaded; the temporary effect is removed.
+
+WalkSpeed range: 8-1000. Fly speed range: 5-1000. Existing starting values remain
+unchanged; enter 400 or 1000 in Movement settings and enable the desired control.
+Game/server movement correction can still limit actual movement.
+
+Validation: night-vision activation/restoration, effect cleanup, PT/EN controls,
+1000 acceptance and upper bound clamping, Luau compilation and protected build
+equivalence. No live Roblox/Delta validation.
