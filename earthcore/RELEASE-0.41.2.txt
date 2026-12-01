@@ -1,0 +1,13 @@
+ANONHUB 0.41.2 - MELEE SPEED RANGE
+
+Requested melee speed is adjustable from 100% to 1000% under Combat.
+Enable Custom melee speed to apply the local AttackSpeed multiplier. Original
+values are restored on disable, tool switch, death or unload. Server cooldowns
+and damage validation remain authoritative; 1000% is not a guaranteed hit rate.
+
+Critical chance adjustment is NOT implemented. Captured ClassCatalog/ClassResolver
+data contains CriticalMeleeChance, CriticalGunChance and TurretCriticalChance
+passives, but no verified client command for changing authoritative critical odds.
+
+Validation: bounds tests, PT/EN advanced controls, Luau compilation, protected
+output equivalence. Not tested live in Roblox/Delta. Same authenticated loader.
