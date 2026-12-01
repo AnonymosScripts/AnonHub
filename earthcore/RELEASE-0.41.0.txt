@@ -1,0 +1,47 @@
+ANONHUB 0.41.0 - SHOPPING, OBJECTIVES AND EXPEDITION AUTOMATION
+
+SHOP
+Saved shopping list (item type/count), saved custom watch terms, ammunition-only
+purchase and Auto Buy for matching nearby stock (default terms Revive, Phoenix,
+Kings). Controls start disabled. Uses the captured BuyPart.Register.ClickDetector
+and checks ShopItem removal before reporting purchase confirmation. Unconfirmed
+purchases pause Auto Buy instead of retrying blindly. Session spending reservation
+uses estimated item Cost values; the native register determines the final price.
+No Robux purchase API is called. Fast staging reduces waits but preserves serial
+drag ownership and capacity checks. Instant simultaneous placement is not provided.
+Existing items must be cleared from the checkout area before another batch.
+
+MINING AND OBJECTIVES
+Mining waits for the actual equipped pickaxe and tests native GetOreTargets from
+multiple approach directions before swinging. Reports failure if the ore survives.
+Retains Mineshaft/outdoor scope isolation and restoration to the appropriate place.
+Daily/class automation dispatches nearby MineCoal, MineDiamond, MineRuby, MineOres,
+MineGems, EnemyKills, GoblinKills, GunKills, RifleKills, MeleeKills and OpenChest.
+Distance and other special objectives remain manual. Notifications reflect observed
+quest progress. Outdoor chest runs attempt native pickup, return to the drill and
+unload the entire carry inventory if they collected loot. Dig spots still require
+their native game conditions; no buried reward or puzzle bypass is assumed.
+
+DUNGEON
+Optional room combat against identified Dungeon NPCs using available melee weapons,
+with a per-target timeout. Identified boss corpses may be collected; other corpses
+remain excluded. This does not solve unknown puzzles, unloaded rooms or boss
+mechanics automatically. Inventory mode checks capacity, exits, unloads the entire
+carry inventory, re-enters and resumes. Final unloading leaves the player at the
+drill. Native portal locks and authoritative pickup/deposit responses still apply.
+
+PRESENTATION AND CONTROLS
+User-facing error messages replace script trace fragments in the edited modules.
+Notifications for shopping, confirmed quest progress and completed collection.
+Infested ore highlighting when replicated identification is available; optional
+distance labels. Melee rate request adjustable 100-300%, including 200%, with
+original AttackSpeed restored when disabled. Quick interaction removes the local
+hold duration and restores it on disable/hide/unload. Neither feature removes
+server-enforced attack or interaction restrictions.
+
+VALIDATION
+Luau compilation; PT/EN initialization and cancellation; supported quest dispatch;
+shopping defaults, unavailable shop purchase guards; mining scope, logistics,
+portal, medkit, World 1/2 regression suites; protected-output equivalence.
+No live Roblox/Delta test was available. End-to-end purchases, mining damage,
+NPC fights, boss corpse identification and physics still need in-game validation.
