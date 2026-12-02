@@ -1,0 +1,45 @@
+ANONHUB 0.42.0 — ENDLESS FORGE, INITIAL INTEGRATION
+
+Universe 10771858221. Lobby 134300430579862. Match 106591831833975.
+Uses the existing authenticated loader, Panda access, language selection,
+profile, game catalog, artwork/reflection, skip animation, responsive layout,
+floating button and theme settings. Automation starts disabled.
+
+Implemented:
+- Auto forge while the observed native Strike control is visible/active.
+- Fixed configurable sword-value target, or remaining daily tax target.
+- Uses displayed sword value, team gold and tax; abbreviated amounts are
+  approximate. Stops on reaching the target; does not sell the sword or
+  force an exact/random forging outcome.
+- Configurable durability reserve and strike interval. Waits for visible
+  game-state changes; stops after three unconfirmed strike attempts.
+- Manual native TakeSword action, requiring its active visible control.
+- Noclip with original collision restoration on disable, unload or respawn.
+- Holding the floating button stops automation and restores collisions.
+- Portuguese and English, separate lobby/match loading text.
+
+This build is incomplete relative to the requested full automation:
+Auto best perks, iron rerolls (25/50/75/100 etc.), altered weapon damage and
+one-hit escape are not implemented. Do not advertise them as working.
+The captures have instance/property data and received events, but source
+text is empty and outgoing ForgeGameService.Action arguments are absent.
+Remote names alone do not establish valid action contracts or costs.
+No administrative GmToolService endpoints are invoked.
+
+The native UI adapter requires getconnections and a callable connected
+button handler. Live behavior remains unverified; it stops with a readable
+message if controls are unavailable or strikes are not acknowledged.
+Open the forge manually with a sword before enabling automation.
+Re-run the authenticated loader after entering the match.
+
+Additional focused export (no need to replay the full run):
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AnonymosScripts/AnonHub/main/tools/reader/endless-sources.lua"))()
+Run inside the match. Send the resulting AnonHubEndlessSources_... folder
+as ZIP. This exports accessible client modules/configuration only; it does
+not invoke gameplay remotes, require modules or execute captured sources.
+
+Local validation: Luau compilation; simulated fixed/daily target and
+durability decisions, PT/EN lobby/match UI, defaults off, emergency stop,
+collision restoration and listener cleanup. Protected distribution checked
+against readable source for compiler instruction/string-table equivalence.
+No live Roblox/Delta validation has been performed.

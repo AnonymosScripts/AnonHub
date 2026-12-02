@@ -1,5 +1,5 @@
 -- Luau
--- AnonHub protected distribution 0.41.2
+-- AnonHub protected distribution 0.42.0
 local a={}a['\115\117\112\101\114\112\111\119\101\114\047\109\097\105\110\046\108\117\097']=function(...)local b='\048\046\051\057\046\052'local c=game.
 GameId==10770228857 and({[74183246285569]=1,[82739382053686]=2})[game.PlaceId]
 assert(c,'\085\110\115\117\112\112\111\114\116\101\100\032\083\117\112\101\114\112\111\119\101\114\032\119\111\114\108\100')local d=...assert(type(d)=='\116\097\098\108\101'and d.
@@ -7574,9 +7574,478 @@ or bU)aE.Text=bW warn('\091\065\110\111\110\072\117\098\032'..aa..'\093\032'..bW
 '\089\111\117\114\032\112\097\110\101\108\032\105\115\032\114\101\097\100\121')be=true if bg()then bh:Destroy()else task.spawn(function()
 while al and bh.Parent and not bg()do task.wait(0.05)end if al and bh.Parent
 then bh:Destroy()end end)end pcall(ab.ready)if bQ then task.defer(function()bP(
-bQ,2)end)end end local aa='\048\046\052\049\046\050'local ab={[9796898051]={name='\069\097\114\116\104\032\067\111\114\101',
-version='\048\046\052\049\046\050',online=true,place=101906032112547,places={[101906032112547]=
-true,[74507545904779]=true},path='\101\097\114\116\104\099\111\114\101\047\109\097\105\110\046\108\117\097',cache=
+bQ,2)end)end end a['\101\110\100\108\101\115\115\102\111\114\103\101\047\109\097\105\110\046\108\117\097']=function(...)local aa='\048\046\052\050\046\048'local
+ab=...assert(type(ab)=='\116\097\098\108\101'and ab.access,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local
+ac=game:GetService('\080\108\097\121\101\114\115')local ad=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local
+ae=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local af=game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local
+ag=ac.LocalPlayer local ah,ai={},{}local aj,ak local al=true local am={dark=
+Color3.fromRGB(12,12,16),tile=Color3.fromRGB(39,24,53),edge=Color3.fromRGB(150,
+60,220),text=Color3.fromRGB(255,245,255),muted=Color3.fromRGB(202,180,216),
+accent=Color3.fromRGB(235,165,255)}am.sidebar=Color3.fromRGB(25,15,35)local an=
+setmetatable({},{__mode='\107'})local ao=am.accent local function ap(aq,ar)return
+ab.language=='\112\116'and aq or ar end local function aq(ar,as,at)local au=Instance.
+new(ar)if au:IsA('\071\117\105\079\098\106\101\099\116')then au.BorderSizePixel=0 end for av,aw in pairs(as
+)do au[av]=aw if typeof(aw)=='\067\111\108\111\114\051'then for ax,ay in pairs(am)do if aw==ay
+then an[au]=an[au]or{}an[au][av]=ax break end end end end if au:IsA('\084\101\120\116\076\097\098\101\108')
+or au:IsA('\084\101\120\116\066\117\116\116\111\110')or au:IsA('\084\101\120\116\066\111\120')then au.AutoLocalize=false end au.
+Parent=at return au end local function ar(as,at)ah[#ah+1]=as:Connect(at)end
+local function as(at,au)af:Create(at,TweenInfo.new(0.18,Enum.EasingStyle.Quad,
+Enum.EasingDirection.Out),au):Play()end local function at(au,av)aq('\085\073\067\111\114\110\101\114',{
+CornerRadius=UDim.new(0,av or 10)},au)end local function au(av)return aq(
+'\085\073\083\116\114\111\107\101',{Color=am.edge,Thickness=1,ApplyStrokeMode=Enum.ApplyStrokeMode.
+Border},av)end local av=aq('\083\099\114\101\101\110\071\117\105',{Name='\065\110\111\110\072\117\098\069\110\100\108\101\115\115\070\111\114\103\101',ResetOnSpawn=
+false,DisplayOrder=10032,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},ag:
+WaitForChild('\080\108\097\121\101\114\071\117\105'))local aw=aq('\070\114\097\109\101',{AnchorPoint=Vector2.new(0.5,0.5),
+Size=UDim2.fromScale(0.94,0.88),Position=UDim2.fromScale(0.5,0.5),
+BackgroundColor3=am.dark,ClipsDescendants=true},av)at(aw,9)au(aw)aq('\085\073\071\114\097\100\105\101\110\116'
+,{Color=ColorSequence.new(am.tile,am.dark),Rotation=90},aw)local ax=aq('\070\114\097\109\101',{
+Size=UDim2.new(0,174,1,0),BackgroundColor3=am.sidebar},aw)aq('\084\101\120\116\076\097\098\101\108',{Text=
+'\065\078\079\078\072\085\066',Position=UDim2.fromOffset(17,24),Size=UDim2.fromOffset(145,28),
+BackgroundTransparency=1,TextColor3=am.text,Font=Enum.Font.GothamBold,TextSize=
+20,TextXAlignment=Enum.TextXAlignment.Left},ax)aq('\084\101\120\116\076\097\098\101\108',{Text=
+'\069\078\068\076\069\083\083\032\070\079\082\071\069\032\047\032\067\079\078\084\082\079\076',Position=UDim2.fromOffset(18,56),Size=UDim2.
+fromOffset(146,20),BackgroundTransparency=1,TextColor3=ao,Font=Enum.Font.Code,
+TextSize=9,TextXAlignment=Enum.TextXAlignment.Left},ax)aq('\084\101\120\116\076\097\098\101\108',{Text=ag.
+DisplayName,Position=UDim2.new(0,16,1,-62),Size=UDim2.new(1,-32,0,24),
+BackgroundTransparency=1,TextColor3=am.text,Font=Enum.Font.GothamMedium,TextSize
+=12,TextTruncate=Enum.TextTruncate.AtEnd,TextXAlignment=Enum.TextXAlignment.Left
+},ax)local ay=aq('\070\114\097\109\101',{Size=UDim2.new(1,0,0,68),BackgroundTransparency=1,
+Active=true},aw)local az=aq('\084\101\120\116\076\097\098\101\108',{Text='\065',Font=Enum.Font.GothamBlack,
+TextSize=20,TextColor3=am.dark,BackgroundColor3=ao,Position=UDim2.fromOffset(16,
+16),Size=UDim2.fromOffset(36,36)},ay)at(az)az.Text=string.upper(ag.DisplayName:
+sub(1,1))az.Size=UDim2.fromOffset(40,40)az.Position=UDim2.fromOffset(14,16)local
+aA=aq('\073\109\097\103\101\076\097\098\101\108',{Size=UDim2.fromScale(1,1),BackgroundTransparency=1,Image=
+'\114\098\120\116\104\117\109\098\058\047\047\116\121\112\101\061\065\118\097\116\097\114\072\101\097\100\083\104\111\116\038\105\100\061'..ag.UserId..'\038\119\061\049\053\048\038\104\061\049\053\048',ScaleType=Enum.
+ScaleType.Fit},az)at(aA,10)ar(aA:GetPropertyChangedSignal('\073\115\076\111\097\100\101\100'),function()
+if aA.IsLoaded then az.TextTransparency=1 end end)local aB=aq('\084\101\120\116\076\097\098\101\108',{Text=
+ag.DisplayName,Size=UDim2.new(1,-154,0,22),Position=UDim2.fromOffset(64,8),
+BackgroundTransparency=1,TextColor3=am.text,TextSize=15,Font=Enum.Font.
+GothamBold,TextTruncate=Enum.TextTruncate.AtEnd,TextXAlignment=Enum.
+TextXAlignment.Left},ay)aq('\084\101\120\116\076\097\098\101\108',{Text='\064'..ag.Name,Position=UDim2.
+fromOffset(65,31),Size=UDim2.new(1,-154,0,16),BackgroundTransparency=1,
+TextColor3=am.muted,TextSize=11,Font=Enum.Font.Gotham,TextTruncate=Enum.
+TextTruncate.AtEnd,TextXAlignment=Enum.TextXAlignment.Left},ay)local aC=aq(
+'\084\101\120\116\076\097\098\101\108',{Text='',Position=UDim2.fromOffset(65,49),Size=UDim2.new(1,-82,0,18)
+,BackgroundTransparency=1,TextColor3=ao,TextSize=10,Font=Enum.Font.GothamMedium,
+TextXAlignment=Enum.TextXAlignment.Left},ay)local function aD(aE,aF,aG)local aH=
+aE.plan=='\080\114\101\109\105\117\109'and'\080\114\101\109\105\117\109'or'\077\101\109\098\101\114'local aI=type(aE.deadline)=='\110\117\109\098\101\114'and
+aE.deadline-aF or type(aE.expiresAt)=='\110\117\109\098\101\114'and aE.expiresAt-aG if aI then if
+aI<=0 then return aH..ap('\032\u{b7}\032\069\120\112\105\114\097\100\111','\032\u{b7}\032\069\120\112\105\114\101\100')end local aJ=math.
+floor(aI)local aL=math.floor(aJ/86400)aJ=aJ%86400 local aM=math.floor(aJ/3600)
+local aN=math.floor(aJ%3600/60)local aO=(aL>0 and aL..'\100\032'or'')..string.format(
+'\037\048\050\100\104\032\037\048\050\100\109\032\037\048\050\100\115',aM,aN,aJ%60)return aH..'\032\u{b7}\032'..aO end return aH..(aE.
+lifetime==true and ap('\032\u{b7}\032\086\105\116\097\108\u{ed}\099\105\111','\032\u{b7}\032\076\105\102\101\116\105\109\101')or ap(
+'\032\u{b7}\032\080\114\097\122\111\032\110\u{e3}\111\032\105\110\102\111\114\109\097\100\111','\032\u{b7}\032\068\117\114\097\116\105\111\110\032\117\110\097\118\097\105\108\097\098\108\101'))end aC.Text=
+aD(ab.access,os.clock(),os.time())task.spawn(function()while al do aC.Text=aD(ab
+.access,os.clock(),os.time())task.wait(1)end end)local aE=aq('\084\101\120\116\076\097\098\101\108',{Text=
+ap('\077\u{d3}\068\085\076\079\032\068\079\032\074\079\071\079\032\032\047\032\032\080\084','\071\065\077\069\032\077\079\068\085\076\069\032\032\047\032\032\069\078')..'\032\u{b7}\032\118'..aa,Size=
+UDim2.new(1,-32,0,30),Position=UDim2.new(0,16,1,-32),BackgroundTransparency=1,
+TextColor3=am.muted,TextSize=10,Font=Enum.Font.Code,TextXAlignment=Enum.
+TextXAlignment.Left,TextTruncate=Enum.TextTruncate.AtEnd},aw)local aF=aq(
+'\084\101\120\116\066\117\116\116\111\110',{Text='\065',Size=UDim2.fromOffset(52,52),Position=UDim2.fromScale(
+0.02,0.7),BackgroundColor3=ao,TextColor3=am.dark,TextSize=20,Font=Enum.Font.
+GothamBlack},av)at(aF,16)au(aF)if ab.decorateLauncher then ab.decorateLauncher(
+aF)end local aG=aq('\070\114\097\109\101',{Size=UDim2.new(1,-32,0,44),Position=UDim2.
+fromOffset(16,72),BackgroundColor3=am.tile},aw)at(aG)local aH,aI={},{}local aJ=
+'\070\097\114\109'local aL={'\070\097\114\109','\077\111\118\105\109\101\110\116\111','\065\106\117\115\116\101\115'}local aM={Farm='\070\111\114\103\101',Movimento=
+'\077\111\118\101\109\101\110\116',Ajustes='\083\101\116\116\105\110\103\115'}local function aN(aO)aJ=aO for aP,aQ in pairs(aH)
+do aQ.Visible=aP==aO as(aI[aP],{BackgroundColor3=aP==aO and ao or am.tile,
+TextColor3=aP==aO and am.dark or am.muted})if aP==aO then local aR=aQ.Position
+aQ.Position=aR+UDim2.fromOffset(6,0)as(aQ,{Position=aR})end end end local
+function aO(aP)if aH[aP]then return aH[aP]end local aQ=aq('\083\099\114\111\108\108\105\110\103\070\114\097\109\101',{Name
+=aP,Size=UDim2.new(1,-32,1,-166),Position=UDim2.fromOffset(16,126),
+BackgroundTransparency=1,ScrollBarThickness=3,ScrollBarImageColor3=ao,CanvasSize
+=UDim2.new(),AutomaticCanvasSize=Enum.AutomaticSize.Y,Visible=aP=='\070\097\114\109'},aw)aq(
+'\085\073\076\105\115\116\076\097\121\111\117\116',{Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder},aQ)
+aq('\085\073\080\097\100\100\105\110\103',{PaddingTop=UDim.new(0,2),PaddingBottom=UDim.new(0,12),
+PaddingLeft=UDim.new(0,2)},aQ)local aR={Farm=game.PlaceId==134300430579862 and
+ap('\076\111\098\098\121\032\u{b7}\032\069\110\116\114\101\032\110\097\032\112\097\114\116\105\100\097\032\112\097\114\097\032\102\111\114\106\097\114',
+'\076\111\098\098\121\032\u{b7}\032\069\110\116\101\114\032\097\032\109\097\116\099\104\032\116\111\032\102\111\114\103\101')or ap(
+'\077\101\116\097\032\100\105\u{e1}\114\105\097\032\111\117\032\118\097\108\111\114\032\102\105\120\111\032\u{b7}\032\067\111\110\116\114\111\108\101\032\100\101\032\100\117\114\097\098\105\108\105\100\097\100\101',
+'\068\097\105\108\121\032\111\114\032\102\105\120\101\100\032\116\097\114\103\101\116\032\u{b7}\032\068\117\114\097\098\105\108\105\116\121\032\099\111\110\116\114\111\108'),Movimento=ap(
+'\067\111\108\105\115\u{f5}\101\115\032\101\032\112\097\114\097\100\097\032\114\u{e1}\112\105\100\097\046','\067\111\108\108\105\115\105\111\110\115\032\097\110\100\032\113\117\105\099\107\032\115\116\111\112\046'),Cartas=ap(
+'\079\114\103\097\110\105\122\101\032\115\117\097\032\099\111\108\101\u{e7}\u{e3}\111\032\101\032\097\117\116\111\109\097\116\105\122\101\032\097\115\032\109\101\108\104\111\114\105\097\115\046',
+'\077\097\110\097\103\101\032\121\111\117\114\032\099\111\108\108\101\099\116\105\111\110\032\097\110\100\032\097\117\116\111\109\097\116\101\032\117\112\103\114\097\100\101\115\046'),Combate=ap(
+'\067\111\110\116\114\111\108\101\115\032\100\101\032\099\111\109\098\097\116\101\032\101\032\104\097\098\105\108\105\100\097\100\101\115\046','\067\111\109\098\097\116\032\097\110\100\032\097\098\105\108\105\116\121\032\099\111\110\116\114\111\108\115\046'),Ajustes=
+ap('\080\101\114\115\111\110\097\108\105\122\101\032\111\032\112\097\105\110\101\108\032\101\032\097\115\032\114\101\103\114\097\115\032\100\101\032\097\117\116\111\109\097\u{e7}\u{e3}\111\046',
+'\067\117\115\116\111\109\105\122\101\032\116\104\101\032\112\097\110\101\108\032\097\110\100\032\097\117\116\111\109\097\116\105\111\110\032\114\117\108\101\115\046')}local aS=aq('\084\101\120\116\076\097\098\101\108',{Text=ab.
+language=='\112\116'and(aP=='\070\097\114\109'and'\070\111\114\106\097'or aP)or aM[aP],Size=UDim2.new(1,-8,0,28),
+LayoutOrder=-30,BackgroundTransparency=1,TextColor3=am.text,TextSize=20,Font=
+Enum.Font.GothamBold,TextXAlignment=Enum.TextXAlignment.Left},aQ)aq('\084\101\120\116\076\097\098\101\108',
+{Text=aR[aP],Size=UDim2.new(1,-8,0,38),LayoutOrder=-29,BackgroundTransparency=1,
+TextColor3=am.muted,TextSize=12,TextWrapped=true,Font=Enum.Font.Gotham,
+TextXAlignment=Enum.TextXAlignment.Left},aQ)local aT=0 for aU in pairs(aH)do aT
++=1 end local aU=aq('\084\101\120\116\066\117\116\116\111\110',{Text=ab.language=='\112\116'and(aP=='\070\097\114\109'and'\070\111\114\106\097'
+or aP)or aM[aP],Font=Enum.Font.GothamMedium,TextSize=12,TextColor3=aP=='\070\097\114\109'and
+am.dark or am.muted,Size=UDim2.new(1/#aL,-8,1,-8),Position=UDim2.new(aT/#aL,4,0,
+4),BackgroundColor3=aP=='\070\097\114\109'and ao or am.tile,AutoButtonColor=false},aG)at(aU,
+8)aq('\085\073\080\097\100\100\105\110\103',{PaddingLeft=UDim.new(0,10),PaddingRight=UDim.new(0,10)},aU)aH[
+aP]=aQ aI[aP]=aU ar(aU.Activated,function()aN(aP)end)return aQ end local aP={}
+function aP.label(aQ,aR,aS,aT,aU)local aV=aq(aR,{Text=aS,Size=UDim2.new(1,-10,0,
+aT),LayoutOrder=aU,BackgroundTransparency=aR=='\084\101\120\116\066\111\120'and 0 or 1,
+BackgroundColor3=am.tile,TextColor3=am.text,TextSize=13,Font=Enum.Font.Gotham,
+TextWrapped=true,TextXAlignment=Enum.TextXAlignment.Left},aQ)aq('\085\073\080\097\100\100\105\110\103',{
+PaddingLeft=UDim.new(0,12),PaddingRight=UDim.new(0,12)},aV)if aR=='\084\101\120\116\066\111\120'then
+at(aV,8)au(aV)aV.ClearTextOnFocus=false ar(aV.Focused,function()as(aV,{
+BackgroundColor3=am.edge})end)ar(aV.FocusLost,function()as(aV,{BackgroundColor3=
+am.tile})end)end return aV end function aP.button(aQ,aR,aS)local aT=aP.label(aQ,
+'\084\101\120\116\066\117\116\116\111\110',aR,48,aS)aT.BackgroundTransparency=0 aT.AutoButtonColor=false at(aT
+,10)au(aT)local aU=aq('\070\114\097\109\101',{Name='\066\117\116\116\111\110\083\104\097\100\111\119',Position=UDim2.new(0,4,1,1),
+Size=UDim2.new(1,-8,0,3),BackgroundColor3=Color3.new(0,0,0),
+BackgroundTransparency=0.6,Active=false},aT)at(aU,3)ar(aT.MouseEnter,function()
+as(aT,{BackgroundColor3=am.edge})end)ar(aT.MouseLeave,function()as(aT,{
+BackgroundColor3=am.tile})end)ar(aT.MouseButton1Down,function()as(aT,{
+BackgroundColor3=am.dark})end)ar(aT.MouseButton1Up,function()as(aT,{
+BackgroundColor3=am.tile})end)return aT end local aQ={}function aP.checkbox(aR,
+aS,aT)local aU=aP.button(aR,'',aT)local aV=aP.label(aU,'\084\101\120\116\076\097\098\101\108',aS,48,0)aV.
+Size=UDim2.new(1,-44,1,0)local aW=aq('\084\101\120\116\076\097\098\101\108',{Text='',AnchorPoint=Vector2.
+new(1,0.5),Position=UDim2.new(1,-2,0.5,0),Size=UDim2.fromOffset(24,24),TextSize=
+18,Font=Enum.Font.GothamBold,TextColor3=am.dark,BackgroundColor3=am.dark},aU)at(
+aW,6)local aX=au(aW)local aY=false local function aZ(a_)aY=a_==true aW.Text=aY
+and'\u{2713}'or''as(aW,{BackgroundColor3=aY and ao or am.dark})as(aX,{Color=aY
+and ao or am.edge})end aQ[#aQ+1]=function()aZ(aY)end return aU,aZ end local aR={
+}function aR.resolve(aS,aT,aU)local aV=math.max(0.1,math.min(aU.scale/100,math.
+max(1,aS-16)/300,math.max(1,aT-16)/340))local aW=math.min(aU.width,math.max(1,aS
+-16)/aV)local aX=math.min(aU.height,math.max(1,aT-16)/aV)return{scale=aV,width=
+aW,height=aX,x=8+math.max(0,aS-16-aW*aV)*aU.x,y=8+math.max(0,aT-16-aX*aV)*aU.y,
+compact=aW<620}end local aS='\065\110\111\110\072\117\098\095\069\110\100\108\101\115\115\070\111\114\103\101\095\076\097\121\111\117\116\095'..ag.UserId..'\046\106\115\111\110'
+local aT={width=760,height=580,scale=ad.TouchEnabled and 80 or 100,launcher=56,x
+=0.5,y=0.5}local aU=table.clone(aT)local aV={width={300,1100},height={340,900},
+scale={65,150},launcher={44,88},x={0,1},y={0,1}}if type(readfile)=='\102\117\110\099\116\105\111\110'
+then pcall(function()local aW=ae:JSONDecode(readfile(aS))for aX,aY in pairs(aV)
+do local aZ=aW[aX]if type(aZ)=='\110\117\109\098\101\114'and aZ==aZ then aU[aX]=math.clamp(aZ,aY[1
+],aY[2])end end end)end local function aW()if type(writefile)=='\102\117\110\099\116\105\111\110'then
+pcall(writefile,aS,ae:JSONEncode(aU))end end local aX=aq('\085\073\083\099\097\108\101',{Scale=1},aw)
+local function aY()local aZ=av.AbsoluteSize if aZ.X<100 or aZ.Y<100 then return
+end local a_=aR.resolve(aZ.X,aZ.Y,aU)aw.AnchorPoint=Vector2.zero aw.Size=UDim2.
+fromOffset(a_.width,a_.height)aw.Position=UDim2.fromOffset(a_.x,a_.y)aX.Scale=a_
+.scale ax.Visible=not a_.compact ay.Position=UDim2.fromOffset(a_.compact and 0
+or 174,0)ay.Size=UDim2.new(1,a_.compact and 0 or-174,0,76)aG.Parent=aw aG.
+Position=a_.compact and UDim2.new(0,12,1,-84)or UDim2.fromOffset(12,100)aG.Size=
+a_.compact and UDim2.new(1,-24,0,44)or UDim2.new(0,150,1,-180)aG.
+BackgroundTransparency=1 for a0,a1 in ipairs(aL)do local a2=aI[a1]if a2 then a2.
+Size=a_.compact and UDim2.new(1/#aL,-6,0,42)or UDim2.new(1,0,0,44)a2.Position=a_
+.compact and UDim2.new((a0-1)/#aL,0,0,0)or UDim2.fromOffset(0,(a0-1)*52)a2.Text=
+a_.compact and(ab.language=='\112\116'and(a1=='\070\097\114\109'and'\070\111\114\106\097'or a1)or aM[a1])or
+string.format('\037\048\050\100\032\u{b7}\032\037\115',a0,ab.language=='\112\116'and(a1=='\070\097\114\109'and'\070\111\114\106\097'or a1
+)or aM[a1])a2.TextXAlignment=a_.compact and Enum.TextXAlignment.Center or Enum.
+TextXAlignment.Left end end for a0,a1 in pairs(aH)do a1.Position=UDim2.
+fromOffset(a_.compact and 16 or 190,88)a1.Size=UDim2.new(1,a_.compact and-32 or-
+206,1,a_.compact and-184 or-136)end aE.Position=UDim2.new(0,a_.compact and 16 or
+190,1,-34)aE.Size=UDim2.new(1,a_.compact and-40 or-214,0,26)aF.Size=UDim2.
+fromOffset(aU.launcher,aU.launcher)end ar(av:GetPropertyChangedSignal(
+'\065\098\115\111\108\117\116\101\083\105\122\101'),aY)local aZ={}local function a_(a0)aP.label(a0,'\084\101\120\116\076\097\098\101\108',ap(
+'\084\069\076\065\032\069\032\084\079\081\085\069','\068\073\083\080\076\065\089\032\038\032\084\079\085\067\072'),32,-10)aP.label(a0,'\084\101\120\116\076\097\098\101\108',ap(
+'\065\114\114\097\115\116\101\032\111\032\099\097\098\101\u{e7}\097\108\104\111\032\112\097\114\097\032\109\111\118\101\114\046\032\085\115\101\032\111\032\099\097\110\116\111\032\105\110\102\101\114\105\111\114\032\112\097\114\097\032\114\101\100\105\109\101\110\115\105\111\110\097\114\046\032\079\115\032\097\106\117\115\116\101\115\032\115\u{e3}\111\032\115\097\108\118\111\115\032\097\117\116\111\109\097\116\105\099\097\109\101\110\116\101\046'
+,
+"\068\114\097\103\032\116\104\101\032\104\101\097\100\101\114\032\116\111\032\109\111\118\101\046\032\085\115\101\032\116\104\101\032\098\111\116\116\111\109\032\099\111\114\110\101\114\032\116\111\032\114\101\115\105\122\101\046\032\067\104\097\110\103\101\115\032\097\114\101\032\115\097\118\101\100\032\097\117\116\111\109\097\116\105\099\097\108\108\121\046"
+),64,-9)for a1,a2 in ipairs({{'\115\099\097\108\101','\069\115\099\097\108\097\032\100\097\032\105\110\116\101\114\102\097\099\101','\073\110\116\101\114\102\097\099\101\032\115\099\097\108\101',5,
+'\037'},{'\119\105\100\116\104','\076\097\114\103\117\114\097\032\100\111\032\112\097\105\110\101\108','\080\097\110\101\108\032\119\105\100\116\104',10,'\032\112\120'},{'\104\101\105\103\104\116',
+'\065\108\116\117\114\097\032\100\111\032\112\097\105\110\101\108','\080\097\110\101\108\032\104\101\105\103\104\116',10,'\032\112\120'},{'\108\097\117\110\099\104\101\114','\084\097\109\097\110\104\111\032\100\111\032\102\108\117\116\117\097\110\116\101',
+'\070\108\111\097\116\105\110\103\032\098\117\116\116\111\110\032\115\105\122\101',2,'\032\112\120'}})do local a3=a2[1]local a4=aq('\070\114\097\109\101',{Size=
+UDim2.new(1,-8,0,76),BackgroundColor3=am.tile,LayoutOrder=-8+a1},a0)at(a4,10)au(
+a4)local a5=aP.label(a4,'\084\101\120\116\076\097\098\101\108',ap(a2[2],a2[3]),28,0)a5.Size=UDim2.new(1,0,0
+,28)local a6=aP.button(a4,'\u{2212}',0)a6.Size=UDim2.fromOffset(42,36)a6.
+Position=UDim2.fromOffset(12,32)a6.TextXAlignment=Enum.TextXAlignment.Center
+local a7=aP.label(a4,'\084\101\120\116\066\111\120','',36,0)a7.Position=UDim2.fromOffset(62,32)a7.
+Size=UDim2.new(1,-124,0,36)a7.TextXAlignment=Enum.TextXAlignment.Center local a8
+=aP.button(a4,'\043',0)a8.Size=UDim2.fromOffset(42,36)a8.Position=UDim2.new(1,-54,0
+,32)a8.TextXAlignment=Enum.TextXAlignment.Center local function a9()a7.Text=
+tostring(math.floor(aU[a3]))..a2[5]end aZ[#aZ+1]=a9 local function b(bb)if bb
+and bb==bb then aU[a3]=math.clamp(bb,aV[a3][1],aV[a3][2])aY()aW()end a9()end ar(
+a6.Activated,function()b(aU[a3]-a2[4])end)ar(a8.Activated,function()b(aU[a3]+a2[
+4])end)ar(a7.FocusLost,function()b(tonumber(a7.Text:match('\091\037\100\037\046\093\043')))end)a9()
+end local a1=aP.button(a0,ap('\067\101\110\116\114\097\108\105\122\097\114\032\101\032\114\101\115\116\097\117\114\097\114\032\116\097\109\097\110\104\111',
+'\067\101\110\116\101\114\032\097\110\100\032\114\101\115\116\111\114\101\032\115\105\122\101'),-3)ar(a1.Activated,function()aU=table.clone(aT)aY()
+aW()for a2,a3 in ipairs(aZ)do a3()end end)end local a0=aq('\084\101\120\116\066\117\116\116\111\110',{Text=
+'\u{25e2}',TextSize=20,TextColor3=am.muted,BackgroundTransparency=1,Size=UDim2.
+fromOffset(30,30),Position=UDim2.new(1,-30,1,-30)},aw)local a1 local function a2
+(a3,a4)if a3.UserInputType~=Enum.UserInputType.MouseButton1 and a3.UserInputType
+~=Enum.UserInputType.Touch then return end a1={input=a3,kind=a4,origin=a3.
+Position,pos=aw.Position,width=aw.Size.X.Offset,height=aw.Size.Y.Offset}end ar(
+ay.InputBegan,function(a3)a2(a3,'\109\111\118\101')end)ar(a0.InputBegan,function(a3)a2(a3,
+'\114\101\115\105\122\101')end)ar(ad.InputChanged,function(a3)if not a1 or(a3~=a1.input and a3.
+UserInputType~=Enum.UserInputType.MouseMovement)then return end local a4=a3.
+Position-a1.origin local a5=av.AbsoluteSize if a1.kind=='\114\101\115\105\122\101'then aU.width=
+math.clamp(a1.width+a4.X/aX.Scale,300,1100)aU.height=math.clamp(a1.height+a4.Y/
+aX.Scale,340,900)else local a6=math.max(1,a5.X-16-aw.Size.X.Offset*aX.Scale)
+local a7=math.max(1,a5.Y-16-aw.Size.Y.Offset*aX.Scale)aU.x=math.clamp((a1.pos.X.
+Offset+a4.X-8)/a6,0,1)aU.y=math.clamp((a1.pos.Y.Offset+a4.Y-8)/a7,0,1)end aY()
+end)ar(ad.InputEnded,function(a3)if a1 and a3==a1.input then a1=nil aW()for a4,
+a5 in ipairs(aZ)do a5()end end end)local function a3()if not al then return end
+al=false if aj then pcall(aj)end for a4,a5 in ipairs(ah)do a5:Disconnect()end av
+:Destroy()end ab.attach(a3)local function a4(a5)aw.Visible=a5 if a5 then aY()
+local a6=aw.Position aw.Position=a6+UDim2.fromOffset(0,8)as(aw,{Position=a6})end
+end local a5=aq('\084\101\120\116\066\117\116\116\111\110',{Text='\u{2014}',Size=UDim2.fromOffset(32,32),
+Position=UDim2.new(1,-76,0,16)},ay)local a6=aq('\084\101\120\116\066\117\116\116\111\110',{Text='\u{d7}',Size=
+UDim2.fromOffset(32,32),Position=UDim2.new(1,-38,0,16)},ay)for a7,a8 in ipairs({
+a5,a6})do a8.BackgroundColor3=am.tile a8.TextColor3=am.text a8.Font=Enum.Font.
+GothamMedium a8.TextSize=18 at(a8,8)end ar(a5.Activated,function()a4(false)end)
+ar(a6.Activated,function()ab.unload()end)local a7,a8,a9,b,bb ar(aF.InputBegan,
+function(bc)if bc.UserInputType==Enum.UserInputType.MouseButton1 or bc.
+UserInputType==Enum.UserInputType.Touch then a7=bc a8=bc.Position a9=aF.Position
+b=os.clock()bb=false end end)ar(ad.InputChanged,function(bc)if a7 and(bc==a7 or
+bc.UserInputType==Enum.UserInputType.MouseMovement)then local be=bc.Position-a8
+if be.Magnitude>8 then bb=true end if bb then local bf=av.AbsoluteSize local bg=
+math.clamp(a9.X.Scale*bf.X+a9.X.Offset+be.X,0,math.max(0,bf.X-aU.launcher))local
+bh=math.clamp(a9.Y.Scale*bf.Y+a9.Y.Offset+be.Y,0,math.max(0,bf.Y-aU.launcher))aF
+.Position=UDim2.fromOffset(bg,bh)end end end)ar(ad.InputEnded,function(bc)if a7
+and(bc==a7 or bc.UserInputType==Enum.UserInputType.MouseButton1)then if not bb
+then if os.clock()-b>=0.65 then if ak then ak()end else a4(not aw.Visible)end
+end a7=nil end end)ar(ad.InputBegan,function(bc,be)if not be and bc.KeyCode==
+Enum.KeyCode.RightControl then a4(not aw.Visible)end end)local bc=os.clock()
+local be,bf=false,false local function bg()return be and(bf or os.clock()-bc>=
+2.5)end local bh=aq('\070\114\097\109\101',{Name='\076\111\097\100\105\110\103',Size=UDim2.fromScale(1,1),
+BackgroundColor3=am.dark,ZIndex=50},aw)at(bh,10)local bi=aq('\084\101\120\116\076\097\098\101\108',{Text=
+'\065\078\079\078\072\085\066',Position=UDim2.fromScale(0.1,0.045),Size=UDim2.fromScale(0.8,0.12),
+BackgroundTransparency=1,Font=Enum.Font.GothamBlack,TextSize=28,TextColor3=ao,
+ZIndex=51},bh)local bj=aq('\084\101\120\116\076\097\098\101\108',{Text=game.PlaceId==134300430579862 and
+ap('\067\097\114\114\101\103\097\110\100\111\032\108\111\098\098\121','\076\111\097\100\105\110\103\032\108\111\098\098\121')or ap('\067\097\114\114\101\103\097\110\100\111\032\102\111\114\106\097','\076\111\097\100\105\110\103\032\102\111\114\103\101'),
+Position=UDim2.fromScale(0.1,0.59),Size=UDim2.fromScale(0.8,0.1),
+BackgroundTransparency=1,Font=Enum.Font.GothamBold,TextSize=18,TextWrapped=true,
+TextColor3=am.text,ZIndex=51},bh)local bk=aq('\084\101\120\116\076\097\098\101\108',{Text='',Position=UDim2
+.fromScale(0.1,0.69),Size=UDim2.fromScale(0.8,0.1),BackgroundTransparency=1,Font
+=Enum.Font.Gotham,TextSize=13,TextWrapped=true,TextColor3=am.muted,ZIndex=51},bh
+)local bl=aq('\070\114\097\109\101',{Position=UDim2.fromScale(0.15,0.82),Size=UDim2.new(0.7,0,0
+,10),BackgroundColor3=am.edge,ZIndex=51},bh)at(bl,4)local bm=aq('\070\114\097\109\101',{Size=
+UDim2.fromScale(0,1),BackgroundColor3=ao,ZIndex=52},bl)at(bm,4)aq('\085\073\071\114\097\100\105\101\110\116',{
+Color=ColorSequence.new(Color3.fromRGB(150,60,220),Color3.fromRGB(235,165,255)),
+Rotation=0},bm)local bn=aq('\084\101\120\116\076\097\098\101\108',{Text=
+'\069\078\068\076\069\083\083\032\070\079\082\071\069\032\047\032\065\078\079\078\072\085\066\032\032\u{b7}\032\032\118'..aa,Position=UDim2.fromScale(0.1,0.145),
+Size=UDim2.fromScale(0.8,0.05),BackgroundTransparency=1,Font=Enum.Font.Code,
+TextSize=10,TextColor3=am.muted,ZIndex=51},bh)local bo=aq('\084\101\120\116\076\097\098\101\108',{Text='',
+Position=UDim2.fromScale(0.15,0.87),Size=UDim2.fromScale(0.7,0.06),
+BackgroundTransparency=1,Font=Enum.Font.Code,TextSize=11,TextColor3=am.muted,
+ZIndex=51},bh)local bp=aq('\070\114\097\109\101',{Name='\071\097\109\101\067\111\118\101\114',Position=UDim2.fromScale(
+0.12,0.22),Size=UDim2.fromScale(0.76,0.34),BackgroundColor3=am.tile,
+ClipsDescendants=true,ZIndex=51},bh)at(bp,14)aq('\085\073\083\116\114\111\107\101',{Color=ao,Thickness=2
+,Transparency=0.15,ApplyStrokeMode=Enum.ApplyStrokeMode.Border},bp)local bq=aq(
+'\073\109\097\103\101\076\097\098\101\108',{Size=UDim2.fromScale(1,1),BackgroundTransparency=1,Image=ab.
+identity and ab.identity.cover or
+"\114\098\120\116\104\117\109\098\058\047\047\116\121\112\101\061\071\097\109\101\084\104\117\109\098\110\097\105\108\038\105\100\061\049\051\052\051\048\048\052\051\048\053\055\057\056\054\050\038\119\061\052\056\048\038\104\061\050\055\048",ScaleType=Enum.
+ScaleType.Crop,ZIndex=52},bp)at(bq,14)aq('\084\101\120\116\076\097\098\101\108',{Text='\069\078\068\076\069\083\083\032\070\079\082\071\069',Size=
+UDim2.new(1,0,0,30),Position=UDim2.new(0,0,1,-30),BackgroundColor3=am.dark,
+BackgroundTransparency=0.25,TextColor3=Color3.new(1,1,1),TextSize=12,Font=Enum.
+Font.GothamBold,ZIndex=53},bp)local br=aq('\070\114\097\109\101',{Name='\067\111\118\101\114\082\101\102\108\101\099\116\105\111\110',Size=
+UDim2.fromScale(1,1),BackgroundColor3=Color3.new(1,1,1),ZIndex=54,Active=false},
+bp)at(br,14)local bs=aq('\085\073\071\114\097\100\105\101\110\116',{Rotation=20,Offset=Vector2.new(-1,0),
+Transparency=NumberSequence.new({NumberSequenceKeypoint.new(0,1),
+NumberSequenceKeypoint.new(0.4,1),NumberSequenceKeypoint.new(0.5,0.65),
+NumberSequenceKeypoint.new(0.6,1),NumberSequenceKeypoint.new(1,1)})},br)local bt
+=af:Create(bs,TweenInfo.new(1.6,Enum.EasingStyle.Linear,Enum.EasingDirection.Out
+,-1,false,0.6),{Offset=Vector2.new(1,0)})bt:Play()ar(bh.Destroying,function()bt:
+Cancel()end)task.spawn(function()pcall(function()game:GetService(
+'\067\111\110\116\101\110\116\080\114\111\118\105\100\101\114'):PreloadAsync({bq})end)end)local bu=aq('\084\101\120\116\066\117\116\116\111\110',{Text=ap(
+'\080\117\108\097\114\032\097\110\105\109\097\u{e7}\u{e3}\111','\083\107\105\112\032\097\110\105\109\097\116\105\111\110'),Position=UDim2.fromScale(0.3,0.93),
+Size=UDim2.fromScale(0.4,0.055),BackgroundColor3=am.tile,TextColor3=am.text,Font
+=Enum.Font.GothamMedium,TextSize=11,ZIndex=52},bh)at(bu,8)ar(bu.Activated,
+function()bf=true if be then bh:Destroy()else bu.Text=ap(
+'\065\103\117\097\114\100\097\110\100\111\032\102\117\110\u{e7}\u{f5}\101\115\u{2026}','\087\097\105\116\105\110\103\032\102\111\114\032\102\101\097\116\117\114\101\115\u{2026}')bu.Active=
+false end end)local bv=aq('\084\101\120\116\066\117\116\116\111\110',{Text=ap('\070\101\099\104\097\114','\067\108\111\115\101'),Position=UDim2
+.new(1,-88,0,12),Size=UDim2.fromOffset(76,32),BackgroundColor3=am.tile,
+TextColor3=am.text,Font=Enum.Font.Gotham,TextSize=12,ZIndex=52},bh)at(bv,8)ar(bv
+.Activated,function()ab.unload()end)local function bw(bx,by,bz)if not al then
+error('\073\110\105\116\105\097\108\105\122\097\116\105\111\110\032\099\097\110\099\101\108\108\101\100')end bk.Text=ap(by,bz)bo.Text=string.format(
+'\037\100\037\037',math.floor(bx*100))if ab.progress then ab.progress(0.43+0.57*bx,by,bz)end
+as(bm,{Size=UDim2.fromScale(bx,1)})game:GetService('\082\117\110\083\101\114\118\105\099\101').Heartbeat:Wait(
+)end aY()bw(0.08,'\080\114\101\112\097\114\097\110\100\111\032\097\032\105\110\116\101\114\102\097\099\101\u{2026}',
+'\080\114\101\112\097\114\105\110\103\032\116\104\101\032\105\110\116\101\114\102\097\099\101\u{2026}')local bx={}function bx.amount(by)if type(by)~=
+'\115\116\114\105\110\103'then return nil end by=by:gsub('\060\091\094\062\093\042\062',''):gsub('\037\115',''):gsub('\094\047','')
+:upper()local bz,bA=by:match('\094\040\037\100\043\091\046\044\093\063\037\100\042\041\040\091\075\077\066\084\093\063\041\036')if not bz then return
+nil end local bB=tonumber((bz:gsub('\044','\046')))local bC=({K=1e3,M=1e6,B=1e9,T=1e12
+})[bA]or 1 bB=bB and bB*bC return bB and bB<math.huge and bB or nil end function
+bx.target(by,bz,bA,bB)if by=='\102\105\120\101\100'then return bz and bz>0 and bz or nil end if
+not bA or not bB then return nil end return math.max(0,bA-bB)end function bx.
+decide(by,bz,bA,bB)if not by or bz==nil or bA==nil then return'\119\097\105\116\105\110\103'end if by
+>=bz then return'\114\101\097\099\104\101\100'end if bA<=bB then return'\100\117\114\097\098\105\108\105\116\121'end return'\115\116\114\105\107\101'
+end local by=function(by)assert(game.GameId==10771858221 and(game.PlaceId==
+134300430579862 or game.PlaceId==106591831833975),'\087\114\111\110\103\032\103\097\109\101')local bz,bA=by.ui
+,by.T local bB=by.section('\070\097\114\109')local bC=by.section('\077\111\118\105\109\101\110\116\111')local bD,bE,bF=
+false,false,false bD=true local bG,bH={},setmetatable({},{__mode='\107'})local bI={
+}local bJ,bK,bL,bM='\100\097\105\108\121',1000,10,0.8 local bN,bO,bP=nil,0,0 local bQ=ag:
+WaitForChild('\080\108\097\121\101\114\071\117\105')local function bR(bS,bT)bG[#bG+1]=bS:Connect(bT)end
+local function bS(bT)local bU=bQ for bW in bT:gmatch('\091\094\047\093\043')do bU=bU and bU:
+FindFirstChild(bW)end return bU end local bT='\077\105\110\083\099\114\101\101\110\071\117\105\047\070\111\114\103\101\071\097\109\101\086\105\101\119\047'local
+function bU(bW)if not bW or not bW:IsA('\071\117\105\079\098\106\101\099\116')then return false end local
+bX=bW while bX and bX~=bQ do if bX:IsA('\071\117\105\079\098\106\101\099\116')and not bX.Visible then
+return false end if bX:IsA('\083\099\114\101\101\110\071\117\105')and not bX.Enabled then return false end
+bX=bX.Parent end return bX==bQ end local function bW(bX)local bY=bS(bT..bX)
+return bY and bU(bY)and bx.amount(bY.Text)or nil end local function bX(bY)if not
+bU(bY)or not bY:IsA('\071\117\105\066\117\116\116\111\110')or not bY.Active then return false end if type(
+getconnections)~='\102\117\110\099\116\105\111\110'then return false end for bZ,b_ in ipairs({bY.
+Activated,bY.MouseButton1Click})do local b0,b1=pcall(getconnections,b_)if b0
+then for b2,b3 in ipairs(b1)do if b3.Enabled~=false and type(b3.Function)==
+'\102\117\110\099\116\105\111\110'then return pcall(b3.Function,nil,1)end end end end return false end
+local bY=bz.label(bB,'\084\101\120\116\076\097\098\101\108',bA(
+'\069\110\116\114\101\032\110\097\032\112\097\114\116\105\100\097\032\101\032\117\115\101\032\097\032\102\111\114\106\097\032\112\097\114\097\032\105\110\105\099\105\097\114\046',
+'\069\110\116\101\114\032\097\032\109\097\116\099\104\032\097\110\100\032\117\115\101\032\116\104\101\032\102\111\114\103\101\032\116\111\032\098\101\103\105\110\046'),58,1)bz.label(bB,'\084\101\120\116\076\097\098\101\108',bA(
+'\070\111\114\106\097\032\097\116\u{e9}\032\097\108\099\097\110\u{e7}\097\114\032\097\032\109\101\116\097\032\101\032\112\097\117\115\097\046\032\085\115\097\032\111\032\118\097\108\111\114\032\109\111\115\116\114\097\100\111\032\112\101\108\111\032\106\111\103\111\059\032\118\097\108\111\114\101\115\032\097\098\114\101\118\105\097\100\111\115\032\115\u{e3}\111\032\097\112\114\111\120\105\109\097\100\111\115\046\032\078\u{e3}\111\032\102\105\120\097\032\111\032\114\101\115\117\108\116\097\100\111\032\097\108\101\097\116\u{f3}\114\105\111\032\110\101\109\032\118\101\110\100\101\032\115\117\097\032\101\115\112\097\100\097\046'
+,
+"\070\111\114\103\101\115\032\117\110\116\105\108\032\114\101\097\099\104\105\110\103\032\116\104\101\032\116\097\114\103\101\116\044\032\116\104\101\110\032\112\097\117\115\101\115\046\032\085\115\101\115\032\116\104\101\032\103\097\109\101\039\115\032\100\105\115\112\108\097\121\101\100\032\118\097\108\117\101\059\032\097\098\098\114\101\118\105\097\116\101\100\032\118\097\108\117\101\115\032\097\114\101\032\097\112\112\114\111\120\105\109\097\116\101\046\032\068\111\101\115\032\110\111\116\032\102\105\120\032\114\097\110\100\111\109\032\111\117\116\099\111\109\101\115\032\111\114\032\115\101\108\108\032\121\111\117\114\032\115\119\111\114\100\046"
+),76,2)local bZ,b_=bz.checkbox(bB,bA('\065\117\116\111\032\102\111\114\106\097\032\097\116\u{e9}\032\097\032\109\101\116\097',
+'\065\117\116\111\032\102\111\114\103\101\032\116\111\032\116\097\114\103\101\116'),3)bI.auto=b_ b_(false)local function b0(b1)bE=false bN=
+nil b_(false)if b1 then bY.Text=b1 end end bR(bZ.Activated,function()if game.
+PlaceId~=106591831833975 then bY.Text=bA(
+'\069\115\116\097\032\102\117\110\u{e7}\u{e3}\111\032\101\115\116\u{e1}\032\100\105\115\112\111\110\u{ed}\118\101\108\032\110\097\032\112\097\114\116\105\100\097\046',
+'\084\104\105\115\032\102\101\097\116\117\114\101\032\105\115\032\097\118\097\105\108\097\098\108\101\032\105\110\032\116\104\101\032\109\097\116\099\104\046')return end if type(getconnections)~=
+'\102\117\110\099\116\105\111\110'then bY.Text=bA(
+'\083\101\117\032\101\120\101\099\117\116\111\114\032\110\u{e3}\111\032\111\102\101\114\101\099\101\032\097\099\101\115\115\111\032\097\111\115\032\099\111\110\116\114\111\108\101\115\032\100\097\032\102\111\114\106\097\046',
+'\089\111\117\114\032\101\120\101\099\117\116\111\114\032\099\097\110\110\111\116\032\097\099\099\101\115\115\032\116\104\101\032\102\111\114\103\101\032\099\111\110\116\114\111\108\115\046')return end bE=not bE bN=nil bO
+=0 b_(bE)bY.Text=bE and bA(
+'\065\103\117\097\114\100\097\110\100\111\032\097\032\101\115\112\097\100\097\032\101\032\111\032\098\111\116\u{e3}\111\032\100\101\032\102\111\114\106\097\114\u{2026}',
+'\087\097\105\116\105\110\103\032\102\111\114\032\116\104\101\032\115\119\111\114\100\032\097\110\100\032\102\111\114\103\101\032\098\117\116\116\111\110\u{2026}')or bA('\070\111\114\106\097\032\112\097\117\115\097\100\097\046',
+'\070\111\114\103\105\110\103\032\112\097\117\115\101\100\046')end)local b1=bz.button(bB,bA('\077\101\116\097\058\032\105\109\112\111\115\116\111\032\114\101\115\116\097\110\116\101\032\100\111\032\100\105\097',
+'\084\097\114\103\101\116\058\032\114\101\109\097\105\110\105\110\103\032\100\097\105\108\121\032\116\097\120'),4)bR(b1.Activated,function()bJ=bJ=='\100\097\105\108\121'and
+'\102\105\120\101\100'or'\100\097\105\108\121'b0()b1.Text=bJ=='\100\097\105\108\121'and bA('\077\101\116\097\058\032\105\109\112\111\115\116\111\032\114\101\115\116\097\110\116\101\032\100\111\032\100\105\097',
+'\084\097\114\103\101\116\058\032\114\101\109\097\105\110\105\110\103\032\100\097\105\108\121\032\116\097\120')or bA('\077\101\116\097\058\032\118\097\108\111\114\032\102\105\120\111','\084\097\114\103\101\116\058\032\102\105\120\101\100\032\118\097\108\117\101')end
+)local function b2(b3,b4,b5,b6,b7,b8,b9)bz.label(b3,'\084\101\120\116\076\097\098\101\108',bA(b4,b5),38,b7)
+local c=bz.label(b3,'\084\101\120\116\066\111\120',tostring(b6),42,b7+1)local ca=tostring(b6)bR(c.
+FocusLost,function()local cb=b8(c.Text)if cb then ca=c.Text b9(cb)else c.Text=ca
+end end)return c end b2(bB,'\086\097\108\111\114\032\102\105\120\111\032\040\101\120\046\058\032\049\048\048\048\044\032\050\053\075\044\032\049\046\053\077\041',
+'\070\105\120\101\100\032\118\097\108\117\101\032\040\101\046\103\046\032\049\048\048\048\044\032\050\053\075\044\032\049\046\053\077\041',bK,5,function(b3)local b4=bx.amount(b3)
+return b4 and b4>0 and b4 end,function(b3)bK=b3 b0()end)b2(bB,
+'\080\097\114\097\114\032\113\117\097\110\100\111\032\097\032\100\117\114\097\098\105\108\105\100\097\100\101\032\099\104\101\103\097\114\032\097\032\040\048\u{2013}\049\048\048\041',
+'\083\116\111\112\032\119\104\101\110\032\100\117\114\097\098\105\108\105\116\121\032\114\101\097\099\104\101\115\032\040\048\u{2013}\049\048\048\041',bL,7,function(b3)local b4=
+tonumber(b3)return b4 and b4==b4 and b4>=0 and b4<=100 and math.floor(b4)end,
+function(b3)bL=b3 end)b2(bB,'\073\110\116\101\114\118\097\108\111\032\101\110\116\114\101\032\103\111\108\112\101\115\044\032\101\109\032\115\101\103\117\110\100\111\115\032\040\048\046\052\u{2013}\053\041'
+,'\083\116\114\105\107\101\032\105\110\116\101\114\118\097\108\044\032\105\110\032\115\101\099\111\110\100\115\032\040\048\046\052\u{2013}\053\041',bM,9,function(b3)local b4=
+tonumber(b3)return b4 and b4==b4 and b4>=0.4 and b4<=5 and b4 end,function(b3)bM
+=b3 end)local b3=bz.label(bB,'\084\101\120\116\076\097\098\101\108','',85,11)local b4=bz.button(bB,bA(
+'\082\101\116\105\114\097\114\032\097\032\101\115\112\097\100\097\032\100\097\032\102\111\114\106\097','\084\097\107\101\032\115\119\111\114\100\032\102\114\111\109\032\102\111\114\103\101'),12)bR(b4.Activated,function
+()b0()bY.Text=bX(bS(bT..'\070\111\114\103\101\077\111\100\101\072\105\110\116\115\086\050\047\075\101\121\072\105\110\116\115\047\084\097\107\101\083\119\111\114\100'))and bA(
+'\082\101\116\105\114\097\100\097\032\115\111\108\105\099\105\116\097\100\097\032\097\111\032\106\111\103\111\046','\083\119\111\114\100\032\114\101\116\114\105\101\118\097\108\032\114\101\113\117\101\115\116\101\100\046')or bA(
+'\069\110\116\114\101\032\110\097\032\102\111\114\106\097\032\099\111\109\032\117\109\097\032\101\115\112\097\100\097\032\112\097\114\097\032\114\101\116\105\114\u{e1}\045\108\097\046',
+'\069\110\116\101\114\032\116\104\101\032\102\111\114\103\101\032\119\105\116\104\032\097\032\115\119\111\114\100\032\116\111\032\114\101\116\114\105\101\118\101\032\105\116\046')end)bz.label(bB,'\084\101\120\116\076\097\098\101\108',bA(
+'\080\101\114\107\115\044\032\114\101\114\114\111\108\097\103\101\109\032\101\032\101\115\099\097\112\101\032\101\109\032\117\109\032\103\111\108\112\101\032\097\105\110\100\097\032\112\114\101\099\105\115\097\109\032\100\101\032\100\097\100\111\115\032\100\111\115\032\099\111\110\116\114\111\108\101\115\046\032\069\115\116\097\032\118\101\114\115\u{e3}\111\032\110\u{e3}\111\032\097\108\116\101\114\097\032\111\032\100\097\110\111\032\110\101\109\032\097\110\117\110\099\105\097\032\101\115\115\097\115\032\102\117\110\u{e7}\u{f5}\101\115\032\099\111\109\111\032\112\114\111\110\116\097\115\046'
+,
+"\080\101\114\107\115\044\032\114\101\114\111\108\108\115\032\097\110\100\032\111\110\101\045\104\105\116\032\101\115\099\097\112\101\032\115\116\105\108\108\032\110\101\101\100\032\099\111\110\116\114\111\108\032\100\097\116\097\046\032\084\104\105\115\032\118\101\114\115\105\111\110\032\100\111\101\115\032\110\111\116\032\099\104\097\110\103\101\032\100\097\109\097\103\101\032\111\114\032\097\100\118\101\114\116\105\115\101\032\116\104\101\115\101\032\102\101\097\116\117\114\101\115\032\097\115\032\114\101\097\100\121\046"
+),76,13)local b5,b6=bz.checkbox(bC,bA('\078\111\099\108\105\112\032\u{b7}\032\097\116\114\097\118\101\115\115\097\114\032\099\111\108\105\115\u{f5}\101\115',
+'\078\111\099\108\105\112\032\u{b7}\032\112\097\115\115\032\116\104\114\111\117\103\104\032\099\111\108\108\105\115\105\111\110\115'),2)b6(false)bz.label(bC,'\084\101\120\116\076\097\098\101\108',bA(
+'\082\101\115\116\097\117\114\097\032\097\115\032\099\111\108\105\115\u{f5}\101\115\032\097\111\032\100\101\115\108\105\103\097\114\044\032\102\101\099\104\097\114\032\111\032\104\117\098\032\111\117\032\114\101\110\097\115\099\101\114\046',
+"\082\101\115\116\111\114\101\115\032\099\111\108\108\105\115\105\111\110\115\032\119\104\101\110\032\100\105\115\097\098\108\101\100\044\032\099\108\111\115\105\110\103\032\116\104\101\032\104\117\098\032\111\114\032\114\101\115\112\097\119\110\105\110\103\046"),48,1)
+local function b7()for b8,b9 in pairs(bH)do pcall(function()b8.CanCollide=b9 end
+)bH[b8]=nil end end bR(b5.Activated,function()bF=not bF b6(bF)if not bF then b7(
+)end end)bR(ag.CharacterAdded,function()b0()b7()end)bR(game:GetService(
+'\082\117\110\083\101\114\118\105\099\101').Stepped,function()if not bD or not bF then return end local b8=ag.
+Character if b8 then for b9,c in ipairs(b8:GetDescendants())do if c:IsA(
+'\066\097\115\101\080\097\114\116')then if bH[c]==nil then bH[c]=c.CanCollide end c.CanCollide=false end
+end end end)local function b8()b0(bA('\065\117\116\111\109\097\u{e7}\u{f5}\101\115\032\112\097\117\115\097\100\097\115\046',
+'\065\117\116\111\109\097\116\105\111\110\115\032\112\097\117\115\101\100\046'))bF=false b6(false)b7()end by.quick(b8)bR(bz.button(bC,bA(
+'\080\097\114\097\114\032\116\117\100\111\032\101\032\114\101\115\116\097\117\114\097\114\032\099\111\108\105\115\u{f5}\101\115','\083\116\111\112\032\097\108\108\032\097\110\100\032\114\101\115\116\111\114\101\032\099\111\108\108\105\115\105\111\110\115'),3).
+Activated,b8)by.attach(function()bD=false bE=false bF=false b7()for b9,c in
+ipairs(bG)do c:Disconnect()end end)task.spawn(function()while bD do local b9=
+pcall(function()local b9=bW('\070\111\114\103\101\072\117\100\047\083\101\108\101\099\116\101\100\083\119\111\114\100\080\097\110\101\108\047\086\097\108\117\101\076\097\098\101\108')local c=bW(
+'\070\111\114\103\101\072\117\100\047\070\111\114\103\101\084\111\112\072\117\100\047\084\111\112\067\101\110\116\101\114\072\117\100\047\071\111\108\100\071\114\111\117\112\047\084\097\120\065\109\111\117\110\116')local ca=bW(
+'\070\111\114\103\101\072\117\100\047\070\111\114\103\101\084\111\112\072\117\100\047\084\111\112\067\101\110\116\101\114\072\117\100\047\071\111\108\100\071\114\111\117\112\047\071\111\108\100\065\109\111\117\110\116\076\097\098\101\108')local cb=bS(bT..
+'\070\111\114\103\101\072\117\100\047\083\101\108\101\099\116\101\100\083\119\111\114\100\080\097\110\101\108\047\068\117\114\097\098\105\108\105\116\121\066\097\114\047\068\117\114\097\098\105\108\105\116\121\086\097\108\117\101')local cc=cb and bU(
+cb)and tonumber(cb.Text:match('\094\040\037\100\043\041\037\115\042\047'))or nil local cd=bx.target(bJ,bK,c,ca
+)b3.Text=bA('\069\115\112\097\100\097\058\032','\083\119\111\114\100\058\032')..tostring(b9 or'\u{2014}')..bA('\032\124\032\077\101\116\097\058\032',
+'\032\124\032\084\097\114\103\101\116\058\032')..tostring(cd or'\u{2014}')..bA('\n\068\117\114\097\098\105\108\105\100\097\100\101\058\032',
+'\n\068\117\114\097\098\105\108\105\116\121\058\032')..tostring(cc or'\u{2014}')if not bE then return end local ce=
+ag.Character local cf=ce and ce:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if not cf or cf
+.Health<=0 then b0(bA('\065\103\117\097\114\100\097\110\100\111\032\114\101\110\097\115\099\105\109\101\110\116\111\046\032\082\101\097\116\105\118\101\032\113\117\097\110\100\111\032\101\115\116\105\118\101\114\032\112\114\111\110\116\111\046',
+'\087\097\105\116\105\110\103\032\102\111\114\032\114\101\115\112\097\119\110\046\032\082\101\045\101\110\097\098\108\101\032\119\104\101\110\032\114\101\097\100\121\046'))return end local cg=bx.decide(b9,
+cd,cc,bL)if cg=='\114\101\097\099\104\101\100'then b0(bA('\077\101\116\097\032\097\108\099\097\110\u{e7}\097\100\097\046\032\070\111\114\106\097\032\112\097\117\115\097\100\097\046',
+'\084\097\114\103\101\116\032\114\101\097\099\104\101\100\046\032\070\111\114\103\105\110\103\032\112\097\117\115\101\100\046'))return end if cg=='\100\117\114\097\098\105\108\105\116\121'then b0(bA(
+'\082\101\115\101\114\118\097\032\100\101\032\100\117\114\097\098\105\108\105\100\097\100\101\032\097\116\105\110\103\105\100\097\046\032\082\101\112\097\114\101\032\097\032\101\115\112\097\100\097\046',
+'\068\117\114\097\098\105\108\105\116\121\032\114\101\115\101\114\118\101\032\114\101\097\099\104\101\100\046\032\082\101\112\097\105\114\032\121\111\117\114\032\115\119\111\114\100\046'))return end if cg=='\119\097\105\116\105\110\103'
+then bY.Text=bA('\065\103\117\097\114\100\097\110\100\111\032\111\115\032\118\097\108\111\114\101\115\032\100\097\032\101\115\112\097\100\097\032\101\032\100\097\032\109\101\116\097\u{2026}',
+'\087\097\105\116\105\110\103\032\102\111\114\032\115\119\111\114\100\032\097\110\100\032\116\097\114\103\101\116\032\118\097\108\117\101\115\u{2026}')return end local ch=bS(bT..
+'\070\111\114\103\101\077\111\100\101\072\105\110\116\115\086\050\047\075\101\121\072\105\110\116\115\047\083\116\114\105\107\101')if not bU(ch)then bY.Text=bA(
+'\069\110\116\114\101\032\110\097\032\102\111\114\106\097\059\032\111\032\098\111\116\u{e3}\111\032\100\101\032\103\111\108\112\101\032\112\114\101\099\105\115\097\032\101\115\116\097\114\032\100\105\115\112\111\110\u{ed}\118\101\108\046',
+'\069\110\116\101\114\032\116\104\101\032\102\111\114\103\101\059\032\116\104\101\032\115\116\114\105\107\101\032\098\117\116\116\111\110\032\109\117\115\116\032\098\101\032\097\118\097\105\108\097\098\108\101\046')return end local ci=bS(
+bT..'\070\111\114\103\101\072\117\100\047\083\101\108\101\099\116\101\100\083\119\111\114\100\080\097\110\101\108\047\076\101\118\101\108\076\097\098\101\108')local cj=bS(bT..
+'\070\111\114\103\101\072\117\100\047\083\101\108\101\099\116\101\100\083\119\111\114\100\080\097\110\101\108\047\083\116\114\105\107\101\115\076\097\098\101\108')local ck=tostring(b9)..'\058'..tostring(
+cc)..'\058'..(ci and ci.Text or'')..'\058'..(cj and cj.Text or'')if bN then if bN.
+signature~=ck then bN=nil bO=0 elseif os.clock()-bN.time<3 then return else bN=
+nil bO+=1 if bO>=3 then b0(bA(
+'\079\032\106\111\103\111\032\110\u{e3}\111\032\099\111\110\102\105\114\109\111\117\032\111\115\032\103\111\108\112\101\115\046\032\082\101\101\110\116\114\101\032\110\097\032\102\111\114\106\097\032\101\032\116\101\110\116\101\032\110\111\118\097\109\101\110\116\101\046',
+"\084\104\101\032\103\097\109\101\032\100\105\100\032\110\111\116\032\099\111\110\102\105\114\109\032\115\116\114\105\107\101\115\046\032\082\101\045\101\110\116\101\114\032\116\104\101\032\102\111\114\103\101\032\097\110\100\032\116\114\121\032\097\103\097\105\110\046"))return
+end end end if os.clock()-bP<bM then return end bN={signature=ck,time=os.clock()
+}bP=os.clock()if not bX(ch)then b0(bA(
+'\078\u{e3}\111\032\102\111\105\032\112\111\115\115\u{ed}\118\101\108\032\097\099\105\111\110\097\114\032\111\032\103\111\108\112\101\032\110\101\115\116\101\032\101\120\101\099\117\116\111\114\046',
+'\067\111\117\108\100\032\110\111\116\032\116\114\105\103\103\101\114\032\097\032\115\116\114\105\107\101\032\119\105\116\104\032\116\104\105\115\032\101\120\101\099\117\116\111\114\046'))return end bY.Text=bA(
+'\070\111\114\106\097\110\100\111\032\101\032\097\103\117\097\114\100\097\110\100\111\032\097\116\117\097\108\105\122\097\u{e7}\u{e3}\111\032\100\111\032\106\111\103\111\u{2026}',
+"\070\111\114\103\105\110\103\032\097\110\100\032\119\097\105\116\105\110\103\032\102\111\114\032\116\104\101\032\103\097\109\101\039\115\032\117\112\100\097\116\101\u{2026}")end)if not b9 then b0(bA(
+"\065\032\105\110\116\101\114\102\097\099\101\032\100\111\032\106\111\103\111\032\109\117\100\111\117\046\032\082\101\097\098\114\097\032\097\032\102\111\114\106\097\032\097\110\116\101\115\032\100\101\032\116\101\110\116\097\114\032\110\111\118\097\109\101\110\116\101\046",
+"\084\104\101\032\103\097\109\101\032\105\110\116\101\114\102\097\099\101\032\099\104\097\110\103\101\100\046\032\082\101\111\112\101\110\032\116\104\101\032\102\111\114\103\101\032\098\101\102\111\114\101\032\116\114\121\105\110\103\032\097\103\097\105\110\046"))end task.
+wait(0.2)end end)end local bz,bA,bB=false,nil,false local bC=task.spawn(function
+()bz,bA=pcall(by,{ui=aP,page=aO('\070\097\114\109'),T=function(bC,bD)return ab.language==
+'\112\116'and bC or bD end,progress=bw,attach=function(bC)aj=bC end,section=aO,quick=
+function(bC)ak=bC end})bB=true end)local bD=os.clock()+45 while al and not bB
+and os.clock()<bD do task.wait(0.05)end if not bB then pcall(task.cancel,bC)bz=
+false bA=ap('\084\101\109\112\111\032\108\105\109\105\116\101\032\100\101\032\052\053\032\115\101\103\117\110\100\111\115\032\101\120\099\101\100\105\100\111\046\032\u{da}\108\116\105\109\097\032\101\116\097\112\097\058\032',
+'\052\053\045\115\101\099\111\110\100\032\116\105\109\101\111\117\116\046\032\076\097\115\116\032\115\116\097\103\101\058\032')..bk.Text end if not al then return end if not
+bz then if aj then pcall(aj)aj=nil end bj.Text=ap(
+'\078\u{e3}\111\032\102\111\105\032\112\111\115\115\u{ed}\118\101\108\032\099\097\114\114\101\103\097\114\032\097\115\032\102\117\110\u{e7}\u{f5}\101\115',
+'\067\111\117\108\100\032\110\111\116\032\108\111\097\100\032\116\104\101\032\102\101\097\116\117\114\101\115')bk.Text=ap(
+'\070\101\099\104\101\032\111\032\112\097\105\110\101\108\032\101\032\116\101\110\116\101\032\110\111\118\097\109\101\110\116\101\046\032\068\101\116\097\108\104\101\115\058\032',
+'\067\108\111\115\101\032\116\104\101\032\112\097\110\101\108\032\097\110\100\032\116\114\121\032\097\103\097\105\110\046\032\068\101\116\097\105\108\115\058\032')..tostring(bA)bo.Text=ap(
+'\067\097\114\114\101\103\097\109\101\110\116\111\032\105\110\116\101\114\114\111\109\112\105\100\111','\076\111\097\100\105\110\103\032\105\110\116\101\114\114\117\112\116\101\100')ab.ready()return end local
+function bE(bF,bG)local bH,bI,bJ=false,false,nil local bK=task.spawn(function()
+bI,bJ=pcall(bF)bH=true end)local bL=os.clock()+bG while al and not bH and os.
+clock()<bL do task.wait(0.05)end if not bH then pcall(task.cancel,bK)return
+false,ap('\084\101\109\112\111\032\108\105\109\105\116\101\032\101\120\099\101\100\105\100\111','\084\105\109\101\032\108\105\109\105\116\032\101\120\099\101\101\100\101\100')end return bI,bJ end bw(
+0.92,'\077\111\110\116\097\110\100\111\032\111\115\032\097\106\117\115\116\101\115\032\100\101\032\116\101\108\097\u{2026}','\066\117\105\108\100\105\110\103\032\100\105\115\112\108\097\121\032\115\101\116\116\105\110\103\115\u{2026}')
+local bF local bG,bH=bE(function()local bG=aO('\065\106\117\115\116\101\115')a_(bG)local bH=aP.
+button(bG,ap('\u{1f1e7}\u{1f1f7}\032\032\073\100\105\111\109\097\058\032\080\111\114\116\117\103\117\u{ea}\115\032\032\u{b7}\032\032\065\108\116\101\114\097\114',
+'\u{1f1fa}\u{1f1f8}\032\032\076\097\110\103\117\097\103\101\058\032\069\110\103\108\105\115\104\032\032\u{b7}\032\032\067\104\097\110\103\101'),870)ar(bH.Activated,
+function()if type(ab.chooseLanguage)=='\102\117\110\099\116\105\111\110'then ab.chooseLanguage()end end)
+aP.label(bG,'\084\101\120\116\076\097\098\101\108',ap(
+'\084\114\111\099\097\114\032\111\032\105\100\105\111\109\097\032\114\101\097\098\114\101\032\111\032\112\097\105\110\101\108\032\099\111\109\032\097\115\032\097\117\116\111\109\097\u{e7}\u{f5}\101\115\032\112\097\117\115\097\100\097\115\046',
+'\067\104\097\110\103\105\110\103\032\108\097\110\103\117\097\103\101\032\114\101\111\112\101\110\115\032\116\104\101\032\112\097\110\101\108\032\119\105\116\104\032\097\117\116\111\109\097\116\105\111\110\032\112\097\117\115\101\100\046'),44,871)aP.label(
+bG,'\084\101\120\116\076\097\098\101\108',ab.language=='\112\116'and
+'\084\111\113\117\101\032\065\058\032\097\098\114\105\114\047\102\101\099\104\097\114\046\032\083\101\103\117\114\101\032\048\044\054\053\115\032\101\032\115\111\108\116\101\058\032\112\097\114\097\114\032\097\117\116\111\109\097\u{e7}\u{f5}\101\115\046\032\065\114\114\097\115\116\101\058\032\109\111\118\101\114\046\032\082\105\103\104\116\067\116\114\108\058\032\112\097\105\110\101\108\046'
+or
+"\084\097\112\032\065\058\032\116\111\103\103\108\101\032\112\097\110\101\108\046\032\072\111\108\100\032\048\046\054\053\115\032\097\110\100\032\114\101\108\101\097\115\101\058\032\115\116\111\112\032\097\117\116\111\109\097\116\105\111\110\115\046\032\068\114\097\103\058\032\109\111\118\101\046\032\082\105\103\104\116\067\116\114\108\058\032\112\097\110\101\108\046"
+,68,900)local bI=aP.label(bG,'\084\101\120\116\066\111\120','\069\066\065\053\070\070',40,902)bI.ClearTextOnFocus=false
+aP.label(bG,'\084\101\120\116\076\097\098\101\108',ab.language=='\112\116'and
+'\067\111\114\032\100\101\032\100\101\115\116\097\113\117\101\058\032\104\101\120\097\100\101\099\105\109\097\108\032\040\101\120\046\058\032\070\070\067\065\052\050\041'or
+'\065\099\099\101\110\116\032\099\111\108\111\114\058\032\104\101\120\097\100\101\099\105\109\097\108\032\040\101\046\103\046\032\070\070\067\065\052\050\041',30,901)local bJ=
+'\065\110\111\110\072\117\098\095\069\110\100\108\101\115\115\070\111\114\103\101\095\084\104\101\109\101\046\106\115\111\110'local bK='\065\109\101\116\104\121\115\116'local bL={Amethyst={'\048\067\048\067\049\048'
+,'\050\055\049\056\051\053','\057\054\051\067\068\067','\070\070\070\053\070\070','\067\065\066\052\068\056','\069\066\065\053\070\070','\049\057\048\070\050\051'},Potato={'\050\051\049\070\049\057',
+'\052\049\051\054\050\055','\055\052\053\056\051\049','\070\067\070\054\069\050','\068\053\067\051\065\051','\069\066\065\053\070\070','\051\048\050\055\049\068'},Bloodmoon={'\049\055\048\067\049\051',
+'\051\048\049\051\049\070','\054\066\050\054\051\068','\070\070\069\065\070\048','\068\050\065\048\066\048','\070\070\052\053\054\056','\050\051\048\070\049\065'},Midnight={'\049\048\049\051\049\069',
+'\049\068\050\052\051\054','\051\053\052\054\054\053','\069\068\070\051\070\070','\065\052\066\051\067\067','\055\051\057\070\070\070','\049\053\049\066\050\065'},Emerald={'\048\066\049\057\049\054',
+'\049\052\050\069\050\054','\050\066\053\057\052\055','\069\054\070\070\070\051','\057\069\067\054\066\051','\053\054\068\068\065\048','\049\048\050\052\049\069'},Arctic={'\049\049\049\066\050\054','\049\067\050\068\051\068'
+,'\051\054\053\049\054\065','\069\066\070\056\070\070','\065\057\067\055\068\065','\055\057\068\057\070\070','\049\055\050\051\051\049'}}local function bM(bN)return
+Color3.fromRGB(tonumber(bN:sub(1,2),16),tonumber(bN:sub(3,4),16),tonumber(bN:
+sub(5,6),16))end local function bN()if type(writefile)=='\102\117\110\099\116\105\111\110'then task.
+spawn(function()pcall(writefile,bJ,ae:JSONEncode({preset=bK,hex=bI.Text}))end)
+end end local function bO(bP)if type(bP)~='\115\116\114\105\110\103'or not bP:match(
+'\094\037\120\037\120\037\120\037\120\037\120\037\120\036')then return false end ao=Color3.fromRGB(tonumber(bP:sub(1,2),16
+),tonumber(bP:sub(3,4),16),tonumber(bP:sub(5,6),16))am.accent=ao aF.
+BackgroundColor3=ao az.BackgroundColor3=ao aN(aJ)for bQ,bR in ipairs(aQ)do bR()
+end for bQ,bR in pairs(aH)do bR.ScrollBarImageColor3=ao end bI.Text=bP return
+true end local function bP(bQ)local bR=bL[bQ]if not bR then return end bK=bQ for
+bS,bT in ipairs({'\100\097\114\107','\116\105\108\101','\101\100\103\101','\116\101\120\116','\109\117\116\101\100','\097\099\099\101\110\116','\115\105\100\101\098\097\114'})do am[
+bT]=bM(bR[bS])end ao=am.accent for bS,bT in pairs(an)do if bS.Parent then for bU
+,bW in pairs(bT)do bS[bU]=am[bW]end end end local bS=aw:FindFirstChildOfClass(
+'\085\073\071\114\097\100\105\101\110\116')if bS then bS.Color=ColorSequence.new(am.tile,am.dark)end bO(bR[6])
+end aP.label(bG,'\084\101\120\116\076\097\098\101\108',ap('\084\069\077\065\083\032\080\082\079\078\084\079\083','\084\072\069\077\069\032\080\082\069\083\069\084\083'),32,880)for bQ,bR
+in ipairs({'\065\109\101\116\104\121\115\116','\080\111\116\097\116\111','\066\108\111\111\100\109\111\111\110','\077\105\100\110\105\103\104\116','\069\109\101\114\097\108\100','\065\114\099\116\105\099'})do
+local bS=aP.button(bG,bR,880+bQ)ar(bS.Activated,function()bP(bR)bN()end)end bF=
+function()if type(readfile)=='\102\117\110\099\116\105\111\110'then local bQ=readfile(bJ)if type(bQ)==
+'\115\116\114\105\110\103'and#bQ<=2048 then local bR=ae:JSONDecode(bQ)if al and bI.Parent and
+type(bR)=='\116\097\098\108\101'then if bL[bR.preset]then bP(bR.preset)end bO(bR.hex)end end
+end end ar(bI.FocusLost,function()local bQ=bI.Text:gsub('\035',''):upper()if bO(bQ)
+then bN()end end)end,5)if not al then return end bw(0.96,
+'\065\106\117\115\116\097\110\100\111\032\111\032\112\097\105\110\101\108\032\u{e0}\032\115\117\097\032\116\101\108\097\u{2026}',
+'\070\105\116\116\105\110\103\032\116\104\101\032\112\097\110\101\108\032\116\111\032\121\111\117\114\032\115\099\114\101\101\110\u{2026}')local bI,bJ=pcall(aY)if not bI then
+aU=table.clone(aT)pcall(aY)end local bK if not bG or not bI then bK=ap(
+'\065\106\117\115\116\101\115\032\118\105\115\117\097\105\115\032\105\110\099\111\109\112\108\101\116\111\115\058\032','\083\111\109\101\032\100\105\115\112\108\097\121\032\115\101\116\116\105\110\103\115\032\102\097\105\108\101\100\058\032')..tostring(bH
+or bJ)aE.Text=bK warn('\091\065\110\111\110\072\117\098\032'..aa..'\093\032'..bK)end bw(1,
+'\080\097\105\110\101\108\032\112\114\111\110\116\111\046\032\065\115\032\102\117\110\u{e7}\u{f5}\101\115\032\101\115\116\u{e3}\111\032\112\097\117\115\097\100\097\115\046',
+'\080\097\110\101\108\032\114\101\097\100\121\046\032\070\101\097\116\117\114\101\115\032\097\114\101\032\112\097\117\115\101\100\046')bj.Text=ap('\083\101\117\032\112\097\105\110\101\108\032\101\115\116\u{e1}\032\112\114\111\110\116\111',
+'\089\111\117\114\032\112\097\110\101\108\032\105\115\032\114\101\097\100\121')be=true if bg()then bh:Destroy()else task.spawn(function()
+while al and bh.Parent and not bg()do task.wait(0.05)end if al and bh.Parent
+then bh:Destroy()end end)end pcall(ab.ready)if bF then task.defer(function()bE(
+bF,2)end)end end local aa='\048\046\052\050\046\048'local ab={[10771858221]={name='\069\110\100\108\101\115\115\032\070\111\114\103\101',
+version='\048\046\052\050\046\048',online=true,place=134300430579862,places={[134300430579862]=
+true,[106591831833975]=true},path='\101\110\100\108\101\115\115\102\111\114\103\101\047\109\097\105\110\046\108\117\097',cache=
+'\065\110\111\110\072\117\098\095\069\110\100\108\101\115\115\070\111\114\103\101\095\048\052\050\048\048\046\108\117\097',theme='\097\109\101\116\104\121\115\116'},[9796898051]={name=
+'\069\097\114\116\104\032\067\111\114\101',version='\048\046\052\049\046\050',online=true,place=101906032112547,places={[
+101906032112547]=true,[74507545904779]=true},path='\101\097\114\116\104\099\111\114\101\047\109\097\105\110\046\108\117\097',cache=
 '\065\110\111\110\072\117\098\095\069\097\114\116\104\067\111\114\101\095\048\052\049\048\050\046\108\117\097',theme='\097\109\101\116\104\121\115\116'},[10772968523]={name=
 '\073\109\112\111\115\115\105\098\108\101\032\072\105\108\108\032\067\108\105\109\098',version='\048\046\051\056\046\049\051',world='\049',online=true,place=
 100981917200669,path='\104\105\108\108\099\108\105\109\098\047\109\097\105\110\046\108\117\097',cache='\065\110\111\110\072\117\098\095\072\105\108\108\095\048\051\056\049\051\046\108\117\097',theme=
