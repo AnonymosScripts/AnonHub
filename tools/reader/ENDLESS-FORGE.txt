@@ -1,0 +1,29 @@
+AnonHub — Endless Forge / Forja sem fim
+Lobby informado: 134300430579862
+
+Execute no lobby, depois de publicar os arquivos no GitHub:
+loadstring(game:HttpGet("https://raw.githubusercontent.com/AnonymosScripts/AnonHub/main/tools/reader/endless-forge.lua"))()
+
+A captura começa automaticamente. Minimize para jogar e toque no flutuante
+para abrir novamente. Ao terminar, use PARAR E SALVAR e espere a notificação.
+Envie a pasta inteira AnonHubSession_... compactada em ZIP. Ela fica no
+workspace de arquivos do executor, não no clipboard.
+
+A sessão reúne uma pasta Place_... por entrada em servidor. A continuação
+automática exige queue_on_teleport e readfile no executor. Sem esse suporte,
+execute o mesmo loadstring na partida: a sessão ativa do mesmo universo é
+retomada pelo arquivo AnonHubEndlessForge_active_session.json.
+O executor precisa permanecer disponível no destino; não há captura durante
+a tela de conexão. PARAR E SALVAR desativa a continuação da sessão.
+
+A cada segundo, enquanto a execução estiver ativa, registra posição, vida
+e ferramentas do jogador e solicita o salvamento dos lotes. A cadência pode
+atrasar com o desempenho do dispositivo ou a escrita dos arquivos.
+Objetos, propriedades e eventos recebidos são observados em lotes com pausas
+para reduzir o custo. Isso não é vídeo, nem uma fotografia de todo o mapa
+a cada segundo. Streaming pode ocultar objetos; código exclusivo do servidor
+e argumentos de chamadas enviadas não são capturados. Perdas de eventos por
+fila cheia são contabilizadas na tela e no manifest.json.
+
+O gravador não depende da key do hub e não altera o catálogo de jogos.
+Para regenerar: node tools/reader/build-endless-forge.cjs
