@@ -1,0 +1,41 @@
+ANONHUB 0.42.6 - SHOP SUPPLIES AND CONCURRENT PURCHASES
+
+Research: web searches did not find a reliable Endless Forge build guide;
+results for The Forge were excluded. The supplied CfgForgeItems defines
+four basic equipment slots. A dynamic recommendation identifies the highest
+unconditional ForgeLuck equipment allowing additive copies, for four slots.
+This maximizes that stat only, not all possible conditional build synergies.
+Luck purchases select affordable eligible offers and reserve at most four
+purchases per session. Automatic equip/swap is NOT implemented: the capture
+omitted ForgeItemTableSlotTarget's action payload. Manual equip is required.
+The focused reader now includes the relevant item table/inventory modules.
+
+Optional supply purchasing prioritizes one Obsidian Hilt (+25% door attack
+speed), one Golden Whetstone (+80% door damage), Coffee and Spinach. The two
+equipment definitions are Unique; extra copies are not bought for stacking.
+Coffee and Spinach each have a configurable 1-2 purchase/use cap per session.
+Coffee reduces attack/forge intervals 50% for 60 seconds; Spinach adds 1%
+forge speed for the run. These effects come from the supplied configuration.
+All purchases use experience/scrap, share the existing spending budget and
+reserve, and require a current eligible in-stock offer. No paid slot action.
+Two of each consumable plus both equipment items cost 470 at captured base
+prices; the default 250 budget is intentionally not raised automatically.
+
+BuyItem requests now use native transport without moving to the counter or
+exiting forging. Each request waits for its matching server reply separately
+from the forge state machine. Rejection, transport failure or an eight-second
+timeout pauses shopping only. A server distance requirement is not bypassed;
+remote purchase success is not guaranteed. Rerolls keep the verified machine
+interaction and wait while forging, instead of interrupting it.
+
+Optional auto use consumes Spinach during auto forge and Coffee near the
+door during auto attack/cycle escape. Bag count reduction confirms use;
+unknown bag data is not treated as consumption. Coffee is spaced 60 seconds
+apart. Requests without confirmation pause rather than repeatedly consume.
+Purchase/use counters persist during the existing active teleport cycle.
+
+Tests: supply priority, unique purchase caps, spending reserve, Robux exclusion,
+confirmed two-use cap, concurrent purchase/forge, matching request IDs,
+rejection isolation and native callback restoration. Existing forge, hold,
+surface reading and missing-data regressions pass. Protected files compile
+and pass equivalence checks. No live Delta validation was performed.
