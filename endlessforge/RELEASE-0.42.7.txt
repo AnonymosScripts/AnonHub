@@ -1,0 +1,44 @@
+ANONHUB 0.42.7 - PRESERVATION, RECORD TARGET AND FORGE STOCK
+
+User-confirmed layout: six basic spaces, optional eight already unlocked.
+The selector requests two or four clover purchases plus one each of Mithril
+Hammer, Colored Hammer, Rainbow Hourglass and Tempering Stone. Purchases
+respect eligibility, price, budget, reserve and unique item caps. No paid
+slot purchase is performed. This is a purchase plan, NOT an equipped-item
+optimizer: equipped clover comparison, selling and automatic replacement
+remain unavailable without the missing inventory interaction contract.
+
+Default durability reserve raised to 40. Held strikes stop before repair;
+native UseItem transport works independently of inventory panel visibility.
+Repair confirmation requires the same sword's durability to increase, not
+just an arbitrary version change. Missing durability pauses forging.
+If restocking is active, strikes pause while waiting for a purchasable kit.
+No available kit means no further strikes unless breaking was enabled.
+These precautions cannot guarantee survival against random break outcomes.
+
+Record preset sets a 3.51Ab fixed target, reserve 40, repair on, selling and
+intentional breaking off, and disables the day cycle. It does not promise
+the best possible sword or reaching that target. Numeric scale is explicitly
+adopted from the user's Aa=quadrillion description: Aa=10^15, Ab=10^18.
+Aa/Ab parsing and scientific notation are supported. Floating point/rounded
+HUD values are approximate; exact integer value equality is not guaranteed.
+
+Optional forge stock targets 10 of each item, configurable from 1 to 100:
+universal/large repair kits, golden protection stickers, legendary luck
+potions, major energy drinks, coffee and spinach. Kits can be restocked at
+any sword value; other items start at a configurable threshold (default 1Aa).
+This respects the existing budget; the default budget is NOT raised.
+
+Optional auto buffs at that threshold use owned items via confirmed bag
+decrement. Protection is renewed after 10 confirmed successful Strike replies.
+Timed luck/coffee use 60-second spacing; major energy uses 30 seconds.
+Spinach stacks forge speed and is consumed at spaced intervals. External
+consumption and missed replies are not a complete buff-state reconciliation.
+Auto buffs start disabled after teleport to avoid guessing existing effects;
+the stock option and purchase counters can resume with the active cycle.
+
+Validation: prior forge/shop regressions, Aa/Ab/scientific parsing, stock
+limits/unknown bags/budget, accessory priority, and a simulated hold -> low
+durability -> repair confirmation -> hold resumption sequence passed.
+Protected outputs compile and pass equivalence checks. Not validated live
+in Delta. Auto equip/swap and guaranteed record value are not delivered.
