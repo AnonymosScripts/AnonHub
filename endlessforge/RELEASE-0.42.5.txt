@@ -1,0 +1,19 @@
+ANONHUB 0.42.5 - FORGE VALUE READING
+
+While forging, falls back to the live station's ForgeInfoPart/SurfaceGui/
+ForgeInfoTemplate/TributeValueLabel when the snapshot lacks a numeric
+sword value. This exact surface path and an 11K value were present in the
+supplied capture. The selected-sword HUD is now used only outside forging.
+Disabled/hidden surface content is not used. Compact forging item references
+can resolve through the snapshot items map without selecting another sword.
+
+Missing item/value releases any held strike, requests a snapshot at most
+once per five seconds and pauses after 15 seconds of missing data. The hub
+does not strike blindly or stay indefinitely on the waiting message.
+Displayed abbreviated values are rounded; exact sword value is not promised.
+
+Validation: regression reproduces absent snapshot value and unavailable HUD,
+reads the station surface, strikes and stops at the target. Separate missing
+data test confirms bounded refresh and pause without strikes. Existing
+simple/hold forge, shop and cadence tests passed; protected outputs passed
+compilation/equivalence checks. No live Roblox/Delta validation performed.
