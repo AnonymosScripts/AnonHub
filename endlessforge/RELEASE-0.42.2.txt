@@ -1,0 +1,60 @@
+ANONHUB 0.42.2 — ENDLESS FORGE NATIVE CONTROLLER INTEGRATION
+
+Replaces the visible-button forge adapter from 0.42.0. The previous adapter
+did not acquire or heat a sword, and did not use the game's QTE submission.
+Readable client exports supplied by the user were inspected, not executed
+as reconstructed code or included in the distribution.
+
+Forger:
+- Resolves the existing Knit ForgeClientController and its live snapshot.
+- Selects an existing sword or requests a standard iron blank via the
+  native Interact action, with the game's current target and item version.
+- Moves to the available furnace/anvil, heats, places and starts forging.
+- Calls the native qte:Submit("Normal", {}) rather than firing a visual
+  button handler. Respects the native strike-in-flight state and interval.
+- Stops at or above fixed/daily remaining tax target; retrieves the sword.
+- Optional sale through the merchant/shelf, durability reserve, owned-kit
+  repair and optional continuation below the durability reserve.
+- Uses numeric snapshot values where available; HUD fallbacks are rounded.
+  No exact equality/random outcome guarantee and no server value mutation.
+
+Shop:
+- Ranks eligible affordable equipment by its actual ForgeLuck effect.
+- Purchases current offerId/itemId at the live price. This is a purchase
+  helper, not automatic equipment-slot rearrangement.
+- Optional reroll reads the current prompt cost (25, 50, 75, ...), with
+  maximum per roll, total reserved budget and remaining-currency reserve.
+- Only experience/scrap currency is selected. No Robux item is selected.
+- Budget is conservatively reserved on request, and uncertain purchases
+  stop instead of retrying indefinitely. Native game purchase responses
+  remain authoritative.
+
+Movement / progression:
+- Reversible noclip remains available, with cleanup on disable/unload.
+- Door attacks use native transport and actual equipped-sword damage.
+  No arbitrary damage increase or one-hit escape claim.
+- Optional day target switches from forging/selling to door attacks and
+  requests ExitSettle, subject to game validation. ReturnToLobby is only
+  requested after a settled/result snapshot, not after a sent request.
+- File/teleport continuation stores a short-lived, account-bound cycle
+  request. Existing Panda key validation still runs in the public loader.
+- Lobby assistance adjusts the visible room setup to one player and
+  activates its Create control. It does NOT automatically open room setup.
+  The end-to-end unattended lobby loop is therefore not complete.
+
+All automation is off on normal load; only a valid active cross-server
+cycle explicitly enabled by the user resumes. Hold the floating button
+or use Stop all to cancel the cycle and restore collision properties.
+PT/EN, profile/key duration, loading cover/reflection, themes and scale
+continue through the existing shell and authenticated public loader.
+
+Validation:
+- Simulated native-controller discovery and full blank -> heat -> anvil ->
+  BeginForge -> QTE -> target -> TakeSword sequence, preserving the sword.
+- Luck ranking, budget and reserve limits, increasing reroll cost cap,
+  unknown prices and Robux currency exclusion; listener cleanup.
+- Luau compilation and obfuscation compiler/string-table equivalence.
+- No live Roblox/Delta validation was possible in this workspace.
+
+For missing room-setup/exit details, the focused reader also targets lobby,
+QTE, amounts and exit prompt modules. Keep the complete source export ZIP.

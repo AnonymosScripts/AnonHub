@@ -20,13 +20,13 @@ local gui=Instance.new("ScreenGui");gui.Name="AnonHubEndlessSources";gui.ResetOn
 local panel=Instance.new("Frame");panel.Size=UDim2.new(.85,0,0,260);panel.Position=UDim2.new(.075,0,.2,0);panel.BackgroundColor3=Color3.fromRGB(18,24,29);panel.Parent=gui
 local limit=Instance.new("UISizeConstraint");limit.MaxSize=Vector2.new(650,260);limit.Parent=panel
 local corner=Instance.new("UICorner");corner.CornerRadius=UDim.new(0,14);corner.Parent=panel
-local label=Instance.new("TextLabel");label.Size=UDim2.new(1,-24,1,-80);label.Position=UDim2.fromOffset(12,8);label.BackgroundTransparency=1;label.TextColor3=Color3.new(1,1,1);label.Font=Enum.Font.Gotham;label.TextSize=15;label.TextWrapped=true;label.Text="Preparando exportação direcionada…";label.Parent=panel
+local label=Instance.new("TextLabel");label.Size=UDim2.new(1,-24,1,-80);label.Position=UDim2.fromOffset(12,8);label.BackgroundTransparency=1;label.TextColor3=Color3.new(1,1,1);label.Font=Enum.Font.Gotham;label.TextSize=15;label.TextWrapped=true;label.Text="COLETOR DE CÓDIGOS · ENDLESS FORGE\nPreparando arquivos .txt dos módulos…";label.Parent=panel
 local button=Instance.new("TextButton");button.Size=UDim2.new(1,-24,0,42);button.Position=UDim2.new(0,12,1,-54);button.Text="Parar e salvar";button.Font=Enum.Font.GothamBold;button.TextSize=15;button.TextColor3=Color3.new(1,1,1);button.BackgroundColor3=Color3.fromRGB(26,105,75);button.Parent=panel
 local stopped,finished=false,false
 button.Activated:Connect(function() if finished then gui:Destroy() else stopped=true;button.Text="Finalizando…" end end)
-local exact={ForgeClientActions=true,ForgeClientController=true,ForgeInputRouter=true,ForgeClientState=true,ForgeSnapshotCodec=true,ForgeSnapshotWireCompact=true,ForgeSnapshotDelta=true,ForgeShopRoll=true,CfgForgeShopRoll=true,CfgForgeWeaponNumbers=true,ForgeShopPresenter=true,ForgeShopSlotRules=true,ForgeSnapshotReceiver=true,ForgeGameView=true}
+local exact={ForgeExitZonePrompt=true,ForgeQtePresenter=true,ForgeSelectedSwordPanel=true,ForgeRoundHudPresenter=true,ForgeAmount=true,ForgeItemPresenter=true,ForgeActionTransport=true,ForgeLobbyQuickStart=true,ForgeLobbyRoomSetup=true,ForgeLobbyCapacityControl=true,ForgeLobbyQuickPlay=true,ForgeLobbyPresenter=true,ForgeWeaponRackTarget=true,ForgeWeaponRackRules=true,ForgeDoorPresentationRules=true,ForgeFurnaceReturnPresenter=true,ForgeSettlementPadInput=true,ForgeSwordDurability=true,ForgeSnapshotRecovery=true,ForgeClientActions=true,ForgeClientController=true,ForgeInputRouter=true,ForgeClientState=true,ForgeSnapshotCodec=true,ForgeSnapshotWireCompact=true,ForgeSnapshotDelta=true,ForgeShopRoll=true,CfgForgeShopRoll=true,CfgForgeWeaponNumbers=true,ForgeShopPresenter=true,ForgeShopSlotRules=true,ForgeSnapshotReceiver=true,ForgeGameView=true}
 local function selected(name,path)
- if exact[name] then return true end
+if exact[name] then return true end
  if path:find("ReplicatedStorage.CommonConfig.Forge.",1,true) then return true end
  return false
 end
@@ -57,7 +57,7 @@ task.spawn(function()
         local decompileTimedOut=false
         for index,o in ipairs(candidates) do
             if stopped then break end
-            label.Text=string.format("Exportando %d/%d\n%s\n\nNão precisa repetir a partida.\n%s",index,#candidates,o.Name,prefix)
+            label.Text=string.format("Exportando %d/%d\n%s\n\nCOLETOR DE CÓDIGOS · Não precisa repetir a partida.\n%s",index,#candidates,o.Name,prefix)
             task.wait()
             local sourceOk,source=pcall(function() return o.Source end)
             local info={path=o:GetFullName(),class=o.ClassName,origin="Source",status="unavailable"}
@@ -95,6 +95,6 @@ task.spawn(function()
     manifest.finishedUtc=os.date("!%Y-%m-%dT%H:%M:%SZ")
     local saved,saveError=pcall(save)
     finished=true;button.Text="Fechar"
-    label.Text=string.format("Exportação: %s\n%d scripts com texto / %d selecionados\n\nEnvie a pasta inteira em ZIP:\n%s%s",manifest.status,manifest.readable or 0,manifest.selected or 0,prefix,not saved and "\nFalha de escrita: "..tostring(saveError) or manifest.error and "\n"..manifest.error or "")
+    label.Text=string.format("Exportação: %s\n%d scripts com texto / %d selecionados\n\nEnvie esta pasta em ZIP (não envie a pasta Place):\n%s%s",manifest.status,manifest.readable or 0,manifest.selected or 0,prefix,not saved and "\nFalha de escrita: "..tostring(saveError) or manifest.error and "\n"..manifest.error or "")
     pcall(function() game:GetService("StarterGui"):SetCore("SendNotification",{Title="AnonHub: exportação encerrada",Text=tostring(manifest.readable or 0).." scripts com texto. Abra o painel para ver a pasta.",Duration=12}) end)
 end)
