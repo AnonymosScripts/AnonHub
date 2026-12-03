@@ -1,0 +1,23 @@
+ANONHUB 0.42.8 - DAILY FORGE DURABILITY REGRESSION
+
+0.42.7 incorrectly required a numeric durability field directly on the
+sword snapshot. When absent, it stopped forging immediately, even when
+the native forge panel displayed durability.
+
+A shared reader now checks the sword field, the captured ForgeInfoPart /
+SurfaceGui / ForgeInfoTemplate / Durability / DurabilityContent / ValueLabel
+while forging, and the selected-sword HUD outside forging. Reads numeric
+values and current/maximum text, with spaces, decimal comma and rich text.
+Zero is valid; placeholders and invalid ratios remain unknown.
+
+Normal forging, held-strike suspension and repair confirmation use that
+same reader. A temporarily missing value requests a bounded refresh and
+allows the panel to populate; it does not immediately disable the daily
+forge. After 15 seconds without data it pauses and retains the chosen goal.
+No blind strikes or stale cached durability fallback was added.
+
+Regression: snapshot durability omitted, native surface initially a dash,
+then 80/100. The existing daily tax target is preserved, native hold runs
+and the sword is retrieved at the target. Parsing, repair, shop and prior
+forge regressions passed. Protected outputs passed compilation/equivalence.
+No live Delta validation was performed.
