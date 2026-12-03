@@ -1,20 +1,20 @@
 {
-  "version": "0.42.3",
+  "version": "0.42.4",
   "tool": "darklua 0.19.0",
   "protection": "AST local renaming, dense formatting, decimal string escapes; not encryption",
   "files": [
     {
       "file": "loader.lua",
-      "sourceSha256": "29d12ed81b208e5ae67078911b87e2429ec6a5c893a0f3414096f69d294cc3c6",
-      "outputSha256": "51be70366ecf806fa403d5979daa81a6174bd594a40cd91d487a93797776f5fd",
-      "bytes": 1093621,
-      "stringsEncoded": 9251,
+      "sourceSha256": "532054bc50ba49c4e772d1b4b803c0925cfe332c8fe1fdf461b12b386e94839a",
+      "outputSha256": "046c0927723e8c7153a2f126000da026b868bb068bdd7dfd05ecae4668c99484",
+      "bytes": 1096455,
+      "stringsEncoded": 9278,
       "compilerEquivalence": true
     },
     {
       "file": "superpower/main.lua",
       "sourceSha256": "1d44ec3d1fbddf96ffadb623b014af632e3419709871a08936f2e2b3ba7e83e2",
-      "outputSha256": "78875b3e608918d779ae3ca5c616efd190d2a8e7dc148531a6980074609a1715",
+      "outputSha256": "7a279482dd5f540285ad673161289d0f0addfc8974a5f468a7647a5368bd3979",
       "bytes": 117137,
       "stringsEncoded": 1003,
       "compilerEquivalence": true
@@ -22,7 +22,7 @@
     {
       "file": "potato/chapter2.lua",
       "sourceSha256": "b648f97b44a180c00d00bae59b9532482d09c137c5d1dca6bd57e7b15c939f83",
-      "outputSha256": "8087b0d5ef7cd76ca2b977ffd053db69fd23a3663b2615dbed2763d57007196c",
+      "outputSha256": "2f62776115a182f6f163494a4d0965f3b4b89979984d620c05c653da6f359612",
       "bytes": 447000,
       "stringsEncoded": 3790,
       "compilerEquivalence": true
@@ -30,7 +30,7 @@
     {
       "file": "universal/main.lua",
       "sourceSha256": "c3b85455696d39f036530c00881d3d0a1bef2ee6044bb1688f742e13dba7c13b",
-      "outputSha256": "049b59f37e2e1387f795b1f259b44265d90cdcd126965a3006a79250e48d16b2",
+      "outputSha256": "5548ab2917832c6884df1e7a714ffc386f225a316bcae0dcb096a54dd0fd761f",
       "bytes": 72466,
       "stringsEncoded": 718,
       "compilerEquivalence": true
@@ -38,7 +38,7 @@
     {
       "file": "hillclimb/main.lua",
       "sourceSha256": "f2de0e5f9d3393c8ee8554ae7c3a2e3ad2a5373abea2bf5e5009aad7c7e9b751",
-      "outputSha256": "8a574c7187a0a4b7bc07c803355faf2641caf681c01d3e97d1f5c1099cd185cd",
+      "outputSha256": "f8156e5339a0bb4fafc68af4de958b895f915a6295c88b6ebb870b284ae2b049",
       "bytes": 44777,
       "stringsEncoded": 356,
       "compilerEquivalence": true
@@ -46,33 +46,33 @@
     {
       "file": "earthcore/main.lua",
       "sourceSha256": "19adadd081ec3ce7a1f255cee0a144aecdd0d2a9905cd947b0a50b94a0d600aa",
-      "outputSha256": "adf47ff03a096f0ce6fa05cc62012fbee514c0007da231e62315366972901270",
+      "outputSha256": "563008dd87995310bc705752b4e091671a38fda424780cc79a505f73ca5cb5c9",
       "bytes": 266762,
       "stringsEncoded": 2148,
       "compilerEquivalence": true
     },
     {
       "file": "endlessforge/main.lua",
-      "sourceSha256": "def424be41485ad18cb9578ae2fa9de56afcb2c271912112b226aaf088fa07d5",
-      "outputSha256": "2ffa4dff1fcb2d04db74698487df111ca500218ff4099110fbfeaf67c7c5becc",
-      "bytes": 87847,
-      "stringsEncoded": 652,
+      "sourceSha256": "492c3483e01dd9f2d1fd536b8446f523495f247b264f696cedb17e08ef1a4c38",
+      "outputSha256": "745c0e5b695f156b90dcd961026ce194315e153c325e5a96c72603d21bb20b26",
+      "bytes": 90668,
+      "stringsEncoded": 679,
       "compilerEquivalence": true
     },
     {
       "file": "superpower/module.lua",
       "sourceSha256": "b7d8a904281d5904f8b952c9be13465147db5fe0a4464af969a0eb2027aea9f1",
-      "outputSha256": "0fb328496c7e5bf3d2f439d23add322851fb160dc119fbf5b4db1c9ef269e8aa",
+      "outputSha256": "f619b896ad889a844a44d8a9960a5779c12a3ef8db5c6568c525f32a2726a4cc",
       "bytes": 77754,
       "stringsEncoded": 681,
       "compilerEquivalence": true
     },
     {
       "file": "superpower/test.lua",
-      "sourceSha256": "29d12ed81b208e5ae67078911b87e2429ec6a5c893a0f3414096f69d294cc3c6",
-      "outputSha256": "51be70366ecf806fa403d5979daa81a6174bd594a40cd91d487a93797776f5fd",
-      "bytes": 1093621,
-      "stringsEncoded": 9251,
+      "sourceSha256": "532054bc50ba49c4e772d1b4b803c0925cfe332c8fe1fdf461b12b386e94839a",
+      "outputSha256": "046c0927723e8c7153a2f126000da026b868bb068bdd7dfd05ecae4668c99484",
+      "bytes": 1096455,
+      "stringsEncoded": 9278,
       "compilerEquivalence": true
     }
   ]

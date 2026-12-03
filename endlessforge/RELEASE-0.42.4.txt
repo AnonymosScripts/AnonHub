@@ -1,0 +1,26 @@
+ANONHUB 0.42.4 - STATION INTERACTION AND NATIVE HOLD
+
+Station automation now resolves the explicit ForgeTarget and sends the
+native action payload through the existing transport, including current
+sword ID/version. It does not depend on the camera's selected prompt.
+ForgePromptEnabled=true permits a visually hidden prompt; false still
+blocks the action. When this attribute is absent, Enabled is respected.
+Movement/range checks remain; no station IDs or sword versions are guessed.
+
+Forging follows the native input router: BeginHold first, Submit fallback
+when hold is unavailable/declined. Holds end on reaching the target,
+disabling forge, stopping, death/respawn, escape or unloading the hub.
+
+Door attack feedback counts successful and rejected replies while retaining
+the original game's reply listener. Rate-limit rejections back off to the
+snapshot's interval instead of repeatedly requesting unsupported speed.
+This does not grant server-side attack-speed perks or remove cooldowns.
+The 100-800% setting controls requested cadence, not guaranteed hit speed.
+
+Tests: full forge lifecycle with station prompts visually disabled but
+actionable; unavailable stations and missing sword payloads rejected;
+simple QTE fallback and native hold lifecycle, with one hold and release
+at the target; existing shop/cadence tests. Protected release compilation
+and equivalence checks passed. No live Delta validation was performed.
+The user-reported runtime failures require in-game confirmation after this
+release; increased accepted attack speed is not established.
