@@ -1,0 +1,21 @@
+ANONHUB 0.42.3 - ENDLESS FORGE ATTACK CADENCE
+
+Movement now provides an Attack speed (%) input from 100 to 800, in PT/EN.
+Applies to auto door attacks and the escape phase of the day cycle.
+No perk is required to enable this client-side attempt-rate adjustment.
+100% follows the current snapshot attackInterval (including owned perks).
+200% requests half that interval; requests never exceed 10 per second.
+Removed the previous 0.8-second floor that ignored faster native intervals.
+Normal default is 100%. The setting survives an active teleport cycle;
+missing older settings fall back to 100%, and restored values are clamped.
+Disabling auto attack/cycle stops their attempts. No damage fields change.
+
+The displayed interval is the requested interval, not confirmed hit speed.
+Server cooldown validation can reject faster attempts. This release does
+not grant a server-side perk or guarantee increased accepted damage rate.
+
+Validation: simulated forge lifecycle and shop regression passed; attack
+cadence checks cover native perk timing, no-perk adjustment, minimum gap,
+maximum multiplier, missing and invalid/nonfinite inputs. All protected
+outputs passed Luau compilation/equivalence verification. No live Delta
+validation was performed. Existing 0.42.2 lobby-cycle limitations remain.
