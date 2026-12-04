@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Planejador de treino · AnonHub</title>
+<style>
+*{box-sizing:border-box}body{max-width:38rem;margin:auto;padding:1.25rem;background:#121725;color:#eef2ff;font:1rem/1.5 system-ui}section{background:#20283a;border:1px solid #48546e;border-radius:1rem;padding:1rem;margin:1rem 0}label{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:.5rem 0}select,button{font:inherit;color:inherit;background:#29364e;border:1px solid #7788a9;border-radius:.5rem;padding:.45rem}output{display:block;color:#a5e4da;margin:1rem 0}
+</style>
+<h1>Planejador de treino</h1>
+<section><h2>Próximo multiplicador</h2><p>Informe os multiplicadores atuais. Depois de comprar no jogo, atualize o valor aqui.</p>
+<div id="stats"></div><label>Prioridade <select id="focusStat"><option value="">Equilibrar todos</option></select></label><output id="next" aria-live="polite"></output></section>
+<section><h2>Recompensa de 500 tokens</h2><p>Marque dois pagamentos consecutivos fora da zona segura para estimar o próximo. Reinicie a medição se sair da área ou perder um pagamento.</p>
+<button id="mark">Recebi 500 tokens</button> <button id="reset">Reiniciar medição</button><output id="clock"></output></section>
+<script>
+const names = ['Força do soco','Resistência','Poder psíquico','Velocidade','Salto'];
+const controls = names.map(name => {
+  const label = document.createElement('label');
+  label.textContent = name;
+  const select = document.createElement('select');
+  for (let level = 0; level <= 52; level++) select.add(new Option((2 ** level) + '×', level));
+  label.append(select);
+  stats.append(label);
+  focusStat.add(new Option(name, name));
+  return select;
+});
+function refreshPlan() {
+  const scores = controls.map((control, i) => Number(control.value) - Number(names[i] === focusStat.value));
+  const i = scores.indexOf(Math.min(...scores));
+  next.textContent = Number(controls[i].value) === 52 ? 'Limite do planejador atingido.' :
+    'Próxima compra sugerida · ' + names[i] + ' para ' + (2 ** (Number(controls[i].value) + 1)) + '×';
+}
+document.addEventListener('change', refreshPlan);
+let last = null;
+let interval = null;
+function refreshClock() {
+  const seconds = Math.ceil((last + interval - Date.now()) / 1000);
+  clock.textContent = last === null ? 'Aguardando o primeiro pagamento.' :
+    interval === null ? 'Marque o próximo pagamento para medir o intervalo.' :
+    seconds <= 0 ? 'Horário estimado atingido. Marque quando receber.' :
+    'Estimativa · ' + Math.floor(seconds / 60) + ' min ' + seconds % 60 + ' s';
+}
+mark.onclick = () => {
+  const now = Date.now();
+  if (last !== null && now - last < 1000) return;
+  interval = last === null ? null : now - last;
+  last = now;
+  refreshClock();
+};
+reset.onclick = () => { last = null; interval = null; refreshClock(); };
+refreshPlan();
+refreshClock();
+setInterval(refreshClock, 1000);
+</script></html>
