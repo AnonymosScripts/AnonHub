@@ -1,0 +1,28 @@
+Training simulator capture review - 2026-12-04
+Place: 2202352383. Universe: 767752328. Captured place version: 1400.
+
+Manifest: observation complete, user_finish, 3833 seconds, 1,135,310 records,
+18,320 observation parts, 22 remotes observed. No recorded dropped events or
+encoding errors. Object cap reached at 500,000 tracked objects. Source export
+complete: 283 visited objects, 875 records, 41 parts. Source entries include
+reconstructed/unvalidated code. No captured code executed during review.
+Only manifests and source records were examined; the full 1.63 GB observation
+stream has not been exhaustively analyzed. This is not complete coverage.
+
+Confirmed client references: FistStrength, BodyToughness-related BT UI,
+PsychicPower, MovementSpeed, JumpForce; TrainingArea/LavaPart2; weight
+selection; NPC/tutorial/quest modules; PvP toggle and selected power settings.
+
+Proposed implementation order:
+1. Read actual player stats and show training progress and current zone.
+2. Map zone requirements/multipliers; select best eligible zone per stat.
+3. Re-evaluate zones after confirmed stat increases. Add stop/death handling.
+4. Mobile controls, configurable shortcuts, anti-idle and zone/player ESP.
+5. Inspect combat/projection contracts before targeting/dodge implementation.
+
+Not established: exact zone thresholds, server validation of training,
+simultaneous stationary training, movable-zone rewards, guaranteed hits,
+projectile avoidance or invulnerability. Local animation/geometry changes
+do not establish server reward eligibility. Combat targeting, retaliation,
+automatic training and a new loader route are NOT implemented by this commit.
+No live game validation performed. No raw capture or player data published.
