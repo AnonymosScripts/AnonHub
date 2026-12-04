@@ -1,5 +1,5 @@
 -- Luau
--- AnonHub protected distribution 0.42.14
+-- AnonHub protected distribution 0.42.15
 -- local BOOT_VERSION="0.38.13"
 local function a(b)local c=b:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if c then return
 end local d=Instance.new('\084\101\120\116\066\117\116\116\111\110')d.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'd.Size=UDim2.new(1
