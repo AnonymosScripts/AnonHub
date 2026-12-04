@@ -660,6 +660,7 @@ local function observe(job,w)
 end
 
 
+local automaticScripts=true
 local function start(mode)
     if metadataLoading then status("Aguarde a lista de propriedades (até 15 segundos)."); return end
     if busy then status("Uma coleta esta em andamento. Pause ou cancele antes de iniciar outra."); return end
@@ -682,8 +683,14 @@ local function start(mode)
         local flushed,flushError=pcall(function() w.flush(); saveManifest() end)
         if not flushed then job.status="write_failed"; job.error=tostring(flushError) end
         busy=false; activeWriter=nil; activeJob=nil
+        local exportScripts=mode=="observe" and finishRequested and automaticScripts and ok and flushed and not cancelled and not closing and not manifest.lastTeleport
         if mode=="observe" and not manifest.lastTeleport then stopContinuation() end
         status(mode .. ": " .. job.status .. ". " .. job.records .. " registros / " .. job.parts .. " lotes.\n" .. prefix .. "manifest.json" .. (job.error and ("\n" .. job.error) or ""))
+        if exportScripts then
+            status("Observação salva. Exportando scripts acessíveis; aguarde a notificação final.")
+            start("sources_all")
+            return
+        end
         if notify and not closing then notify(job.status=="complete" and "Captura concluída" or "Captura encerrada",job.status .. " | " .. job.parts .. " lotes salvos | perdas: " .. job.dropped) end
         if closing then gui:Destroy() end
     end)
@@ -697,7 +704,7 @@ end
 gui=make("ScreenGui",{Name="AnonHubReaderV4",ResetOnSpawn=false,DisplayOrder=1000},playerGui)
 local panel=make("Frame",{Size=UDim2.fromScale(0.9,0.8),Position=UDim2.fromScale(0.05,0.1),BackgroundColor3=Color3.fromRGB(20,25,36)},gui)
 make("UISizeConstraint",{MaxSize=Vector2.new(750,600)},panel)
-make("TextLabel",{Size=UDim2.new(1,-130,0,32),Position=UDim2.fromOffset(10,4),Text="AnonHub Reader v4.1 | Lobby + Jogo",TextSize=18,TextColor3=Color3.new(1,1,1),BackgroundTransparency=1},panel)
+make("TextLabel",{Size=UDim2.new(1,-130,0,32),Position=UDim2.fromOffset(10,4),Text="ANONHUB · LEITOR UNIVERSAL",TextSize=18,Font=Enum.Font.GothamBold,TextColor3=Color3.new(1,1,1),BackgroundTransparency=1},panel)
 statusLabel=make("TextLabel",{Size=UDim2.new(1,-20,0.27,0),Position=UDim2.fromOffset(10,40),Text="Sem limite de tempo: inicie, minimize e jogue. Use PARAR E SALVAR ao terminar. Pasta: " .. prefix,TextWrapped=true,TextSize=14,TextColor3=Color3.new(1,1,1),BackgroundTransparency=1},panel)
 
 make("UICorner",{CornerRadius=UDim.new(0,14)},panel)
@@ -725,12 +732,14 @@ make("UIListLayout",{Padding=UDim.new(0,6),SortOrder=Enum.SortOrder.LayoutOrder}
 local order=0
 local function button(text,action)
     order=order+1
-    local b=make("TextButton",{Size=UDim2.new(1,-8,0,38),LayoutOrder=order,Text=text,TextSize=14,TextColor3=Color3.new(1,1,1),BackgroundColor3=Color3.fromRGB(42,57,80)},buttons)
+    local b=make("TextButton",{Size=UDim2.new(1,-8,0,48),LayoutOrder=order,Text="  "..text,TextWrapped=true,TextXAlignment=Enum.TextXAlignment.Left,Font=Enum.Font.GothamMedium,TextSize=14,TextColor3=Color3.new(1,1,1),BackgroundColor3=Color3.fromRGB(34,45,65)},buttons)
+    make("UICorner",{CornerRadius=UDim.new(0,10)},b)
+    make("UIStroke",{Color=Color3.fromRGB(67,91,122),Thickness=1,ApplyStrokeMode=Enum.ApplyStrokeMode.Border},b)
     b.Activated:Connect(action); return b
 end
-button("1. Ampliar propriedades (metadados JSON; opcional)",loadMetadata)
-button("2. GRAVAR ATÉ EU PARAR — inventário + alterações",function() toast.Visible=false; start("observe") end)
-button("PARAR E SALVAR",function()
+button("1 · Preparar propriedades ampliadas (opcional)",loadMetadata)
+button("2 · INICIAR GRAVAÇÃO — minimize e jogue",function() toast.Visible=false; start("observe") end)
+button("3 · FINALIZAR E EXPORTAR — aguarde a conclusão",function()
     stopContinuation()
     if busy then
         finishRequested=true
@@ -739,8 +748,13 @@ button("PARAR E SALVAR",function()
         status("Finalizando e salvando os últimos registros...")
     end
 end)
-button("3. Inventário completo — fotografia única",function() start("full") end)
-button("4. Scripts acessíveis — opcional, após parar",function() start("sources_all") end)
+local scriptOption
+scriptOption=button("Scripts ao finalizar: ATIVADO",function()
+    automaticScripts=not automaticScripts
+    scriptOption.Text=automaticScripts and "  Scripts ao finalizar: ATIVADO" or "  Scripts ao finalizar: DESATIVADO"
+end)
+button("Avançado · Inventário único",function() start("full") end)
+button("Avançado · Exportar scripts agora",function() start("sources_all") end)
 local pauseButton
 pauseButton=button("Pausar / retomar",function() if busy then paused=not paused; if paused then pauseStarted=os.clock() else pauseAccum=pauseAccum+os.clock()-(pauseStarted or os.clock()); pauseStarted=nil end; pauseButton.Text=paused and "Retomar" or "Pausar / retomar" end end)
 button("Cancelar coleta atual",function() stopContinuation(); cancelled=true; paused=false end)

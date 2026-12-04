@@ -2,8 +2,9 @@ Universal reader: tools/reader/universal.lua
 
 1. Optionally expand properties before recording.
 2. Select GRAVAR ATE EU PARAR. Minimize while playing.
-3. Select PARAR E SALVAR when finished.
-4. Optionally export accessible scripts after stopping.
+3. Select FINALIZAR E EXPORTAR when finished.
+4. Accessible scripts export automatically after observation is saved.
+   Wait for the final notification. Disable Scripts ao finalizar if unwanted.
 5. Send the entire output folder as a ZIP, including session and manifests.
 
 Folder: Anonhub-GameName-YYYYMMDD_HHMMSS-UTC-uniqueID.
@@ -14,3 +15,9 @@ Maximum 500,000 objects per traversal, buffered JSON parts and cooperative
 yielding. Reaching a cap is recorded; this is not a guarantee of complete
 coverage. Scripts inaccessible to the client/server-only code cannot be read.
 This reader does not execute captured scripts or call gameplay remotes.
+The interface groups preparation, recording and export into numbered steps,
+with larger rounded controls. Advanced single inventory/script exports remain.
+Automatic source export reads objects still accessible when recording ends;
+objects destroyed earlier and unloaded areas cannot be recovered this way.
+One session does not guarantee every game interaction or server-only content.
+Validation: Luau compilation passed; visual/runtime validation in Delta pending.
