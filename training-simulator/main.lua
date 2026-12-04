@@ -1,6 +1,6 @@
 -- Luau
--- AnonHub protected distribution 0.42.15
--- local BOOT_VERSION="0.42.15"
+-- AnonHub protected distribution 0.42.16
+-- local BOOT_VERSION="0.42.16"
 local function a(b)local c=b:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if c then return
 end local d=Instance.new('\084\101\120\116\066\117\116\116\111\110')d.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'd.Size=UDim2.new(1
 ,-12,0,44)d.LayoutOrder=-10000 d.BackgroundColor3=Color3.fromRGB(32,37,49)d.
@@ -15,7 +15,7 @@ Text='\u{2611}\032\032\065\110\116\105\045\065\070\075'h=j.Idled:Connect(functio
 then return end i=os.clock()local l=pcall(function()local l=game:GetService(
 '\086\105\114\116\117\097\108\085\115\101\114')l:CaptureController()l:ClickButton2(Vector2.new(0,0))end)if not l
 then k()d.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075\032\u{b7}\032\105\110\100\105\115\112\111\110\u{ed}\118\101\108\032\047\032\117\110\097\118\097\105\108\097\098\108\101'end
-end)end)d.Destroying:Connect(k)end local b='\048\046\052\050\046\049\053'local c=...assert(type(c)==
+end)end)d.Destroying:Connect(k)end local b='\048\046\052\050\046\049\054'local c=...assert(type(c)==
 '\116\097\098\108\101'and c.access,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local d=game:GetService(
 '\080\108\097\121\101\114\115')local e=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local f=game:GetService(
 '\072\116\116\112\083\101\114\118\105\099\101')local g=game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local h=d.LocalPlayer local
@@ -277,19 +277,19 @@ UDim2.fromScale(aF,1)})game:GetService('\082\117\110\083\101\114\118\105\099\101
 GetService('\080\108\097\121\101\114\115').LocalPlayer local aK=game:GetService('\082\101\112\108\105\099\097\116\101\100\083\116\111\114\097\103\101'):
 FindFirstChild('\082\101\109\111\116\101\069\118\101\110\116')local aL=true local aM={speed=false,jump=false,tool
 =false,allocate=false,zones=false,quests=false,objectives=false,weights=false,
-npcs=false,aim=false,patrol=false}local aN={}local aO={}local aP=0 local aQ={
-'\070\083','\066\084','\080\080','\077\083','\074\070'}local aR={aH('\070\111\114\u{e7}\097','\083\116\114\101\110\103\116\104'),aH(
-'\082\101\115\105\115\116\u{ea}\110\099\105\097','\084\111\117\103\104\110\101\115\115'),aH('\080\115\u{ed}\113\117\105\099\111','\080\115\121\099\104\105\099'),aH('\086\101\108\111\099\105\100\097\100\101',
-'\083\112\101\101\100'),aH('\083\097\108\116\111','\074\117\109\112')}local aS={'\070\105\115\116\083\116\114\101\110\103\116\104','\066\111\100\121\084\111\117\103\104\110\101\115\115',
-'\080\115\121\099\104\105\099\080\111\119\101\114','\077\111\118\101\109\101\110\116\083\112\101\101\100','\074\117\109\112\070\111\114\099\101'}local aT,aU=nil,os.clock()local aV=
-nil local aW=nil local aX=0 local function aY(aZ,a_)table.insert(aO,aZ:Connect(
-a_))end local function aZ()if type(_G.ClientPlrData)=='\116\097\098\108\101'then return _G.
-ClientPlrData end if aW and type(aW.ClientPlrData)=='\116\097\098\108\101'then return aW.
-ClientPlrData end if os.clock()<aX then return nil end aX=os.clock()+5 local a_=
-aJ:FindFirstChild('\080\108\097\121\101\114\083\099\114\105\112\116\115')local a0=a_ and a_:FindFirstChild(
-'\076\111\099\097\108\083\099\114\105\112\116')if a0 and type(getsenv)=='\102\117\110\099\116\105\111\110'then local a1,a2=pcall(getsenv,
-a0)if a1 and type(a2)=='\116\097\098\108\101'and type(a2._G)=='\116\097\098\108\101'then aW=a2._G end end
-return aW and aW.ClientPlrData end aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
+npcs=false,aim=false,patrol=false,alerts=false,dodge=false}local aN={}local aO={
+}local aP=0 local aQ={'\070\083','\066\084','\080\080','\077\083','\074\070'}local aR={aH('\070\111\114\u{e7}\097',
+'\083\116\114\101\110\103\116\104'),aH('\082\101\115\105\115\116\u{ea}\110\099\105\097','\084\111\117\103\104\110\101\115\115'),aH('\080\115\u{ed}\113\117\105\099\111','\080\115\121\099\104\105\099'),aH(
+'\086\101\108\111\099\105\100\097\100\101','\083\112\101\101\100'),aH('\083\097\108\116\111','\074\117\109\112')}local aS={'\070\105\115\116\083\116\114\101\110\103\116\104',
+'\066\111\100\121\084\111\117\103\104\110\101\115\115','\080\115\121\099\104\105\099\080\111\119\101\114','\077\111\118\101\109\101\110\116\083\112\101\101\100','\074\117\109\112\070\111\114\099\101'}local aT,aU=nil,os.
+clock()local aV=nil local aW=nil local aX=0 local function aY(aZ,a_)table.
+insert(aO,aZ:Connect(a_))end local function aZ()if type(_G.ClientPlrData)==
+'\116\097\098\108\101'then return _G.ClientPlrData end if aW and type(aW.ClientPlrData)==
+'\116\097\098\108\101'then return aW.ClientPlrData end if os.clock()<aX then return nil end aX=
+os.clock()+5 local a_=aJ:FindFirstChild('\080\108\097\121\101\114\083\099\114\105\112\116\115')local a0=a_ and a_:
+FindFirstChild('\076\111\099\097\108\083\099\114\105\112\116')if a0 and type(getsenv)=='\102\117\110\099\116\105\111\110'then local a1,a2
+=pcall(getsenv,a0)if a1 and type(a2)=='\116\097\098\108\101'and type(a2._G)=='\116\097\098\108\101'then aW=a2.
+_G end end return aW and aW.ClientPlrData end aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
 '\084\082\069\073\078\079\032\069\032\077\085\076\084\073\080\076\073\067\065\068\079\082\069\083','\084\082\065\073\078\073\078\071\032\038\032\077\085\076\084\073\080\076\073\069\082\083'),38,1)local a_=aG.label(aI,
 '\084\101\120\116\076\097\098\101\108',aH('\065\103\117\097\114\100\097\110\100\111\032\100\097\100\111\115\032\100\111\032\106\111\103\097\100\111\114','\087\097\105\116\105\110\103\032\102\111\114\032\112\108\097\121\101\114\032\100\097\116\097'),44,2)
 local a0=aG.label(aI,'\084\101\120\116\076\097\098\101\108','',140,3)local a1=aG.label(aI,'\084\101\120\116\076\097\098\101\108','',44
@@ -307,210 +307,242 @@ local a3=aG.button(aI,aH('\080\114\105\111\114\105\100\097\100\101\058\032\101\1
 '\085\109\032\110\u{ed}\118\101\108\032\u{e0}\032\102\114\101\110\116\101\058\032','\079\110\101\032\116\105\101\114\032\097\104\101\097\100\058\032')..aR[aP]end)local a4=aG.
 button(aI,aH('\080\097\114\097\114\032\116\111\100\097\115\032\097\115\032\097\117\116\111\109\097\u{e7}\u{f5}\101\115','\083\116\111\112\032\097\108\108\032\097\117\116\111\109\097\116\105\111\110'),11)
 local function a5()for a6 in pairs(aM)do aM[a6]=false aN[a6](false)end end aY(a4
-.Activated,a5)a2('\122\111\110\101\115','\077\101\108\104\111\114\032\122\111\110\097\032\100\101\032\116\114\101\105\110\111','\066\101\115\116\032\116\114\097\105\110\105\110\103\032\122\111\110\101',17)a2(
-'\113\117\101\115\116\115','\069\110\116\114\101\103\097\114\032\101\032\097\099\101\105\116\097\114\032\109\105\115\115\u{f5}\101\115\032\099\111\110\099\108\117\u{ed}\100\097\115',
-'\084\117\114\110\032\105\110\032\099\111\109\112\108\101\116\101\100\032\113\117\101\115\116\115',18)a2('\111\098\106\101\099\116\105\118\101\115','\084\114\101\105\110\097\114\032\097\116\114\105\098\117\116\111\115\032\100\097\032\109\105\115\115\u{e3}\111'
-,'\084\114\097\105\110\032\113\117\101\115\116\032\097\116\116\114\105\098\117\116\101\115',22)a2('\119\101\105\103\104\116\115','\083\101\108\101\099\105\111\110\097\114\032\109\101\108\104\111\114\032\112\101\115\111\032\100\111\032\115\111\099\111',
-'\083\101\108\101\099\116\032\098\101\115\116\032\102\105\115\116\032\119\101\105\103\104\116',23)a2('\110\112\099\115','\067\111\109\098\097\116\101\114\032\078\080\067\115\032\112\114\u{f3}\120\105\109\111\115',
-'\070\105\103\104\116\032\110\101\097\114\098\121\032\078\080\067\115',24)a2('\097\105\109','\068\105\115\112\097\114\097\114\032\112\111\100\101\114\032\110\111\032\097\108\118\111\032\115\101\108\101\099\105\111\110\097\100\111',
-'\070\105\114\101\032\112\111\119\101\114\032\097\116\032\115\101\108\101\099\116\101\100\032\116\097\114\103\101\116',25)local a6=nil local a7=aG.button(aI,aH(
-'\065\108\118\111\058\032\110\101\110\104\117\109\032\u{b7}\032\115\101\108\101\099\105\111\110\097\114','\084\097\114\103\101\116\058\032\110\111\110\101\032\u{b7}\032\115\101\108\101\099\116'),26)aY(a7.
-Activated,function()local a8=game:GetService('\080\108\097\121\101\114\115'):GetPlayers()table.sort(
-a8,function(a9,ba)return a9.UserId<ba.UserId end)local a9={}for ba,bb in ipairs(
-a8)do if bb~=aJ then table.insert(a9,bb)end end local ba=table.find(a9,a6)or 0
-a6=a9[ba+1]a7.Text=aH('\065\108\118\111\058\032','\084\097\114\103\101\116\058\032')..(a6 and a6.DisplayName or aH(
-'\110\101\110\104\117\109','\110\111\110\101'))end)local a8=100 local a9=aG.label(aI,'\084\101\120\116\066\111\120','\049\048\048',40,27)aG.
-label(aI,'\084\101\120\116\076\097\098\101\108',aH('\065\108\099\097\110\099\101\032\100\111\032\099\111\109\098\097\116\101\032\040\049\048\u{2013}\053\048\048\032\115\116\117\100\115\041',
-'\067\111\109\098\097\116\032\114\097\110\103\101\032\040\049\048\u{2013}\053\048\048\032\115\116\117\100\115\041'),30,28)aY(a9.FocusLost,function()a8=math.
-clamp(tonumber(a9.Text)or a8,10,500)a9.Text=tostring(a8)end)local ba=nil local
-bb=nil local bc=0 if aK and aK:IsA('\082\101\109\111\116\101\069\118\101\110\116')then aY(aK.OnClientEvent,
-function(bd)if type(bd)=='\116\097\098\108\101'and bd[1]=='\071\101\116\081\117\101\115\116\073\110\102\111'and type(bd[2])==
-'\116\097\098\108\101'then ba=bd[2]end end)aK:FireServer({'\082\101\113\117\101\115\116\081\117\101\115\116\073\110\102\111'})end local bd=1
-local be=aG.button(aI,aH('\090\111\110\097\058\032\070\111\114\u{e7}\097','\090\111\110\101\058\032\083\116\114\101\110\103\116\104'),19)aY(be.Activated
-,function()bd=bd%3+1 be.Text=aH('\090\111\110\097\058\032','\090\111\110\101\058\032')..aR[bd]end)local bf=nil task.
-spawn(function()local bg=game:GetService('\082\101\112\108\105\099\097\116\101\100\083\116\111\114\097\103\101'):FindFirstChild(
-'\077\111\100\117\108\101\115')local bh=bg and bg:FindFirstChild('\067\108\105\101\110\116\068\097\116\097\083\116\111\114\097\103\101\095\077\111\100\117\108\101')if bh
-then local bi,bj=pcall(require,bh)if bi and type(bj)=='\116\097\098\108\101'then bf=bj end end
-end)local bg=nil local bh=nil local bi=nil local bj=0 local bk=0 local bl=0
-local bm=aG.button(aI,aH('\080\101\115\111\032\100\111\032\115\111\099\111\058\032\048\032\u{b7}\032\115\101\108\101\099\105\111\110\097\114',
-'\070\105\115\116\032\119\101\105\103\104\116\058\032\048\032\u{b7}\032\115\101\108\101\099\116'),20)aY(bm.Activated,function()bl=(bl+1)%8 bm.Text
-=aH('\080\101\115\111\032\100\111\032\115\111\099\111\058\032','\070\105\115\116\032\119\101\105\103\104\116\058\032')..bl end)local bn=aG.button(aI,aH(
-'\069\113\117\105\112\097\114\032\112\101\115\111\032\115\101\108\101\099\105\111\110\097\100\111','\069\113\117\105\112\032\115\101\108\101\099\116\101\100\032\119\101\105\103\104\116'),21)aY(bn.Activated,function(
-)if aK and aK:IsA('\082\101\109\111\116\101\069\118\101\110\116')then aK:FireServer({'\070\105\115\116\087\101\105\103\104\116\095\082\101\113\117\101\115\116',bl})end
-end)local function bo(bp,bq,br,bs)if not(aM.zones or bs)or not bf then return
-end local bt=bs and table.find(aQ,bs)or bd if not bt or bt>3 then return end
-local bu=aQ[bt]local bv=bf[bu..'\095\084\114\097\105\110\105\110\103']if type(bv)~='\116\097\098\108\101'then return end
-local bw,bx=nil,-math.huge for by,bz in ipairs(bv)do local bA=type(bz.Req)==
-'\116\097\098\108\101'for bB,bC in pairs(bz.Req or{})do if bB~='\066\101\073\110\080\097\114\116'then local bD=bB==
-'\077\097\105\110\081\117\101\115\116'and bp.QuestData and bp.QuestData.MainQuest and bp.QuestData.
-MainQuest.No or bp[bB]if type(bD)~='\110\117\109\098\101\114'or type(bC)~='\110\117\109\098\101\114'or bD<bC then bA
-=false end end end if bu=='\066\084'then if bq:FindFirstChild('\066\084\087\101\105\103\104\116')then return
-end bA=bA and(tonumber(bp.BodyToughness)or 0)>=(tonumber(bz.Damage)or 0)*2 end
-local bB=bz.Req and bz.Req.BeInPart local bC=tonumber(bz.Give)if bA and bC and
-bC>bx and typeof(bB)=='\073\110\115\116\097\110\099\101'and bB:IsA('\066\097\115\101\080\097\114\116')and bB:IsDescendantOf(
-workspace)then bw=bB bx=bC end end local by=tonumber(bp[aS[bt] ])if bw and os.
-clock()-bj>=5 and(bg~=bw or bh==nil)then if bg and bi==bu and by and bh and by<=
-bh then return end local bz=bq:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if not bz or br
-.Health<br.MaxHealth*0.5 then return end bq:PivotTo(bw.CFrame*bz.CFrame:Inverse(
-)*bq:GetPivot())bg=bw bh=by bi=bu bj=os.clock()end local bz=({FS='\070\105\115\116\032\084\114\097\105\110\105\110\103'
-,BT='\080\117\115\104\032\085\112',PP='\077\101\100\105\116\097\116\101'})[bu]local bA=aJ:FindFirstChildOfClass('\066\097\099\107\112\097\099\107')
-local bB=bq:FindFirstChild(bz..'\050')or bA and bA:FindFirstChild(bz..'\050')or bq:
-FindFirstChild(bz)or bA and bA:FindFirstChild(bz)if bB and bB:IsA('\084\111\111\108')then if
-bB.Parent~=bq then br:EquipTool(bB)end bB:Activate()end end aY(be.Activated,
-function()bg=nil bh=nil end)local bp=nil local bq=aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
+.Activated,a5)a2('\097\108\101\114\116\115','\065\108\101\114\116\097\115\032\100\101\032\112\114\111\106\u{e9}\116\101\105\115\032\u{b7}\032\069\120\112\101\114\105\109\101\110\116\097\108',
+'\080\114\111\106\101\099\116\105\108\101\032\097\108\101\114\116\115\032\u{b7}\032\069\120\112\101\114\105\109\101\110\116\097\108',36)a2('\100\111\100\103\101',
+'\069\115\113\117\105\118\097\032\100\101\032\112\114\111\106\u{e9}\116\101\105\115\032\u{b7}\032\069\120\112\101\114\105\109\101\110\116\097\108',
+'\080\114\111\106\101\099\116\105\108\101\032\100\111\100\103\101\032\u{b7}\032\069\120\112\101\114\105\109\101\110\116\097\108',37)local a6=aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
+'\068\101\116\101\099\u{e7}\u{e3}\111\032\112\111\114\032\110\111\109\101\032\101\032\116\114\097\106\101\116\u{f3}\114\105\097\046\032\080\111\100\101\032\110\u{e3}\111\032\114\101\099\111\110\104\101\099\101\114\032\116\111\100\111\115\032\111\115\032\112\111\100\101\114\101\115\046'
+,"\078\097\109\101\032\097\110\100\032\116\114\097\106\101\099\116\111\114\121\032\100\101\116\101\099\116\105\111\110\046\032\083\111\109\101\032\112\111\119\101\114\115\032\109\097\121\032\110\111\116\032\098\101\032\114\101\099\111\103\110\105\122\101\100\046"),64,38)
+local a7={}local a8=0 local a9=0 local ba=0 aY(workspace.DescendantAdded,
+function(bb)if not aL or not(aM.alerts or aM.dodge)or a8>=256 or not bb:IsA(
+'\066\097\115\101\080\097\114\116')then return end local bc=(bb.Name..'\032'..(bb.Parent and bb.Parent.Name
+or'')):lower()local bd=bc:find('\098\117\108\108\101\116',1,true)or bc:find('\115\112\104\101\114\101\112\117\110\099\104',1,true)
+or bc:find('\102\105\114\101\098\097\108\108',1,true)or bc:find('\112\114\111\106\101\099\116\105\108\101',1,true)if not bd or bb:
+IsDescendantOf(aJ.Character or aJ)then return end a7[bb]={position=bb.Position,
+time=os.clock(),created=os.clock()}a8+=1 end)task.spawn(function()while aL do
+local bb=aJ.Character local bc=bb and bb:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local
+bd=bb and bb:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')local be=os.clock()local bf=math.
+huge local bg=nil for bh,bi in pairs(a7)do if not(aM.alerts or aM.dodge)or not
+bh:IsDescendantOf(workspace)or be-bi.created>15 then a7[bh]=nil a8-=1 else local
+bj=be-bi.time local bk=bj>0 and(bh.Position-bi.position)/bj or Vector3.zero bi.
+position=bh.Position bi.time=be if bc and bk.Magnitude>10 then local bl=bk-bc.
+AssemblyLinearVelocity local bm=bh.Position-bc.Position local bn=bl:Dot(bl)if bn
+>1 then local bo=-bm:Dot(bl)/bn local bp=(bm+bl*bo).Magnitude if bo>0 and bo<0.8
+and bp<6 and bo<bf then bf=bo bg=bl end end end end end if bg and bc and bd and
+bd.Health>0 then a6.Text=aH('\080\114\111\106\u{e9}\116\105\108\032\115\101\032\097\112\114\111\120\105\109\097\110\100\111','\073\110\099\111\109\105\110\103\032\112\114\111\106\101\099\116\105\108\101'
+)if aM.dodge and be-a9>1 and not bd.Sit then local bh=Vector3.new(-bg.Z,0,bg.X)
+if bh.Magnitude>0.1 then bh=bh.Unit*12 local bi=RaycastParams.new()bi.FilterType
+=Enum.RaycastFilterType.Exclude bi.FilterDescendantsInstances={bb}for bj,bk in
+ipairs({1,-1})do local bl=bh*bk local bm=workspace:Raycast(bc.Position+bl,
+Vector3.new(0,-12,0),bi)if bm and bm.Normal.Y>0.6 and not workspace:Raycast(bc.
+Position,bl,bi)then bb:PivotTo(bb:GetPivot()+bl)a9=be ba=be+1 break end end end
+end elseif aM.alerts or aM.dodge then a6.Text=aH(
+'\079\098\115\101\114\118\097\110\100\111\032\110\111\118\111\115\032\112\114\111\106\u{e9}\116\101\105\115\032\u{b7}\032','\087\097\116\099\104\105\110\103\032\110\101\119\032\112\114\111\106\101\099\116\105\108\101\115\032\u{b7}\032')..
+a8 end task.wait(0.05)end end)a2('\122\111\110\101\115','\077\101\108\104\111\114\032\122\111\110\097\032\100\101\032\116\114\101\105\110\111',
+'\066\101\115\116\032\116\114\097\105\110\105\110\103\032\122\111\110\101',17)a2('\113\117\101\115\116\115',
+'\069\110\116\114\101\103\097\114\032\101\032\097\099\101\105\116\097\114\032\109\105\115\115\u{f5}\101\115\032\099\111\110\099\108\117\u{ed}\100\097\115','\084\117\114\110\032\105\110\032\099\111\109\112\108\101\116\101\100\032\113\117\101\115\116\115',18)
+a2('\111\098\106\101\099\116\105\118\101\115','\084\114\101\105\110\097\114\032\097\116\114\105\098\117\116\111\115\032\100\097\032\109\105\115\115\u{e3}\111','\084\114\097\105\110\032\113\117\101\115\116\032\097\116\116\114\105\098\117\116\101\115',22)
+a2('\119\101\105\103\104\116\115','\083\101\108\101\099\105\111\110\097\114\032\109\101\108\104\111\114\032\112\101\115\111\032\100\111\032\115\111\099\111','\083\101\108\101\099\116\032\098\101\115\116\032\102\105\115\116\032\119\101\105\103\104\116',23)a2(
+'\110\112\099\115','\067\111\109\098\097\116\101\114\032\078\080\067\115\032\112\114\u{f3}\120\105\109\111\115','\070\105\103\104\116\032\110\101\097\114\098\121\032\078\080\067\115',24)a2('\097\105\109',
+'\068\105\115\112\097\114\097\114\032\112\111\100\101\114\032\110\111\032\097\108\118\111\032\115\101\108\101\099\105\111\110\097\100\111','\070\105\114\101\032\112\111\119\101\114\032\097\116\032\115\101\108\101\099\116\101\100\032\116\097\114\103\101\116',25)local bb
+=nil local bc=aG.button(aI,aH('\065\108\118\111\058\032\110\101\110\104\117\109\032\u{b7}\032\115\101\108\101\099\105\111\110\097\114',
+'\084\097\114\103\101\116\058\032\110\111\110\101\032\u{b7}\032\115\101\108\101\099\116'),26)aY(bc.Activated,function()local bd=game:
+GetService('\080\108\097\121\101\114\115'):GetPlayers()table.sort(bd,function(be,bf)return be.UserId<
+bf.UserId end)local be={}for bf,bg in ipairs(bd)do if bg~=aJ then table.insert(
+be,bg)end end local bf=table.find(be,bb)or 0 bb=be[bf+1]bc.Text=aH('\065\108\118\111\058\032',
+'\084\097\114\103\101\116\058\032')..(bb and bb.DisplayName or aH('\110\101\110\104\117\109','\110\111\110\101'))end)local bd=100
+local be=aG.label(aI,'\084\101\120\116\066\111\120','\049\048\048',40,27)aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
+'\065\108\099\097\110\099\101\032\100\111\032\099\111\109\098\097\116\101\032\040\049\048\u{2013}\053\048\048\032\115\116\117\100\115\041','\067\111\109\098\097\116\032\114\097\110\103\101\032\040\049\048\u{2013}\053\048\048\032\115\116\117\100\115\041')
+,30,28)aY(be.FocusLost,function()bd=math.clamp(tonumber(be.Text)or bd,10,500)be.
+Text=tostring(bd)end)local bf=nil local bg=nil local bh=0 if aK and aK:IsA(
+'\082\101\109\111\116\101\069\118\101\110\116')then aY(aK.OnClientEvent,function(bi)if type(bi)=='\116\097\098\108\101'and bi[1]
+=='\071\101\116\081\117\101\115\116\073\110\102\111'and type(bi[2])=='\116\097\098\108\101'then bf=bi[2]end end)aK:FireServer({
+'\082\101\113\117\101\115\116\081\117\101\115\116\073\110\102\111'})end local bi=1 local bj=aG.button(aI,aH('\090\111\110\097\058\032\070\111\114\u{e7}\097',
+'\090\111\110\101\058\032\083\116\114\101\110\103\116\104'),19)aY(bj.Activated,function()bi=bi%3+1 bj.Text=aH('\090\111\110\097\058\032',
+'\090\111\110\101\058\032')..aR[bi]end)local bk=nil task.spawn(function()local bl=game:GetService(
+'\082\101\112\108\105\099\097\116\101\100\083\116\111\114\097\103\101'):FindFirstChild('\077\111\100\117\108\101\115')local bm=bl and bl:FindFirstChild(
+'\067\108\105\101\110\116\068\097\116\097\083\116\111\114\097\103\101\095\077\111\100\117\108\101')if bm then local bn,bo=pcall(require,bm)if bn and
+type(bo)=='\116\097\098\108\101'then bk=bo end end end)local bl=nil local bm=nil local bn=nil
+local bo=0 local bp=0 local bq=0 local br=aG.button(aI,aH(
+'\080\101\115\111\032\100\111\032\115\111\099\111\058\032\048\032\u{b7}\032\115\101\108\101\099\105\111\110\097\114','\070\105\115\116\032\119\101\105\103\104\116\058\032\048\032\u{b7}\032\115\101\108\101\099\116'),20)aY(br.
+Activated,function()bq=(bq+1)%8 br.Text=aH('\080\101\115\111\032\100\111\032\115\111\099\111\058\032','\070\105\115\116\032\119\101\105\103\104\116\058\032')..bq
+end)local bs=aG.button(aI,aH('\069\113\117\105\112\097\114\032\112\101\115\111\032\115\101\108\101\099\105\111\110\097\100\111','\069\113\117\105\112\032\115\101\108\101\099\116\101\100\032\119\101\105\103\104\116')
+,21)aY(bs.Activated,function()if aK and aK:IsA('\082\101\109\111\116\101\069\118\101\110\116')then aK:FireServer(
+{'\070\105\115\116\087\101\105\103\104\116\095\082\101\113\117\101\115\116',bq})end end)local function bt(bu,bv,bw,bx)if os.clock()<ba
+then return end if not(aM.zones or bx)or not bk then return end local by=bx and
+table.find(aQ,bx)or bi if not by or by>3 then return end local bz=aQ[by]local bA
+=bk[bz..'\095\084\114\097\105\110\105\110\103']if type(bA)~='\116\097\098\108\101'then return end local bB,bC=nil,-math.
+huge for bD,bE in ipairs(bA)do local bF=type(bE.Req)=='\116\097\098\108\101'for bG,bH in pairs(
+bE.Req or{})do if bG~='\066\101\073\110\080\097\114\116'then local bI=bG=='\077\097\105\110\081\117\101\115\116'and bu.QuestData
+and bu.QuestData.MainQuest and bu.QuestData.MainQuest.No or bu[bG]if type(bI)~=
+'\110\117\109\098\101\114'or type(bH)~='\110\117\109\098\101\114'or bI<bH then bF=false end end end if bz=='\066\084'then
+if bv:FindFirstChild('\066\084\087\101\105\103\104\116')then return end bF=bF and(tonumber(bu.
+BodyToughness)or 0)>=(tonumber(bE.Damage)or 0)*2 end local bG=bE.Req and bE.Req.
+BeInPart local bH=tonumber(bE.Give)if bF and bH and bH>bC and typeof(bG)==
+'\073\110\115\116\097\110\099\101'and bG:IsA('\066\097\115\101\080\097\114\116')and bG:IsDescendantOf(workspace)then bB=bG bC=bH
+end end local bD=tonumber(bu[aS[by] ])if bB and os.clock()-bo>=5 and(bl~=bB or
+bm==nil)then if bl and bn==bz and bD and bm and bD<=bm then return end local bE=
+bv:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if not bE or bw.Health<bw.MaxHealth*0.5
+then return end bv:PivotTo(bB.CFrame*bE.CFrame:Inverse()*bv:GetPivot())bl=bB bm=
+bD bn=bz bo=os.clock()end local bE=({FS='\070\105\115\116\032\084\114\097\105\110\105\110\103',BT='\080\117\115\104\032\085\112',PP=
+'\077\101\100\105\116\097\116\101'})[bz]local bF=aJ:FindFirstChildOfClass('\066\097\099\107\112\097\099\107')local bG=bv:
+FindFirstChild(bE..'\050')or bF and bF:FindFirstChild(bE..'\050')or bv:FindFirstChild(
+bE)or bF and bF:FindFirstChild(bE)if bG and bG:IsA('\084\111\111\108')then if bG.Parent~=bv
+then bw:EquipTool(bG)end bG:Activate()end end aY(bj.Activated,function()bl=nil
+bm=nil end)local bu=nil local bv=aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
 '\084\111\107\101\110\115\058\032\097\103\117\097\114\100\097\110\100\111\032\111\032\112\114\u{f3}\120\105\109\111\032\112\097\103\097\109\101\110\116\111\032\112\097\114\097\032\115\105\110\099\114\111\110\105\122\097\114\046',
 '\084\111\107\101\110\115\058\032\119\097\105\116\105\110\103\032\102\111\114\032\116\104\101\032\110\101\120\116\032\112\097\121\111\117\116\032\116\111\032\115\121\110\099\104\114\111\110\105\122\101\046'),54,12)if aK and aK:IsA(
-'\082\101\109\111\116\101\069\118\101\110\116')then aY(aK.OnClientEvent,function(br)if type(br)~='\116\097\098\108\101'then
-return end if br[1]=='\071\105\118\101\084\111\107\101\110\078\111\116\105'and tonumber(br[2])==500 then bp=os.clock()
-end if br[1]=='\071\105\118\101\065\108\105\118\101\084\105\109\101\070\097\105\108'then bp=nil end end)end local br=false local bs
-={}local bt={}local bu=false local bv,bw=aG.checkbox(aI,aH(
-'\069\083\080\032\100\101\032\u{e1}\114\101\097\115\032\100\101\032\116\114\101\105\110\111','\084\114\097\105\110\105\110\103\032\097\114\101\097\032\069\083\080'),29)bw(false)aY(bv.Activated,
-function()bu=not bu bw(bu)end)local bx=0 local by={}local bz=0 local bA=nil
-local bB=nil local bC=nil local bD=20 a2('\112\097\116\114\111\108',
-'\070\097\114\109\032\101\110\116\114\101\032\u{e1}\114\101\097\115\032\100\101\032\078\080\067\115','\070\097\114\109\032\097\099\114\111\115\115\032\078\080\067\032\097\114\101\097\115',32)local bE=aG.label(aI,
+'\082\101\109\111\116\101\069\118\101\110\116')then aY(aK.OnClientEvent,function(bw)if type(bw)~='\116\097\098\108\101'then
+return end if bw[1]=='\071\105\118\101\084\111\107\101\110\078\111\116\105'and tonumber(bw[2])==500 then bu=os.clock()
+end if bw[1]=='\071\105\118\101\065\108\105\118\101\084\105\109\101\070\097\105\108'then bu=nil end end)end local bw=false local bx
+={}local by={}local bz=false local bA,bB=aG.checkbox(aI,aH(
+'\069\083\080\032\100\101\032\u{e1}\114\101\097\115\032\100\101\032\116\114\101\105\110\111','\084\114\097\105\110\105\110\103\032\097\114\101\097\032\069\083\080'),29)bB(false)aY(bA.Activated,
+function()bz=not bz bB(bz)end)local bC=0 local bD={}local bE=0 local bF=nil
+local bG=nil local bH=nil local bI=20 a2('\112\097\116\114\111\108',
+'\070\097\114\109\032\101\110\116\114\101\032\u{e1}\114\101\097\115\032\100\101\032\078\080\067\115','\070\097\114\109\032\097\099\114\111\115\115\032\078\080\067\032\097\114\101\097\115',32)local bJ=aG.label(aI,
 '\084\101\120\116\066\111\120','\050\048',40,33)aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
 '\068\105\115\116\u{e2}\110\099\105\097\032\100\111\115\032\078\080\067\115\032\040\049\048\u{2013}\056\048\032\115\116\117\100\115\041',
-'\078\080\067\032\100\105\115\116\097\110\099\101\032\040\049\048\u{2013}\056\048\032\115\116\117\100\115\041'),30,34)aY(bE.FocusLost,function()local bF=
-tonumber(bE.Text)if bF and bF==bF then bD=math.clamp(bF,10,80)end bE.Text=
-tostring(bD)end)local bF=aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
-'\070\097\114\109\032\101\110\116\114\101\032\u{e1}\114\101\097\115\032\112\097\117\115\097\100\111','\065\114\101\097\032\102\097\114\109\032\112\097\117\115\101\100'),48,35)local function bG()by=
-{}for bH,bI in ipairs(bf and bf.monsterSpawnPos or{})do if bI.areaType=='\078\080\067'and
-typeof(bI.Pos)=='\086\101\099\116\111\114\051'then table.insert(by,bI)end end table.sort(by,function(
-bH,bI)return(tonumber(bH.index)or 0)<(tonumber(bI.index)or 0)end)end local bH=aG
-.button(aI,aH('\083\101\108\101\099\105\111\110\097\114\032\u{e1}\114\101\097\032\100\101\032\078\080\067\115','\083\101\108\101\099\116\032\078\080\067\032\097\114\101\097'),30)aY(bH.
-Activated,function()bG()if#by==0 then bH.Text=aH('\065\103\117\097\114\100\097\110\100\111\032\u{e1}\114\101\097\115\032\100\101\032\078\080\067\115'
-,'\087\097\105\116\105\110\103\032\102\111\114\032\078\080\067\032\097\114\101\097\115')return end bx=bx%#by+1 bH.Text=tostring(by[bx].name or
-by[bx].index)end)local bI=aG.button(aI,aH('\073\114\032\u{e0}\032\u{e1}\114\101\097\032\115\101\108\101\099\105\111\110\097\100\097',
-'\071\111\032\116\111\032\115\101\108\101\099\116\101\100\032\097\114\101\097'),31)aY(bI.Activated,function()local bJ=by[bx]local bK=aJ.
-Character if bJ and bK then bK:PivotTo(CFrame.new(bJ.Pos+Vector3.new(0,3,0)))end
-end)local bJ,bK=aG.checkbox(aI,aH('\069\083\080\032\100\101\032\106\111\103\097\100\111\114\101\115','\080\108\097\121\101\114\032\069\083\080'),13)bK(false)
-aY(bJ.Activated,function()br=not br bK(br)end)local function bL()for bM,bN in
-pairs(bs)do bN:Destroy()bs[bM]=nil end end local function bM()for bN,bO in
-pairs(bt)do bO:Destroy()bt[bN]=nil end end local bN={}local bO=nil local bP=0
-local bQ=aG.button(aI,aH('\083\101\108\101\099\105\111\110\097\114\032\101\115\116\114\117\116\117\114\097\032\100\101\032\116\114\101\105\110\111',
-'\083\101\108\101\099\116\032\116\114\097\105\110\105\110\103\032\115\116\114\117\099\116\117\114\101'),14)aY(bQ.Activated,function()local bR=workspace:
-FindFirstChild('\077\097\112')local bS=bR and bR:FindFirstChild('\084\114\097\105\110\105\110\103\065\114\101\097')or
-workspace:FindFirstChild('\084\114\097\105\110\105\110\103\065\114\101\097')local bT={}if bS then for bU,bV in
-ipairs(bS:GetChildren())do if bV:IsA('\077\111\100\101\108')or bV:IsA('\066\097\115\101\080\097\114\116')then table.
-insert(bT,bV)end end end table.sort(bT,function(bU,bV)return bU.Name<bV.Name end
-)if#bT==0 then bQ.Text=aH('\078\101\110\104\117\109\097\032\101\115\116\114\117\116\117\114\097\032\099\097\114\114\101\103\097\100\097',
-'\078\111\032\108\111\097\100\101\100\032\116\114\097\105\110\105\110\103\032\115\116\114\117\099\116\117\114\101\115')return end bP=bP%#bT+1 bO=bT[bP]bQ.Text=bO.Name
-end)local bR=aG.button(aI,aH('\084\114\097\122\101\114\032\101\115\116\114\117\116\117\114\097\032\115\101\108\101\099\105\111\110\097\100\097\032\u{b7}\032\084\101\115\116\101\032\108\111\099\097\108',
-'\066\114\105\110\103\032\115\101\108\101\099\116\101\100\032\115\116\114\117\099\116\117\114\101\032\u{b7}\032\076\111\099\097\108\032\116\101\115\116'),15)local bS=aG.button(aI,aH(
-'\082\101\115\116\097\117\114\097\114\032\101\115\116\114\117\116\117\114\097\115','\082\101\115\116\111\114\101\032\115\116\114\117\099\116\117\114\101\115'),16)local function bT()for bU,bV in
-pairs(bN)do if bU.Parent then pcall(bU.PivotTo,bU,bV)end bN[bU]=nil end end aY(
-bS.Activated,bT)aY(aJ.CharacterRemoving,function()bT()bp=nil bg=nil bh=nil end)
-aY(bR.Activated,function()local bU=aJ.Character local bV=bU and bU:
-FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if not bV or not bO or not bO.Parent then
-return end bN[bO]=bN[bO]or bO:GetPivot()local bW=pcall(bO.PivotTo,bO,bV.CFrame*
-CFrame.new(0,-3,-8))a_.Text=bW and aH(
+'\078\080\067\032\100\105\115\116\097\110\099\101\032\040\049\048\u{2013}\056\048\032\115\116\117\100\115\041'),30,34)aY(bJ.FocusLost,function()local bK=
+tonumber(bJ.Text)if bK and bK==bK then bI=math.clamp(bK,10,80)end bJ.Text=
+tostring(bI)end)local bK=aG.label(aI,'\084\101\120\116\076\097\098\101\108',aH(
+'\070\097\114\109\032\101\110\116\114\101\032\u{e1}\114\101\097\115\032\112\097\117\115\097\100\111','\065\114\101\097\032\102\097\114\109\032\112\097\117\115\101\100'),48,35)local function bL()bD=
+{}for bM,bN in ipairs(bk and bk.monsterSpawnPos or{})do if bN.areaType=='\078\080\067'and
+typeof(bN.Pos)=='\086\101\099\116\111\114\051'then table.insert(bD,bN)end end table.sort(bD,function(
+bM,bN)return(tonumber(bM.index)or 0)<(tonumber(bN.index)or 0)end)end local bM=aG
+.button(aI,aH('\083\101\108\101\099\105\111\110\097\114\032\u{e1}\114\101\097\032\100\101\032\078\080\067\115','\083\101\108\101\099\116\032\078\080\067\032\097\114\101\097'),30)aY(bM.
+Activated,function()bL()if#bD==0 then bM.Text=aH('\065\103\117\097\114\100\097\110\100\111\032\u{e1}\114\101\097\115\032\100\101\032\078\080\067\115'
+,'\087\097\105\116\105\110\103\032\102\111\114\032\078\080\067\032\097\114\101\097\115')return end bC=bC%#bD+1 bM.Text=tostring(bD[bC].name or
+bD[bC].index)end)local bN=aG.button(aI,aH('\073\114\032\u{e0}\032\u{e1}\114\101\097\032\115\101\108\101\099\105\111\110\097\100\097',
+'\071\111\032\116\111\032\115\101\108\101\099\116\101\100\032\097\114\101\097'),31)aY(bN.Activated,function()local bO=bD[bC]local bP=aJ.
+Character if bO and bP then bP:PivotTo(CFrame.new(bO.Pos+Vector3.new(0,3,0)))end
+end)local bO,bP=aG.checkbox(aI,aH('\069\083\080\032\100\101\032\106\111\103\097\100\111\114\101\115','\080\108\097\121\101\114\032\069\083\080'),13)bP(false)
+aY(bO.Activated,function()bw=not bw bP(bw)end)local function bQ()for bR,bS in
+pairs(bx)do bS:Destroy()bx[bR]=nil end end local function bR()for bS,bT in
+pairs(by)do bT:Destroy()by[bS]=nil end end local bS={}local bT=nil local bU=0
+local bV=aG.button(aI,aH('\083\101\108\101\099\105\111\110\097\114\032\101\115\116\114\117\116\117\114\097\032\100\101\032\116\114\101\105\110\111',
+'\083\101\108\101\099\116\032\116\114\097\105\110\105\110\103\032\115\116\114\117\099\116\117\114\101'),14)aY(bV.Activated,function()local bW=workspace:
+FindFirstChild('\077\097\112')local bX=bW and bW:FindFirstChild('\084\114\097\105\110\105\110\103\065\114\101\097')or
+workspace:FindFirstChild('\084\114\097\105\110\105\110\103\065\114\101\097')local bY={}if bX then for bZ,b_ in
+ipairs(bX:GetChildren())do if b_:IsA('\077\111\100\101\108')or b_:IsA('\066\097\115\101\080\097\114\116')then table.
+insert(bY,b_)end end end table.sort(bY,function(bZ,b_)return bZ.Name<b_.Name end
+)if#bY==0 then bV.Text=aH('\078\101\110\104\117\109\097\032\101\115\116\114\117\116\117\114\097\032\099\097\114\114\101\103\097\100\097',
+'\078\111\032\108\111\097\100\101\100\032\116\114\097\105\110\105\110\103\032\115\116\114\117\099\116\117\114\101\115')return end bU=bU%#bY+1 bT=bY[bU]bV.Text=bT.Name
+end)local bW=aG.button(aI,aH('\084\114\097\122\101\114\032\101\115\116\114\117\116\117\114\097\032\115\101\108\101\099\105\111\110\097\100\097\032\u{b7}\032\084\101\115\116\101\032\108\111\099\097\108',
+'\066\114\105\110\103\032\115\101\108\101\099\116\101\100\032\115\116\114\117\099\116\117\114\101\032\u{b7}\032\076\111\099\097\108\032\116\101\115\116'),15)local bX=aG.button(aI,aH(
+'\082\101\115\116\097\117\114\097\114\032\101\115\116\114\117\116\117\114\097\115','\082\101\115\116\111\114\101\032\115\116\114\117\099\116\117\114\101\115'),16)local function bY()for bZ,b_ in
+pairs(bS)do if bZ.Parent then pcall(bZ.PivotTo,bZ,b_)end bS[bZ]=nil end end aY(
+bX.Activated,bY)aY(aJ.CharacterRemoving,function()bY()bu=nil bl=nil bm=nil end)
+aY(bW.Activated,function()local bZ=aJ.Character local b_=bZ and bZ:
+FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if not b_ or not bT or not bT.Parent then
+return end bS[bT]=bS[bT]or bT:GetPivot()local b0=pcall(bT.PivotTo,bT,b_.CFrame*
+CFrame.new(0,-3,-8))a_.Text=b0 and aH(
 '\069\115\116\114\117\116\117\114\097\032\109\111\118\105\100\097\032\108\111\099\097\108\109\101\110\116\101\046\032\067\111\110\102\105\114\097\032\111\032\103\097\110\104\111\032\112\111\114\032\109\105\110\117\116\111\046',
 '\083\116\114\117\099\116\117\114\101\032\109\111\118\101\100\032\108\111\099\097\108\108\121\046\032\067\104\101\099\107\032\121\111\117\114\032\103\097\105\110\032\112\101\114\032\109\105\110\117\116\101\046')or aH(
 '\078\u{e3}\111\032\102\111\105\032\112\111\115\115\u{ed}\118\101\108\032\109\111\118\101\114\032\101\115\115\097\032\101\115\116\114\117\116\117\114\097\046',
-'\067\111\117\108\100\032\110\111\116\032\109\111\118\101\032\116\104\105\115\032\115\116\114\117\099\116\117\114\101\046')end)task.spawn(function()while aL do local bU=
-aJ.Character if bu and bf then for bV,bW in ipairs({'\070\083','\066\084','\080\080'})do for bX,bY
-in ipairs(bf[bW..'\095\084\114\097\105\110\105\110\103']or{})do local bZ=bY.Req and bY.Req.BeInPart if
-typeof(bZ)=='\073\110\115\116\097\110\099\101'and bZ:IsA('\066\097\115\101\080\097\114\116')and bZ:IsDescendantOf(workspace)and
-not bt[bZ]then local b_=Instance.new('\066\105\108\108\098\111\097\114\100\071\117\105')b_.Name=
-'\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\065\114\101\097'b_.Size=UDim2.fromOffset(180,30)b_.AlwaysOnTop=true b_.
-MaxDistance=2500 b_.Adornee=bZ local b0=Instance.new('\084\101\120\116\076\097\098\101\108')b0.Size=UDim2.
-fromScale(1,1)b0.BackgroundTransparency=0.3 b0.BackgroundColor3=Color3.fromRGB(
-25,20,40)b0.TextColor3=Color3.fromRGB(220,200,255)b0.TextSize=13 b0.Text=bW..
-'\032\u{b7}\032'..tostring(bY.name or bZ.Name)b0.Parent=b_ b_.Parent=bZ bt[bZ]=b_ end
-end end for bV,bW in pairs(bt)do if not bV:IsDescendantOf(workspace)then bW:
-Destroy()bt[bV]=nil end end else bM()end if bU and bU:FindFirstChild(
-'\083\097\102\101\090\111\110\101\083\104\105\101\108\100')then bp=nil bq.Text=aH('\090\111\110\097\032\115\101\103\117\114\097\032\u{b7}\032\114\101\099\111\109\112\101\110\115\097\032\112\097\117\115\097\100\097',
-'\083\097\102\101\032\122\111\110\101\032\u{b7}\032\114\101\119\097\114\100\032\112\097\117\115\101\100')else local bV=workspace:GetServerTimeNow()%60
-local bW=bV<2 and 0 or 60-math.floor(bV)bq.Text=aH(
-'\067\105\099\108\111\032\100\101\032\116\111\107\101\110\115\032\100\111\032\115\101\114\118\105\100\111\114\058\032','\083\101\114\118\101\114\032\116\111\107\101\110\032\099\121\099\108\101\058\032')..bW..'\115'end if br then
-for bV,bW in ipairs(game:GetService('\080\108\097\121\101\114\115'):GetPlayers())do local bX=bW.
-Character local bY=bX and bX:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if bW~=aJ and bY
-and bY.Health>0 and not bs[bX]then local bZ=Instance.new('\072\105\103\104\108\105\103\104\116')bZ.Name=
-'\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\069\083\080'bZ.FillColor=Color3.fromRGB(150,110,255)bZ.FillTransparency=
-0.8 bZ.OutlineTransparency=0.1 bZ.Adornee=bX bZ.Parent=bX bs[bX]=bZ end end for
-bV,bW in pairs(bs)do local bX=bV:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if not bV.
-Parent or not bX or bX.Health<=0 then bW:Destroy()bs[bV]=nil end end else bL()
-end task.wait(0.5)end end)aF.quick(a5)aF.attach(function()aL=false bL()bM()bT()
-for bU,bV in ipairs(aO)do bV:Disconnect()end end)local function bU(bV)if aK and
-aK:IsA('\082\101\109\111\116\101\069\118\101\110\116')then aK:FireServer(bV)end end task.spawn(function()while aL
-do local bV=pcall(function()local bV=aZ()local bW=aJ.Character local bX=bW and
-bW:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if not bX or bX.Health<=0 then return end if
-aM.speed then bU({'\065\100\100\095\077\083\095\082\101\113\117\101\115\116'})end if aM.jump then bU({'\065\100\100\095\074\070\095\082\101\113\117\101\115\116'})
-end if aM.tool then local bY=bW:FindFirstChildOfClass('\084\111\111\108')if bY then bY:
-Activate()end end if type(bV)~='\116\097\098\108\101'or type(bV.Inventory)~='\116\097\098\108\101'then a_.Text
+'\067\111\117\108\100\032\110\111\116\032\109\111\118\101\032\116\104\105\115\032\115\116\114\117\099\116\117\114\101\046')end)task.spawn(function()while aL do local bZ=
+aJ.Character if bz and bk then for b_,b0 in ipairs({'\070\083','\066\084','\080\080'})do for b1,b2
+in ipairs(bk[b0..'\095\084\114\097\105\110\105\110\103']or{})do local b3=b2.Req and b2.Req.BeInPart if
+typeof(b3)=='\073\110\115\116\097\110\099\101'and b3:IsA('\066\097\115\101\080\097\114\116')and b3:IsDescendantOf(workspace)and
+not by[b3]then local b4=Instance.new('\066\105\108\108\098\111\097\114\100\071\117\105')b4.Name=
+'\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\065\114\101\097'b4.Size=UDim2.fromOffset(180,30)b4.AlwaysOnTop=true b4.
+MaxDistance=2500 b4.Adornee=b3 local b5=Instance.new('\084\101\120\116\076\097\098\101\108')b5.Size=UDim2.
+fromScale(1,1)b5.BackgroundTransparency=0.3 b5.BackgroundColor3=Color3.fromRGB(
+25,20,40)b5.TextColor3=Color3.fromRGB(220,200,255)b5.TextSize=13 b5.Text=b0..
+'\032\u{b7}\032'..tostring(b2.name or b3.Name)b5.Parent=b4 b4.Parent=b3 by[b3]=b4 end
+end end for b_,b0 in pairs(by)do if not b_:IsDescendantOf(workspace)then b0:
+Destroy()by[b_]=nil end end else bR()end if bZ and bZ:FindFirstChild(
+'\083\097\102\101\090\111\110\101\083\104\105\101\108\100')then bu=nil bv.Text=aH('\090\111\110\097\032\115\101\103\117\114\097\032\u{b7}\032\114\101\099\111\109\112\101\110\115\097\032\112\097\117\115\097\100\097',
+'\083\097\102\101\032\122\111\110\101\032\u{b7}\032\114\101\119\097\114\100\032\112\097\117\115\101\100')else local b_=workspace:GetServerTimeNow()%60
+local b0=b_<2 and 0 or 60-math.floor(b_)bv.Text=aH(
+'\067\105\099\108\111\032\100\101\032\116\111\107\101\110\115\032\100\111\032\115\101\114\118\105\100\111\114\058\032','\083\101\114\118\101\114\032\116\111\107\101\110\032\099\121\099\108\101\058\032')..b0..'\115'end if bw then
+for b_,b0 in ipairs(game:GetService('\080\108\097\121\101\114\115'):GetPlayers())do local b1=b0.
+Character local b2=b1 and b1:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if b0~=aJ and b2
+and b2.Health>0 and not bx[b1]then local b3=Instance.new('\072\105\103\104\108\105\103\104\116')b3.Name=
+'\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\069\083\080'b3.FillColor=Color3.fromRGB(150,110,255)b3.FillTransparency=
+0.8 b3.OutlineTransparency=0.1 b3.Adornee=b1 b3.Parent=b1 bx[b1]=b3 end end for
+b_,b0 in pairs(bx)do local b1=b_:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if not b_.
+Parent or not b1 or b1.Health<=0 then b0:Destroy()bx[b_]=nil end end else bQ()
+end task.wait(0.5)end end)aF.quick(a5)aF.attach(function()aL=false bQ()bR()bY()
+for bZ,b_ in ipairs(aO)do b_:Disconnect()end end)local function bZ(b_)if aK and
+aK:IsA('\082\101\109\111\116\101\069\118\101\110\116')then aK:FireServer(b_)end end task.spawn(function()while aL
+do local b_=pcall(function()local b_=aZ()local b0=aJ.Character local b1=b0 and
+b0:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if not b1 or b1.Health<=0 then return end if
+aM.speed then bZ({'\065\100\100\095\077\083\095\082\101\113\117\101\115\116'})end if aM.jump then bZ({'\065\100\100\095\074\070\095\082\101\113\117\101\115\116'})
+end if aM.tool then local b2=b0:FindFirstChildOfClass('\084\111\111\108')if b2 then b2:
+Activate()end end if type(b_)~='\116\097\098\108\101'or type(b_.Inventory)~='\116\097\098\108\101'then a_.Text
 =aH('\065\103\117\097\114\100\097\110\100\111\032\100\097\100\111\115\032\100\111\032\106\111\103\097\100\111\114\046\032\067\111\109\112\114\097\115\032\112\097\117\115\097\100\097\115\046',
 '\087\097\105\116\105\110\103\032\102\111\114\032\112\108\097\121\101\114\032\100\097\116\097\046\032\080\117\114\099\104\097\115\101\115\032\112\097\117\115\101\100\046')return end a_.Text=aH('\084\111\107\101\110\115\058\032',
-'\084\111\107\101\110\115\058\032')..tostring(bV.Token or'\u{2014}')if not aT then aT={}aU=os.clock()end
-local bY={}for bZ,b_ in ipairs(aS)do local b0=tonumber(bV[b_])if b0 then aT[b_]=
-aT[b_]or b0 local b1=(b0-aT[b_])*60/math.max(1,os.clock()-aU)table.insert(bY,aR[
-bZ]..'\058\032'..string.format('\037\046\051\103',b0)..'\032\032\040\043'..string.format('\037\046\051\103',b1)..'\047\109\105\110\041')
-end end a0.Text=table.concat(bY,'\n')local bZ=bV.QuestData and bV.QuestData.
-MainQuest a1.Text=bZ and(aH('\077\105\115\115\u{e3}\111\032','\081\117\101\115\116\032')..tostring(bZ.No)..(bZ.Done
+'\084\111\107\101\110\115\058\032')..tostring(b_.Token or'\u{2014}')if not aT then aT={}aU=os.clock()end
+local b2={}for b3,b4 in ipairs(aS)do local b5=tonumber(b_[b4])if b5 then aT[b4]=
+aT[b4]or b5 local b6=(b5-aT[b4])*60/math.max(1,os.clock()-aU)table.insert(b2,aR[
+b3]..'\058\032'..string.format('\037\046\051\103',b5)..'\032\032\040\043'..string.format('\037\046\051\103',b6)..'\047\109\105\110\041')
+end end a0.Text=table.concat(b2,'\n')local b3=b_.QuestData and b_.QuestData.
+MainQuest a1.Text=b3 and(aH('\077\105\115\115\u{e3}\111\032','\081\117\101\115\116\032')..tostring(b3.No)..(b3.Done
 and aH('\032\u{b7}\032\067\111\110\099\108\117\u{ed}\100\097','\032\u{b7}\032\067\111\109\112\108\101\116\101')or aH('\032\u{b7}\032\069\109\032\097\110\100\097\109\101\110\116\111',
 '\032\u{b7}\032\073\110\032\112\114\111\103\114\101\115\115')))or aH('\065\103\117\097\114\100\097\110\100\111\032\109\105\115\115\u{e3}\111','\087\097\105\116\105\110\103\032\102\111\114\032\113\117\101\115\116')if aM
-.quests and bZ and(bZ.Done or bZ.No==0)and os.clock()-bk>15 then local b_=
-workspace:FindFirstChild('\077\097\112')local b0=b_ and b_:FindFirstChild('\081\117\101\115\116\078\080\067')
-local b1=b0 and b0:FindFirstChild('\083\097\116\104\111\112\105\097\110')local b2=b1 and b1:FindFirstChild(
-'\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if b2 then bk=os.clock()bW:PivotTo(b2.CFrame*CFrame.new(0,0,5
-))bU({'\081\117\101\115\116\084\097\108\107\083\116\097\114\116'})task.wait(1)if aL and aM.quests and aJ.Character==bW and
-bX.Health>0 then bU({'\081\117\101\115\116\084\097\108\107\069\110\100','\083\097\116\104'})end end elseif not aM.patrol then
-local b_=nil if aM.objectives and bZ and not bZ.Done and ba then local b0=ba[(
-tonumber(bZ.No)or 0)+1]for b1,b2 in ipairs(b0 and b0.Req or{})do for b3,b4 in
-ipairs(aS)do local b5=tonumber(b2[b4])if b5 and(tonumber(bV[b4])or 0)<b5 then b_
-=aQ[b3]break end end if b_ then break end end if b_=='\077\083'then bU({
-'\065\100\100\095\077\083\095\082\101\113\117\101\115\116'})end if b_=='\074\070'then bU({'\065\100\100\095\074\070\095\082\101\113\117\101\115\116'})end end bo(bV,bW,bX,
-b_)end if not aL then return end if aM.weights and bf and os.clock()-bc>=10 then
-local b_=nil for b0,b1 in ipairs(bf.FS_Weight or{})do local b2=b1.Req or{}if(
-tonumber(bV.FistStrength)or 0)>=(b2.FistStrength or 0)and(bZ and bZ.No or 0)>=(
-b2.MainQuest or 0)then b_=b0 end end if b_ and b_~=bb then bc=os.clock()bb=b_
-bU({'\070\105\115\116\087\101\105\103\104\116\095\082\101\113\117\101\115\116',b_})end end local b_=bW:FindFirstChild(
-'\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local b0=not aM.patrol and aM.aim and a6 and a6.Character
-local b1=nil if not aM.patrol then bC=nil bA=nil end if aM.patrol and b_ then if
-bC~=bW then bC=bW bB=bW:GetPivot()bA=nil end if#by==0 then bG()end if#by>0 then
-bx=math.clamp(bx,1,#by)b1=by[bx]end if bX.Health<bX.MaxHealth*0.4 then aM.patrol
-=false aN.patrol(false)if bB then bW:PivotTo(bB)end bF.Text=aH(
+.quests and b3 and(b3.Done or b3.No==0)and os.clock()-bp>15 then local b4=
+workspace:FindFirstChild('\077\097\112')local b5=b4 and b4:FindFirstChild('\081\117\101\115\116\078\080\067')
+local b6=b5 and b5:FindFirstChild('\083\097\116\104\111\112\105\097\110')local b7=b6 and b6:FindFirstChild(
+'\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if b7 then bp=os.clock()b0:PivotTo(b7.CFrame*CFrame.new(0,0,5
+))bZ({'\081\117\101\115\116\084\097\108\107\083\116\097\114\116'})task.wait(1)if aL and aM.quests and aJ.Character==b0 and
+b1.Health>0 then bZ({'\081\117\101\115\116\084\097\108\107\069\110\100','\083\097\116\104'})end end elseif not aM.patrol then
+local b4=nil if aM.objectives and b3 and not b3.Done and bf then local b5=bf[(
+tonumber(b3.No)or 0)+1]for b6,b7 in ipairs(b5 and b5.Req or{})do for b8,b9 in
+ipairs(aS)do local ca=tonumber(b7[b9])if ca and(tonumber(b_[b9])or 0)<ca then b4
+=aQ[b8]break end end if b4 then break end end if b4=='\077\083'then bZ({
+'\065\100\100\095\077\083\095\082\101\113\117\101\115\116'})end if b4=='\074\070'then bZ({'\065\100\100\095\074\070\095\082\101\113\117\101\115\116'})end end bt(b_,b0,b1,
+b4)end if not aL then return end if aM.weights and bk and os.clock()-bh>=10 then
+local b4=nil for b5,b6 in ipairs(bk.FS_Weight or{})do local b7=b6.Req or{}if(
+tonumber(b_.FistStrength)or 0)>=(b7.FistStrength or 0)and(b3 and b3.No or 0)>=(
+b7.MainQuest or 0)then b4=b5 end end if b4 and b4~=bg then bh=os.clock()bg=b4
+bZ({'\070\105\115\116\087\101\105\103\104\116\095\082\101\113\117\101\115\116',b4})end end local b4=b0:FindFirstChild(
+'\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local b5=not aM.patrol and aM.aim and bb and bb.Character
+local b6=nil if not aM.patrol then bH=nil bF=nil end if aM.patrol and b4 then if
+bH~=b0 then bH=b0 bG=b0:GetPivot()bF=nil end if#bD==0 then bL()end if#bD>0 then
+bC=math.clamp(bC,1,#bD)b6=bD[bC]end if b1.Health<b1.MaxHealth*0.4 then aM.patrol
+=false aN.patrol(false)if bG then b0:PivotTo(bG)end bK.Text=aH(
 '\070\097\114\109\032\112\097\117\115\097\100\111\032\112\111\114\032\118\105\100\097\032\098\097\105\120\097\046\032\082\101\116\111\114\110\111\117\032\u{e0}\032\112\111\115\105\u{e7}\u{e3}\111\032\105\110\105\099\105\097\108\046',
 "\070\097\114\109\032\112\097\117\115\101\100\032\100\117\101\032\116\111\032\108\111\119\032\104\101\097\108\116\104\046\032\082\101\116\117\114\110\101\100\032\116\111\032\115\116\097\114\116\105\110\103\032\112\111\115\105\116\105\111\110\046")return end if
-not b1 then bF.Text=aH('\065\103\117\097\114\100\097\110\100\111\032\u{e1}\114\101\097\115\032\100\101\032\078\080\067\115','\087\097\105\116\105\110\103\032\102\111\114\032\078\080\067\032\097\114\101\097\115')
-elseif os.clock()-bk>3 then bF.Text=aH('\u{c1}\114\101\097\058\032','\065\114\101\097\058\032')..tostring(b1.name
-or b1.index)if(b_.Position-b1.Pos).Magnitude>math.max(100,tonumber(b1.
-areaDistance)or 100)and os.clock()-bz>3 then bW:PivotTo(CFrame.new(b1.Pos+
-Vector3.new(0,3,0)))bz=os.clock()end end end if(aM.npcs or aM.patrol)and b_ and
-not b0 then local b2=workspace:FindFirstChild('\077\111\110\115\116\101\114\115')local b3=aM.patrol and
-math.max(a8,200)or a8 for b4,b5 in ipairs(b2 and b2:GetChildren()or{})do local
-b6=b5:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local b7=b5:FindFirstChildOfClass(
-'\072\117\109\097\110\111\105\100')local b8=not aM.patrol or b1 and b6 and(b6.Position-b1.Pos).Magnitude
-<=math.max(60,tonumber(b1.areaDistance)or 100)if b6 and b7 and b7.Health>0 and
-b8 then local b9=(b6.Position-b_.Position).Magnitude if b9<b3 then b3=b9 b0=b5
-end end end end local b2=b0 and b0:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local b3=b0
-and b0:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if aM.patrol and b1 then if b2 then bA=
-nil if os.clock()-bz>2 and os.clock()-bk>3 then local b4=b_.Position-b2.Position
-b4=Vector3.new(b4.X,0,b4.Z)b4=b4.Magnitude>0.1 and b4.Unit or Vector3.new(0,0,1)
-local b5=b2.Position+b4*math.min(bD,a8)local b6=RaycastParams.new()b6.FilterType
-=Enum.RaycastFilterType.Exclude b6.FilterDescendantsInstances={bW,b0}local b7=
-workspace:Raycast(b5+Vector3.new(0,10,0),Vector3.new(0,-30,0),b6)if b7 and b7.
-Normal.Y>0.5 then bW:PivotTo(CFrame.new(b7.Position+Vector3.new(0,3,0),b2.
-Position))bz=os.clock()end end else bA=bA or os.clock()if os.clock()-bA>=15 and#
-by>0 then bx=bx%#by+1 bA=nil end end end if b_ and b2 and b3 and b3.Health>0 and
-not bW:FindFirstChild('\083\097\102\101\090\111\110\101\083\104\105\101\108\100')and not b0:FindFirstChild(
-'\083\097\102\101\090\111\110\101\083\104\105\101\108\100')and(b2.Position-b_.Position).Magnitude<=a8 then local b4=
-RaycastParams.new()b4.FilterType=Enum.RaycastFilterType.Exclude b4.
-FilterDescendantsInstances={bW}local b5=workspace:Raycast(b_.Position,b2.
-Position-b_.Position,b4)if not b5 or b5.Instance:IsDescendantOf(b0)then if(bV.
-FistStrength or 0)>=100000 and(bZ and bZ.No or 0)>=11 then bU({
-'\083\107\105\108\108\095\066\117\108\108\101\116\080\117\110\099\104','\082\105\103\104\116',b2.Position})elseif(bV.FistStrength or 0)>=1000 and(
-bZ and bZ.No or 0)>=5 then bU({'\083\107\105\108\108\095\083\112\104\101\114\101\080\117\110\099\104',b2.Position})end end end if
-not aM.allocate then return end if aV then if bV.Inventory[aV.key..'\077\117\108\116\105\112\108\105\101\114']
-~=aV.value then aV=nil elseif os.clock()-aV.time>10 then aM.allocate=false aN.
-allocate(false)a_.Text=aH(
+not b6 then bK.Text=aH('\065\103\117\097\114\100\097\110\100\111\032\u{e1}\114\101\097\115\032\100\101\032\078\080\067\115','\087\097\105\116\105\110\103\032\102\111\114\032\078\080\067\032\097\114\101\097\115')
+elseif os.clock()-bp>3 and os.clock()>=ba then bK.Text=aH('\u{c1}\114\101\097\058\032','\065\114\101\097\058\032'
+)..tostring(b6.name or b6.index)if(b4.Position-b6.Pos).Magnitude>math.max(100,
+tonumber(b6.areaDistance)or 100)and os.clock()-bE>3 then b0:PivotTo(CFrame.new(
+b6.Pos+Vector3.new(0,3,0)))bE=os.clock()end end end if(aM.npcs or aM.patrol)and
+b4 and not b5 then local b7=workspace:FindFirstChild('\077\111\110\115\116\101\114\115')local b8=aM.
+patrol and math.max(bd,200)or bd for b9,ca in ipairs(b7 and b7:GetChildren()or{}
+)do local cb=ca:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local cc=ca:
+FindFirstChildOfClass('\072\117\109\097\110\111\105\100')local cd=not aM.patrol or b6 and cb and(cb.
+Position-b6.Pos).Magnitude<=math.max(60,tonumber(b6.areaDistance)or 100)if cb
+and cc and cc.Health>0 and cd then local ce=(cb.Position-b4.Position).Magnitude
+if ce<b8 then b8=ce b5=ca end end end end local b7=b5 and b5:FindFirstChild(
+'\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local b8=b5 and b5:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if aM.
+patrol and b6 then if b7 then bF=nil if os.clock()-bE>2 and os.clock()-bp>3 and
+os.clock()>=ba then local b9=b4.Position-b7.Position b9=Vector3.new(b9.X,0,b9.Z)
+b9=b9.Magnitude>0.1 and b9.Unit or Vector3.new(0,0,1)local ca=b7.Position+b9*
+math.min(bI,bd)local cb=RaycastParams.new()cb.FilterType=Enum.RaycastFilterType.
+Exclude cb.FilterDescendantsInstances={b0,b5}local cc=workspace:Raycast(ca+
+Vector3.new(0,10,0),Vector3.new(0,-30,0),cb)if cc and cc.Normal.Y>0.5 then b0:
+PivotTo(CFrame.new(cc.Position+Vector3.new(0,3,0),b7.Position))bE=os.clock()end
+end else bF=bF or os.clock()if os.clock()-bF>=15 and#bD>0 then bC=bC%#bD+1 bF=
+nil end end end if b4 and b7 and b8 and b8.Health>0 and not b0:FindFirstChild(
+'\083\097\102\101\090\111\110\101\083\104\105\101\108\100')and not b5:FindFirstChild('\083\097\102\101\090\111\110\101\083\104\105\101\108\100')and(b7.Position-b4.
+Position).Magnitude<=bd then local b9=RaycastParams.new()b9.FilterType=Enum.
+RaycastFilterType.Exclude b9.FilterDescendantsInstances={b0}local ca=workspace:
+Raycast(b4.Position,b7.Position-b4.Position,b9)if not ca or ca.Instance:
+IsDescendantOf(b5)then if(b_.FistStrength or 0)>=100000 and(b3 and b3.No or 0)>=
+11 then bZ({'\083\107\105\108\108\095\066\117\108\108\101\116\080\117\110\099\104','\082\105\103\104\116',b7.Position})elseif(b_.FistStrength or 0
+)>=1000 and(b3 and b3.No or 0)>=5 then bZ({'\083\107\105\108\108\095\083\112\104\101\114\101\080\117\110\099\104',b7.Position})end
+end end if not aM.allocate then return end if aV then if b_.Inventory[aV.key..
+'\077\117\108\116\105\112\108\105\101\114']~=aV.value then aV=nil elseif os.clock()-aV.time>10 then aM.
+allocate=false aN.allocate(false)a_.Text=aH(
 '\067\111\109\112\114\097\032\115\101\109\032\099\111\110\102\105\114\109\097\u{e7}\u{e3}\111\046\032\067\111\110\102\105\114\097\032\115\101\117\115\032\116\111\107\101\110\115\032\097\110\116\101\115\032\100\101\032\114\101\097\116\105\118\097\114\046',
 "\080\117\114\099\104\097\115\101\032\117\110\099\111\110\102\105\114\109\101\100\046\032\067\104\101\099\107\032\121\111\117\114\032\116\111\107\101\110\115\032\098\101\102\111\114\101\032\101\110\097\098\108\105\110\103\032\097\103\097\105\110\046")end return
-end local b4,b5 for b6,b7 in ipairs(aQ)do local b8=tonumber(bV.Inventory[b7..
-'\077\117\108\116\105\112\108\105\101\114'])if not b8 or b8<=0 then return end local b9=b8/(aP==b6 and 2 or 1)
-if not b5 or b9<b5 then b4=b7 b5=b9 end end local b6=tonumber(bV['\078\101\120\116\095'..b4..
-'\077\117\108\116\105\112\108\105\101\114\095\080\114\105\099\101'])local b7=tonumber(bV.Token)if b6 and b6>0 and b7 and b7>=b6
-and aK then aV={key=b4,value=bV.Inventory[b4..'\077\117\108\116\105\112\108\105\101\114'],time=os.clock()}bU({
-'\083\116\097\116\077\117\108\116\105\112\108\105\101\114',b4})end end)if not bV then a5()a_.Text=aH(
+end local b9,ca for cb,cc in ipairs(aQ)do local cd=tonumber(b_.Inventory[cc..
+'\077\117\108\116\105\112\108\105\101\114'])if not cd or cd<=0 then return end local ce=cd/(aP==cb and 2 or 1)
+if not ca or ce<ca then b9=cc ca=ce end end local cb=tonumber(b_['\078\101\120\116\095'..b9..
+'\077\117\108\116\105\112\108\105\101\114\095\080\114\105\099\101'])local cc=tonumber(b_.Token)if cb and cb>0 and cc and cc>=cb
+and aK then aV={key=b9,value=b_.Inventory[b9..'\077\117\108\116\105\112\108\105\101\114'],time=os.clock()}bZ({
+'\083\116\097\116\077\117\108\116\105\112\108\105\101\114',b9})end end)if not b_ then a5()a_.Text=aH(
 '\079\112\101\114\097\u{e7}\u{e3}\111\032\105\110\116\101\114\114\111\109\112\105\100\097\046\032\082\101\097\116\105\118\101\032\097\112\u{f3}\115\032\099\111\110\102\101\114\105\114\032\111\032\101\115\116\097\100\111\032\100\111\032\106\111\103\111\046',
 '\079\112\101\114\097\116\105\111\110\032\115\116\111\112\112\101\100\046\032\067\104\101\099\107\032\103\097\109\101\032\115\116\097\116\101\032\098\101\102\111\114\101\032\101\110\097\098\108\105\110\103\032\097\103\097\105\110\046')end task.wait(1)end
 end)end local aG,aH,aI=false,nil,false local aJ=task.spawn(function()aG,aH=
