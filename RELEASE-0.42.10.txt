@@ -1,0 +1,11 @@
+Universal reader with game-name/UTC-time output folders, 500,000-object cap,
+existing segmented output, continuous observation, minimizing and optional
+script export. Separate session pointer and self-queue URL for this reader.
+
+Earthcore adds a dedicated Bring dropped loot button in Farm. Uses a finite
+snapshot of loose eligible items in the current dungeon. Does not open chests
+or clear enemies. Reuses DragService request/cancel and moves accepted items
+to the internal doorway. Corpses/shop/protected/welded/outside items excluded.
+Checks local position after release; server persistence is not guaranteed.
+Existing collection modes remain available. Protected distribution preserved.
+Reader and protected modules compile. No live Roblox/Delta validation.

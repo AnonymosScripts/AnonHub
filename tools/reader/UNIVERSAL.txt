@@ -1,0 +1,16 @@
+Universal reader: tools/reader/universal.lua
+
+1. Optionally expand properties before recording.
+2. Select GRAVAR ATE EU PARAR. Minimize while playing.
+3. Select PARAR E SALVAR when finished.
+4. Optionally export accessible scripts after stopping.
+5. Send the entire output folder as a ZIP, including session and manifests.
+
+Folder: Anonhub-GameName-YYYYMMDD_HHMMSS-UTC-uniqueID.
+Names are filesystem-safe; unavailable game names fall back to the place ID.
+Each place gets its own segment within the session. Teleport continuation
+requires executor support. Output is in the executor workspace.
+Maximum 500,000 objects per traversal, buffered JSON parts and cooperative
+yielding. Reaching a cap is recorded; this is not a guarantee of complete
+coverage. Scripts inaccessible to the client/server-only code cannot be read.
+This reader does not execute captured scripts or call gameplay remotes.
