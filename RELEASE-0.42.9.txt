@@ -1,0 +1,7 @@
+Anti-AFK checkbox at the top of settings in Universal, Superpower,
+Earthcore, Hillclimb, Endless Forge, Potato chapter 2 and Potato lobby.
+Off by default. Uses the local idle event, with a 30-second throttle.
+Disconnects when disabled or its control is destroyed. Reports unavailable
+when the executor rejects input simulation. Replaces the legacy Potato
+routine to prevent duplicate idle handling. No live Delta validation.
+All protected outputs passed Luau compilation/equivalence verification.
