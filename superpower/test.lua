@@ -1,35 +1,45 @@
 -- Luau
--- AnonHub protected distribution 0.42.18
-local a={}a['\116\114\097\105\110\105\110\103\045\115\105\109\117\108\097\116\111\114\047\109\097\105\110\046\108\117\097']=function(...)local function b(c)local
-d=c:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if d then return end local e=Instance.new(
-'\084\101\120\116\066\117\116\116\111\110')e.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'e.Size=UDim2.new(1,-12,0,44)e.LayoutOrder=-
-10000 e.BackgroundColor3=Color3.fromRGB(32,37,49)e.TextColor3=Color3.fromRGB(235
-,239,250)e.Font=Enum.Font.GothamMedium e.TextSize=14 e.AutoButtonColor=true e.
-Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'e.Parent=c local f=Instance.new('\085\073\067\111\114\110\101\114')f.
-CornerRadius=UDim.new(0,9)f.Parent=e local g=Instance.new('\085\073\083\116\114\111\107\101')g.Color=
-Color3.fromRGB(90,110,150)g.Thickness=1 g.Parent=e local h=false local i=nil
-local j=-60 local k=game:GetService('\080\108\097\121\101\114\115').LocalPlayer local function l()h=
-false if i then i:Disconnect()i=nil end end e.Activated:Connect(function()if h
-then l()e.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'return end h=true e.Text='\u{2611}\032\032\065\110\116\105\045\065\070\075'
-i=k.Idled:Connect(function()if not h or os.clock()-j<30 then return end j=os.
-clock()local m=pcall(function()local m=game:GetService('\086\105\114\116\117\097\108\085\115\101\114')m:
-CaptureController()m:ClickButton2(Vector2.new(0,0))end)if not m then l()e.Text=
-'\u{2610}\032\032\065\110\116\105\045\065\070\075\032\u{b7}\032\105\110\100\105\115\112\111\110\u{ed}\118\101\108\032\047\032\117\110\097\118\097\105\108\097\098\108\101'end end)end)e.
-Destroying:Connect(l)end local c='\048\046\052\050\046\049\056'local d=...assert(type(d)=='\116\097\098\108\101'and
-d.access,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local e=game:GetService('\080\108\097\121\101\114\115')local
-f=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local g=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local
-h=game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local i=e.LocalPlayer local j,k={},{}local l,m
-local n=true local o={dark=Color3.fromRGB(12,12,16),tile=Color3.fromRGB(39,24,53
-),edge=Color3.fromRGB(150,60,220),text=Color3.fromRGB(255,245,255),muted=Color3.
-fromRGB(202,180,216),accent=Color3.fromRGB(235,165,255)}o.sidebar=Color3.
-fromRGB(25,15,35)local p=setmetatable({},{__mode='\107'})local q=o.accent local
-function r(s,t)return d.language=='\112\116'and s or t end local function s(t,u,v)
-local w=Instance.new(t)if w:IsA('\071\117\105\079\098\106\101\099\116')then w.BorderSizePixel=0 end for x,y
-in pairs(u)do w[x]=y if typeof(y)=='\067\111\108\111\114\051'then for z,A in pairs(o)do if y==A
-then p[w]=p[w]or{}p[w][x]=z break end end end end if w:IsA('\084\101\120\116\076\097\098\101\108')or w:IsA(
-'\084\101\120\116\066\117\116\116\111\110')or w:IsA('\084\101\120\116\066\111\120')then w.AutoLocalize=false end w.Parent=v return
-w end local function t(u,v)j[#j+1]=u:Connect(v)end local function u(v,w)h:
-Create(v,TweenInfo.new(0.18,Enum.EasingStyle.Quad,Enum.EasingDirection.Out),w):
+-- AnonHub protected distribution 0.42.19
+local a={}a['\116\114\097\105\110\105\110\103\045\115\105\109\117\108\097\116\111\114\047\109\097\105\110\046\108\117\097']=function(...)local function b(c)if c:
+FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')then return end local d=Instance.new(
+'\084\101\120\116\066\117\116\116\111\110')d.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'd.Size=UDim2.new(1,-12,0,66)d.LayoutOrder=-
+10000 d.BackgroundColor3=Color3.fromRGB(27,32,46)d.TextColor3=Color3.fromRGB(230
+,235,255)d.Font=Enum.Font.GothamMedium d.TextSize=14 d.TextWrapped=true d.Parent
+=c local e=Instance.new('\085\073\067\111\114\110\101\114')e.CornerRadius=UDim.new(0,12)e.Parent=d local
+f=Instance.new('\085\073\083\116\114\111\107\101')f.Thickness=1.5 f.Parent=d local g=false local h=nil
+local i={}local j=game:GetService('\080\108\097\121\101\114\115').LocalPlayer local function k(l)d.
+Text='\065\110\116\105\045\065\070\075\032\032\u{b7}\032\032'..(g and'\079\078'or'\079\070\070')..'\n'..(l or
+'\084\111\113\117\101\032\112\097\114\097\032\097\108\116\101\114\110\097\114\032\047\032\084\097\112\032\116\111\032\116\111\103\103\108\101')f.Color=g and Color3.fromRGB(115,235,190)
+or Color3.fromRGB(100,110,140)end local function l()g=false if h then h:
+Disconnect()h=nil end for m,n in ipairs(i)do pcall(function()n:Enable()end)end
+table.clear(i)end local function m()if not g then return end local n=nil local o
+=pcall(function()n=Instance.new('\086\105\114\116\117\097\108\073\110\112\117\116\077\097\110\097\103\101\114')for o,p in ipairs({true,
+false})do n:SendMouseButtonEvent(0,0,0,p,game,0)end end)if n then pcall(function
+()n:Destroy()end)end if not o then o=pcall(function()local p=game:GetService(
+'\086\105\114\116\117\097\108\085\115\101\114')p:CaptureController()p:ClickButton2(Vector2.zero)end)end if o then
+k('\083\105\110\097\108\032\101\110\118\105\097\100\111\032\047\032\073\110\112\117\116\032\115\101\110\116')elseif#i>0 then k(
+'\080\114\111\116\101\u{e7}\u{e3}\111\032\112\111\114\032\099\111\110\101\120\u{f5}\101\115\032\047\032\067\111\110\110\101\099\116\105\111\110\032\112\114\111\116\101\099\116\105\111\110')else l()k(
+'\069\120\101\099\117\116\111\114\032\105\110\099\111\109\112\097\116\u{ed}\118\101\108\032\047\032\085\110\115\117\112\112\111\114\116\101\100\032\101\120\101\099\117\116\111\114')end end d.Activated:Connect(
+function()if g then l()k()return end local n=getconnections or get_signal_cons
+if type(n)=='\102\117\110\099\116\105\111\110'then local o,p=pcall(n,j.Idled)if o and type(p)=='\116\097\098\108\101'
+then for q,r in ipairs(p)do pcall(function()if r.Enabled==true and type(r.
+Disable)=='\102\117\110\099\116\105\111\110'and type(r.Enable)=='\102\117\110\099\116\105\111\110'then r:Disable()table.insert(i
+,r)end end)end end end g=true h=j.Idled:Connect(m)k('\065\116\105\118\111\032\047\032\065\099\116\105\118\101')end)d.
+Destroying:Connect(l)k()end local c='\048\046\052\050\046\049\057'local d=...assert(type(d)=='\116\097\098\108\101'
+and d.access,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local e=game:GetService('\080\108\097\121\101\114\115')
+local f=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local g=game:GetService('\072\116\116\112\083\101\114\118\105\099\101'
+)local h=game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local i=e.LocalPlayer local j,k={},{}
+local l,m local n=true local o={dark=Color3.fromRGB(12,12,16),tile=Color3.
+fromRGB(39,24,53),edge=Color3.fromRGB(150,60,220),text=Color3.fromRGB(255,245,
+255),muted=Color3.fromRGB(202,180,216),accent=Color3.fromRGB(235,165,255)}o.
+sidebar=Color3.fromRGB(25,15,35)local p=setmetatable({},{__mode='\107'})local q=o.
+accent local function r(s,t)return d.language=='\112\116'and s or t end local function
+s(t,u,v)local w=Instance.new(t)if w:IsA('\071\117\105\079\098\106\101\099\116')then w.BorderSizePixel=0 end
+for x,y in pairs(u)do w[x]=y if typeof(y)=='\067\111\108\111\114\051'then for z,A in pairs(o)do if
+y==A then p[w]=p[w]or{}p[w][x]=z break end end end end if w:IsA('\084\101\120\116\076\097\098\101\108')or w
+:IsA('\084\101\120\116\066\117\116\116\111\110')or w:IsA('\084\101\120\116\066\111\120')then w.AutoLocalize=false end w.Parent=v
+return w end local function t(u,v)j[#j+1]=u:Connect(v)end local function u(v,w)h
+:Create(v,TweenInfo.new(0.18,Enum.EasingStyle.Quad,Enum.EasingDirection.Out),w):
 Play()end local function v(w,x)s('\085\073\067\111\114\110\101\114',{CornerRadius=UDim.new(0,x or 10)},w
 )end local function w(x)return s('\085\073\083\116\114\111\107\101',{Color=o.edge,Thickness=1,
 ApplyStrokeMode=Enum.ApplyStrokeMode.Border},x)end local x=s('\083\099\114\101\101\110\071\117\105',{Name=
@@ -470,48 +480,60 @@ local ce=aH.button(aJ,aI('\083\101\108\101\099\105\111\110\097\114\032\101\115\1
 '\083\101\108\101\099\116\032\116\114\097\105\110\105\110\103\032\115\116\114\117\099\116\117\114\101'),14)a8(ce.Activated,function()local cf=workspace:
 FindFirstChild('\077\097\112')local cg=cf and cf:FindFirstChild('\084\114\097\105\110\105\110\103\065\114\101\097')or
 workspace:FindFirstChild('\084\114\097\105\110\105\110\103\065\114\101\097')local ch={}if cg then for ci,cj in
-ipairs(cg:GetChildren())do if cj:IsA('\077\111\100\101\108')or cj:IsA('\066\097\115\101\080\097\114\116')then table.
-insert(ch,cj)end end end table.sort(ch,function(ci,cj)return ci.Name<cj.Name end
-)if#ch==0 then ce.Text=aI('\078\101\110\104\117\109\097\032\101\115\116\114\117\116\117\114\097\032\099\097\114\114\101\103\097\100\097',
+ipairs(cg:GetChildren())do if cj:IsA('\077\111\100\101\108')or cj:IsA('\066\097\115\101\080\097\114\116')or cj:IsA(
+'\070\111\108\100\101\114')then table.insert(ch,cj)end end end table.sort(ch,function(ci,cj)return
+ci.Name<cj.Name end)if#ch==0 then ce.Text=aI('\078\101\110\104\117\109\097\032\101\115\116\114\117\116\117\114\097\032\099\097\114\114\101\103\097\100\097',
 '\078\111\032\108\111\097\100\101\100\032\116\114\097\105\110\105\110\103\032\115\116\114\117\099\116\117\114\101\115')return end cd=cd%#ch+1 cc=ch[cd]ce.Text=cc.Name
 end)local cf=aH.button(aJ,aI('\084\114\097\122\101\114\032\101\115\116\114\117\116\117\114\097\032\115\101\108\101\099\105\111\110\097\100\097\032\u{b7}\032\084\101\115\116\101\032\108\111\099\097\108',
 '\066\114\105\110\103\032\115\101\108\101\099\116\101\100\032\115\116\114\117\099\116\117\114\101\032\u{b7}\032\076\111\099\097\108\032\116\101\115\116'),15)local cg=aH.button(aJ,aI(
 '\082\101\115\116\097\117\114\097\114\032\101\115\116\114\117\116\117\114\097\115','\082\101\115\116\111\114\101\032\115\116\114\117\099\116\117\114\101\115'),16)local function ch()for ci,cj in
-pairs(cb)do if ci.Parent then pcall(ci.PivotTo,ci,cj)end cb[ci]=nil end end a8(
-cg.Activated,ch)a8(aK.CharacterRemoving,function()ch()bO=nil bF=nil bG=nil end)
-a8(cf.Activated,function()local ci=aK.Character local cj=ci and ci:
+pairs(cb)do if ci.Parent then pcall(function()ci.CFrame=cj end)end cb[ci]=nil
+end end a8(cg.Activated,ch)a8(aK.CharacterRemoving,function()ch()bO=nil bF=nil
+bG=nil end)a8(cf.Activated,function()local ci=aK.Character local cj=ci and ci:
 FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if not cj or not cc or not cc.Parent then
-return end cb[cc]=cb[cc]or cc:GetPivot()local ck=pcall(cc.PivotTo,cc,cj.CFrame*
-CFrame.new(0,-3,-8))ba.Text=ck and aI(
-'\069\115\116\114\117\116\117\114\097\032\109\111\118\105\100\097\032\108\111\099\097\108\109\101\110\116\101\046\032\067\111\110\102\105\114\097\032\111\032\103\097\110\104\111\032\112\111\114\032\109\105\110\117\116\111\046',
-'\083\116\114\117\099\116\117\114\101\032\109\111\118\101\100\032\108\111\099\097\108\108\121\046\032\067\104\101\099\107\032\121\111\117\114\032\103\097\105\110\032\112\101\114\032\109\105\110\117\116\101\046')or aI(
-'\078\u{e3}\111\032\102\111\105\032\112\111\115\115\u{ed}\118\101\108\032\109\111\118\101\114\032\101\115\115\097\032\101\115\116\114\117\116\117\114\097\046',
-'\067\111\117\108\100\032\110\111\116\032\109\111\118\101\032\116\104\105\115\032\115\116\114\117\099\116\117\114\101\046')end)task.spawn(function()while aM do local ci=
-aK.Character if bT and bE then for cj,ck in ipairs({'\070\083','\066\084','\080\080'})do for cl,cm
-in ipairs(bE[ck..'\095\084\114\097\105\110\105\110\103']or{})do local cn=cm.Req and cm.Req.BeInPart if
-typeof(cn)=='\073\110\115\116\097\110\099\101'and cn:IsA('\066\097\115\101\080\097\114\116')and cn:IsDescendantOf(workspace)and
-not bS[cn]then local co=Instance.new('\066\105\108\108\098\111\097\114\100\071\117\105')co.Name=
-'\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\065\114\101\097'co.Size=UDim2.fromOffset(180,30)co.AlwaysOnTop=true co.
-MaxDistance=2500 co.Adornee=cn local cp=Instance.new('\084\101\120\116\076\097\098\101\108')cp.Size=UDim2.
-fromScale(1,1)cp.BackgroundTransparency=0.3 cp.BackgroundColor3=Color3.fromRGB(
-25,20,40)cp.TextColor3=Color3.fromRGB(220,200,255)cp.TextSize=13 cp.Name=
-'\067\097\112\116\105\111\110'cp.Font=Enum.Font.GothamMedium cp.TextStrokeTransparency=0.5 cp.Text=ck
-..'\032\u{b7}\032'..tostring(cm.name or cn.Name):gsub('\095','\032'):gsub('\040\037\108\041\040\037\117\041','\037\049\032\037\050'
-)co:SetAttribute('\067\097\112\116\105\111\110',cp.Text)cp.Parent=co co.Parent=cn bS[cn]=co end end
-end for cj,ck in pairs(bS)do if not cj:IsDescendantOf(workspace)then ck:Destroy(
-)bS[cj]=nil else ck.MaxDistance=bi local cl=ck:FindFirstChild('\067\097\112\116\105\111\110')if cl
-and ci then cl.Text=ck:GetAttribute('\067\097\112\116\105\111\110')..'\032\u{b7}\032'..math.floor((cj.
-Position-ci:GetPivot().Position).Magnitude)..'\032\115\116\117\100\115'end end end else ca()end if
-ci and ci:FindFirstChild('\083\097\102\101\090\111\110\101\083\104\105\101\108\100')then bO=nil bP.Text=aI(
-'\090\111\110\097\032\115\101\103\117\114\097\032\u{b7}\032\114\101\099\111\109\112\101\110\115\097\032\112\097\117\115\097\100\097','\083\097\102\101\032\122\111\110\101\032\u{b7}\032\114\101\119\097\114\100\032\112\097\117\115\101\100')else
-local cj=workspace:GetServerTimeNow()%60 local ck=cj<2 and 0 or 60-math.floor(cj
-)bP.Text=aI('\067\105\099\108\111\032\100\101\032\116\111\107\101\110\115\032\100\111\032\115\101\114\118\105\100\111\114\058\032','\083\101\114\118\101\114\032\116\111\107\101\110\032\099\121\099\108\101\058\032')..ck..'\115'end
-if bQ then for cj,ck in ipairs(game:GetService('\080\108\097\121\101\114\115'):GetPlayers())do local
-cl=ck.Character local cm=cl and cl:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if ck~=aK
-and cm and cm.Health>0 and not bR[cl]then local cn=Instance.new('\072\105\103\104\108\105\103\104\116')cn.
-Name='\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\069\083\080'cn.FillColor=Color3.fromRGB(150,110,255)cn.
-FillTransparency=0.8 cn.OutlineTransparency=0.1 cn.Adornee=cl cn.Parent=cl local
-co=cl:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if co then local cp=Instance.new(
+return end local ck={}local cl={}local function cm(cn)if cn:IsA('\066\097\115\101\080\097\114\116')and
+not cl[cn]then cl[cn]=true table.insert(ck,cn)end for co,cp in ipairs(cn:
+GetDescendants())do if cp:IsA('\066\097\115\101\080\097\114\116')and not cl[cp]then cl[cp]=true table.
+insert(ck,cp)end end end cm(cc)local cn=cc:IsA('\080\086\073\110\115\116\097\110\099\101')and cc:GetPivot()or
+ck[1]and ck[1].CFrame if not cn then ba.Text=aI(
+'\069\115\116\114\117\116\117\114\097\032\115\101\109\032\112\101\u{e7}\097\115\032\099\097\114\114\101\103\097\100\097\115','\083\116\114\117\099\116\117\114\101\032\104\097\115\032\110\111\032\108\111\097\100\101\100\032\112\097\114\116\115')return end
+for co,cp in ipairs({'\070\083','\066\084','\080\080'})do for cq,cr in ipairs(bE and bE[cp..
+'\095\084\114\097\105\110\105\110\103']or{})do local cs=cr.Req and cr.Req.BeInPart if typeof(cs)==
+'\073\110\115\116\097\110\099\101'and cs:IsA('\066\097\115\101\080\097\114\116')and cs:IsDescendantOf(workspace)and(cs:
+IsDescendantOf(cc)or cs==cc or cs.Name==cc.Name)then cm(cs)end end end local co=
+cj.CFrame*CFrame.new(0,-3,-8)*cn:Inverse()local cp={}for cq,cr in ipairs(ck)do
+cp[cr]=cr.CFrame cb[cr]=cb[cr]or cr.CFrame end local cq=pcall(function()for cq,
+cr in ipairs(ck)do cr.CFrame=co*cp[cr]end end)if not cq then for cr,cs in pairs(
+cp)do if cr.Parent then pcall(function()cr.CFrame=cs end)end end end ba.Text=cq
+and(aI('\080\101\u{e7}\097\115\032\109\111\118\105\100\097\115\044\032\105\110\099\108\117\105\110\100\111\032\122\111\110\097\115\032\105\100\101\110\116\105\102\105\099\097\100\097\115\058\032',
+'\077\111\118\101\100\032\112\097\114\116\115\044\032\105\110\099\108\117\100\105\110\103\032\105\100\101\110\116\105\102\105\101\100\032\122\111\110\101\115\058\032')..#ck)or aI(
+'\077\111\118\105\109\101\110\116\111\032\099\097\110\099\101\108\097\100\111\059\032\112\101\u{e7}\097\115\032\114\101\115\116\097\117\114\097\100\097\115\046','\077\111\118\101\032\099\097\110\099\101\108\101\100\059\032\112\097\114\116\115\032\114\101\115\116\111\114\101\100\046')
+end)task.spawn(function()while aM do local ci=aK.Character if bT and bE then for
+cj,ck in ipairs({'\070\083','\066\084','\080\080'})do for cl,cm in ipairs(bE[ck..'\095\084\114\097\105\110\105\110\103']or{})
+do local cn=cm.Req and cm.Req.BeInPart if typeof(cn)=='\073\110\115\116\097\110\099\101'and cn:IsA(
+'\066\097\115\101\080\097\114\116')and cn:IsDescendantOf(workspace)and not bS[cn]then local co=Instance.
+new('\066\105\108\108\098\111\097\114\100\071\117\105')co.Name='\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\065\114\101\097'co.Size=UDim2.fromOffset(180,30)
+co.AlwaysOnTop=true co.MaxDistance=2500 co.Adornee=cn local cp=Instance.new(
+'\084\101\120\116\076\097\098\101\108')cp.Size=UDim2.fromScale(1,1)cp.BackgroundTransparency=0.3 cp.
+BackgroundColor3=Color3.fromRGB(25,20,40)cp.TextColor3=Color3.fromRGB(220,200,
+255)cp.TextSize=13 cp.Name='\067\097\112\116\105\111\110'cp.Font=Enum.Font.GothamMedium cp.
+TextStrokeTransparency=0.5 cp.Text=ck..'\032\u{b7}\032'..tostring(cm.name or cn.Name):
+gsub('\095','\032'):gsub('\040\037\108\041\040\037\117\041','\037\049\032\037\050')co:SetAttribute('\067\097\112\116\105\111\110',cp.Text)cp.
+Parent=co co.Parent=cn bS[cn]=co end end end for cj,ck in pairs(bS)do if not cj:
+IsDescendantOf(workspace)then ck:Destroy()bS[cj]=nil else ck.MaxDistance=bi
+local cl=ck:FindFirstChild('\067\097\112\116\105\111\110')if cl and ci then cl.Text=ck:GetAttribute(
+'\067\097\112\116\105\111\110')..'\032\u{b7}\032'..math.floor((cj.Position-ci:GetPivot().Position).
+Magnitude)..'\032\115\116\117\100\115'end end end else ca()end if ci and ci:FindFirstChild(
+'\083\097\102\101\090\111\110\101\083\104\105\101\108\100')then bO=nil bP.Text=aI('\090\111\110\097\032\115\101\103\117\114\097\032\u{b7}\032\114\101\099\111\109\112\101\110\115\097\032\112\097\117\115\097\100\097',
+'\083\097\102\101\032\122\111\110\101\032\u{b7}\032\114\101\119\097\114\100\032\112\097\117\115\101\100')else local cj=workspace:GetServerTimeNow()%60
+local ck=cj<2 and 0 or 60-math.floor(cj)bP.Text=aI(
+'\067\105\099\108\111\032\100\101\032\116\111\107\101\110\115\032\100\111\032\115\101\114\118\105\100\111\114\058\032','\083\101\114\118\101\114\032\116\111\107\101\110\032\099\121\099\108\101\058\032')..ck..'\115'end if bQ then
+for cj,ck in ipairs(game:GetService('\080\108\097\121\101\114\115'):GetPlayers())do local cl=ck.
+Character local cm=cl and cl:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if ck~=aK and cm
+and cm.Health>0 and not bR[cl]then local cn=Instance.new('\072\105\103\104\108\105\103\104\116')cn.Name=
+'\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\069\083\080'cn.FillColor=Color3.fromRGB(150,110,255)cn.FillTransparency=
+0.8 cn.OutlineTransparency=0.1 cn.Adornee=cl cn.Parent=cl local co=cl:
+FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if co then local cp=Instance.new(
 '\066\105\108\108\098\111\097\114\100\071\117\105')cp.Name='\073\110\102\111'cp.Adornee=co cp.StudsOffsetWorldSpace=Vector3.new(
 0,4,0)cp.Size=UDim2.fromOffset(190,46)cp.AlwaysOnTop=true local cq=Instance.new(
 '\084\101\120\116\076\097\098\101\108')cq.Name='\067\097\112\116\105\111\110'cq.Size=UDim2.fromScale(1,1)cq.BackgroundColor3=
@@ -721,46 +743,57 @@ or aR)G.Text=aS warn('\091\065\110\111\110\072\117\098\032'..c..'\093\032'..aS)e
 '\089\111\117\114\032\112\097\110\101\108\032\105\115\032\114\101\097\100\121')an=true if ap()then aq:Destroy()else task.spawn(function()
 while n and aq.Parent and not ap()do task.wait(0.05)end if n and aq.Parent then
 aq:Destroy()end end)end pcall(d.ready)if aN then task.defer(function()aM(aN,2)
-end)end end a['\115\117\112\101\114\112\111\119\101\114\047\109\097\105\110\046\108\117\097']=function(...)local function aa(ab)local ac=
-ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if ac then return end local ad=Instance.new(
-'\084\101\120\116\066\117\116\116\111\110')ad.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ad.Size=UDim2.new(1,-12,0,44)ad.
-LayoutOrder=-10000 ad.BackgroundColor3=Color3.fromRGB(32,37,49)ad.TextColor3=
-Color3.fromRGB(235,239,250)ad.Font=Enum.Font.GothamMedium ad.TextSize=14 ad.
-AutoButtonColor=true ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'ad.Parent=ab local ae=Instance.
-new('\085\073\067\111\114\110\101\114')ae.CornerRadius=UDim.new(0,9)ae.Parent=ad local af=Instance.new(
-'\085\073\083\116\114\111\107\101')af.Color=Color3.fromRGB(90,110,150)af.Thickness=1 af.Parent=ad local
-ag=false local ah=nil local ai=-60 local aj=game:GetService('\080\108\097\121\101\114\115').
-LocalPlayer local function ak()ag=false if ah then ah:Disconnect()ah=nil end end
-ad.Activated:Connect(function()if ag then ak()ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'return
-end ag=true ad.Text='\u{2611}\032\032\065\110\116\105\045\065\070\075'ah=aj.Idled:Connect(function()if not ag
-or os.clock()-ai<30 then return end ai=os.clock()local al=pcall(function()local
-al=game:GetService('\086\105\114\116\117\097\108\085\115\101\114')al:CaptureController()al:ClickButton2(Vector2.
-new(0,0))end)if not al then ak()ad.Text=
-'\u{2610}\032\032\065\110\116\105\045\065\070\075\032\u{b7}\032\105\110\100\105\115\112\111\110\u{ed}\118\101\108\032\047\032\117\110\097\118\097\105\108\097\098\108\101'end end)end)ad.
-Destroying:Connect(ak)end local ab='\048\046\051\057\046\052'local ac=game.GameId==10770228857 and
-({[74183246285569]=1,[82739382053686]=2})[game.PlaceId]assert(ac,
-'\085\110\115\117\112\112\111\114\116\101\100\032\083\117\112\101\114\112\111\119\101\114\032\119\111\114\108\100')local ad=...assert(type(ad)=='\116\097\098\108\101'and ad.access
-,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local ae=game:GetService('\080\108\097\121\101\114\115')local af=game
-:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local ag=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local ah=
-game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local ai=ae.LocalPlayer local aj,ak={},{}local al
-,am local an=true local ao={dark=Color3.fromRGB(12,12,16),tile=Color3.fromRGB(39
-,24,53),edge=Color3.fromRGB(150,60,220),text=Color3.fromRGB(255,245,255),muted=
-Color3.fromRGB(202,180,216),accent=Color3.fromRGB(235,165,255)}ao.sidebar=Color3
-.fromRGB(25,15,35)local ap=setmetatable({},{__mode='\107'})local aq=ao.accent local
-function ar(as,at)return ad.language=='\112\116'and as or at end local function as(at,
-au,av)local aw=Instance.new(at)if aw:IsA('\071\117\105\079\098\106\101\099\116')then aw.BorderSizePixel=0
-end for ax,ay in pairs(au)do aw[ax]=ay if typeof(ay)=='\067\111\108\111\114\051'then for az,aA in
-pairs(ao)do if ay==aA then ap[aw]=ap[aw]or{}ap[aw][ax]=az break end end end end
-if aw:IsA('\084\101\120\116\076\097\098\101\108')or aw:IsA('\084\101\120\116\066\117\116\116\111\110')or aw:IsA('\084\101\120\116\066\111\120')then aw.
-AutoLocalize=false end aw.Parent=av return aw end local function at(au,av)aj[#aj
-+1]=au:Connect(av)end local function au(av,aw)ah:Create(av,TweenInfo.new(0.18,
-Enum.EasingStyle.Quad,Enum.EasingDirection.Out),aw):Play()end local function av(
-aw,ax)as('\085\073\067\111\114\110\101\114',{CornerRadius=UDim.new(0,ax or 10)},aw)end local function aw
-(ax)return as('\085\073\083\116\114\111\107\101',{Color=ao.edge,Thickness=1,ApplyStrokeMode=Enum.
-ApplyStrokeMode.Border},ax)end local ax=as('\083\099\114\101\101\110\071\117\105',{Name='\065\110\111\110\072\117\098\083\117\112\101\114\112\111\119\101\114'
-,ResetOnSpawn=false,DisplayOrder=10032,ZIndexBehavior=Enum.ZIndexBehavior.
-Sibling},ai:WaitForChild('\080\108\097\121\101\114\071\117\105'))local ay=as('\070\114\097\109\101',{AnchorPoint=Vector2.
-new(0.5,0.5),Size=UDim2.fromScale(0.94,0.88),Position=UDim2.fromScale(0.5,0.5),
+end)end end a['\115\117\112\101\114\112\111\119\101\114\047\109\097\105\110\046\108\117\097']=function(...)local function aa(ab)if ab:
+FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')then return end local ac=Instance.new(
+'\084\101\120\116\066\117\116\116\111\110')ac.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ac.Size=UDim2.new(1,-12,0,66)ac.
+LayoutOrder=-10000 ac.BackgroundColor3=Color3.fromRGB(27,32,46)ac.TextColor3=
+Color3.fromRGB(230,235,255)ac.Font=Enum.Font.GothamMedium ac.TextSize=14 ac.
+TextWrapped=true ac.Parent=ab local ad=Instance.new('\085\073\067\111\114\110\101\114')ad.CornerRadius=
+UDim.new(0,12)ad.Parent=ac local ae=Instance.new('\085\073\083\116\114\111\107\101')ae.Thickness=1.5 ae.
+Parent=ac local af=false local ag=nil local ah={}local ai=game:GetService(
+'\080\108\097\121\101\114\115').LocalPlayer local function aj(ak)ac.Text='\065\110\116\105\045\065\070\075\032\032\u{b7}\032\032'..(af
+and'\079\078'or'\079\070\070')..'\n'..(ak or'\084\111\113\117\101\032\112\097\114\097\032\097\108\116\101\114\110\097\114\032\047\032\084\097\112\032\116\111\032\116\111\103\103\108\101')ae.Color=af
+and Color3.fromRGB(115,235,190)or Color3.fromRGB(100,110,140)end local function
+ak()af=false if ag then ag:Disconnect()ag=nil end for al,am in ipairs(ah)do
+pcall(function()am:Enable()end)end table.clear(ah)end local function al()if not
+af then return end local am=nil local an=pcall(function()am=Instance.new(
+'\086\105\114\116\117\097\108\073\110\112\117\116\077\097\110\097\103\101\114')for an,ao in ipairs({true,false})do am:
+SendMouseButtonEvent(0,0,0,ao,game,0)end end)if am then pcall(function()am:
+Destroy()end)end if not an then an=pcall(function()local ao=game:GetService(
+'\086\105\114\116\117\097\108\085\115\101\114')ao:CaptureController()ao:ClickButton2(Vector2.zero)end)end if an
+then aj('\083\105\110\097\108\032\101\110\118\105\097\100\111\032\047\032\073\110\112\117\116\032\115\101\110\116')elseif#ah>0 then aj(
+'\080\114\111\116\101\u{e7}\u{e3}\111\032\112\111\114\032\099\111\110\101\120\u{f5}\101\115\032\047\032\067\111\110\110\101\099\116\105\111\110\032\112\114\111\116\101\099\116\105\111\110')else ak()aj(
+'\069\120\101\099\117\116\111\114\032\105\110\099\111\109\112\097\116\u{ed}\118\101\108\032\047\032\085\110\115\117\112\112\111\114\116\101\100\032\101\120\101\099\117\116\111\114')end end ac.Activated:
+Connect(function()if af then ak()aj()return end local am=getconnections or
+get_signal_cons if type(am)=='\102\117\110\099\116\105\111\110'then local an,ao=pcall(am,ai.Idled)if an
+and type(ao)=='\116\097\098\108\101'then for ap,aq in ipairs(ao)do pcall(function()if aq.
+Enabled==true and type(aq.Disable)=='\102\117\110\099\116\105\111\110'and type(aq.Enable)=='\102\117\110\099\116\105\111\110'
+then aq:Disable()table.insert(ah,aq)end end)end end end af=true ag=ai.Idled:
+Connect(al)aj('\065\116\105\118\111\032\047\032\065\099\116\105\118\101')end)ac.Destroying:Connect(ak)aj()end local ab=
+'\048\046\051\057\046\052'local ac=game.GameId==10770228857 and({[74183246285569]=1,[
+82739382053686]=2})[game.PlaceId]assert(ac,'\085\110\115\117\112\112\111\114\116\101\100\032\083\117\112\101\114\112\111\119\101\114\032\119\111\114\108\100')local
+ad=...assert(type(ad)=='\116\097\098\108\101'and ad.access,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local
+ae=game:GetService('\080\108\097\121\101\114\115')local af=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local
+ag=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local ah=game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local
+ai=ae.LocalPlayer local aj,ak={},{}local al,am local an=true local ao={dark=
+Color3.fromRGB(12,12,16),tile=Color3.fromRGB(39,24,53),edge=Color3.fromRGB(150,
+60,220),text=Color3.fromRGB(255,245,255),muted=Color3.fromRGB(202,180,216),
+accent=Color3.fromRGB(235,165,255)}ao.sidebar=Color3.fromRGB(25,15,35)local ap=
+setmetatable({},{__mode='\107'})local aq=ao.accent local function ar(as,at)return
+ad.language=='\112\116'and as or at end local function as(at,au,av)local aw=Instance.
+new(at)if aw:IsA('\071\117\105\079\098\106\101\099\116')then aw.BorderSizePixel=0 end for ax,ay in pairs(au
+)do aw[ax]=ay if typeof(ay)=='\067\111\108\111\114\051'then for az,aA in pairs(ao)do if ay==aA
+then ap[aw]=ap[aw]or{}ap[aw][ax]=az break end end end end if aw:IsA('\084\101\120\116\076\097\098\101\108')
+or aw:IsA('\084\101\120\116\066\117\116\116\111\110')or aw:IsA('\084\101\120\116\066\111\120')then aw.AutoLocalize=false end aw.
+Parent=av return aw end local function at(au,av)aj[#aj+1]=au:Connect(av)end
+local function au(av,aw)ah:Create(av,TweenInfo.new(0.18,Enum.EasingStyle.Quad,
+Enum.EasingDirection.Out),aw):Play()end local function av(aw,ax)as('\085\073\067\111\114\110\101\114',{
+CornerRadius=UDim.new(0,ax or 10)},aw)end local function aw(ax)return as(
+'\085\073\083\116\114\111\107\101',{Color=ao.edge,Thickness=1,ApplyStrokeMode=Enum.ApplyStrokeMode.
+Border},ax)end local ax=as('\083\099\114\101\101\110\071\117\105',{Name='\065\110\111\110\072\117\098\083\117\112\101\114\112\111\119\101\114',ResetOnSpawn=
+false,DisplayOrder=10032,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},ai:
+WaitForChild('\080\108\097\121\101\114\071\117\105'))local ay=as('\070\114\097\109\101',{AnchorPoint=Vector2.new(0.5,0.5),
+Size=UDim2.fromScale(0.94,0.88),Position=UDim2.fromScale(0.5,0.5),
 BackgroundColor3=ao.dark,ClipsDescendants=true},ax)av(ay,9)aw(ay)as('\085\073\071\114\097\100\105\101\110\116'
 ,{Color=ColorSequence.new(ao.tile,ao.dark),Rotation=90},ay)local az=as('\070\114\097\109\101',{
 Size=UDim2.new(0,174,1,0),BackgroundColor3=ao.sidebar},ay)as('\084\101\120\116\076\097\098\101\108',{Text=
@@ -1692,26 +1725,37 @@ or bH)aG.Text=bI warn('\091\065\110\111\110\072\117\098\032'..ab..'\093\032'..bI
 '\089\111\117\114\032\112\097\110\101\108\032\105\115\032\114\101\097\100\121')bd=true if bf()then bg:Destroy()else task.spawn(function()
 while an and bg.Parent and not bf()do task.wait(0.05)end if an and bg.Parent
 then bg:Destroy()end end)end pcall(ad.ready)if bD then task.defer(function()bC(
-bD,2)end)end end a['\112\111\116\097\116\111\047\099\104\097\112\116\101\114\050\046\108\117\097']=function(...)local function aa(ab)
-local ac=ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if ac then return end local ad=
-Instance.new('\084\101\120\116\066\117\116\116\111\110')ad.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ad.Size=UDim2.new(1,-12,0,44)
-ad.LayoutOrder=-10000 ad.BackgroundColor3=Color3.fromRGB(32,37,49)ad.TextColor3=
-Color3.fromRGB(235,239,250)ad.Font=Enum.Font.GothamMedium ad.TextSize=14 ad.
-AutoButtonColor=true ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'ad.Parent=ab local ae=Instance.
-new('\085\073\067\111\114\110\101\114')ae.CornerRadius=UDim.new(0,9)ae.Parent=ad local af=Instance.new(
-'\085\073\083\116\114\111\107\101')af.Color=Color3.fromRGB(90,110,150)af.Thickness=1 af.Parent=ad local
-ag=false local ah=nil local ai=-60 local aj=game:GetService('\080\108\097\121\101\114\115').
-LocalPlayer local function ak()ag=false if ah then ah:Disconnect()ah=nil end end
-ad.Activated:Connect(function()if ag then ak()ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'return
-end ag=true ad.Text='\u{2611}\032\032\065\110\116\105\045\065\070\075'ah=aj.Idled:Connect(function()if not ag
-or os.clock()-ai<30 then return end ai=os.clock()local al=pcall(function()local
-al=game:GetService('\086\105\114\116\117\097\108\085\115\101\114')al:CaptureController()al:ClickButton2(Vector2.
-new(0,0))end)if not al then ak()ad.Text=
-'\u{2610}\032\032\065\110\116\105\045\065\070\075\032\u{b7}\032\105\110\100\105\115\112\111\110\u{ed}\118\101\108\032\047\032\117\110\097\118\097\105\108\097\098\108\101'end end)end)ad.
-Destroying:Connect(ak)end local ab=...if type(ab)~='\116\097\098\108\101'or type(ab.access)~=
-'\116\097\098\108\101'then return end local ac={['\073\110\105\099\105\111']='\072\111\109\101',['\067\111\108\101\116\097']='\067\111\108\108\101\099\116',['\067\111\114\116\101'
-]='\067\117\116',['\086\101\110\100\097\115']='\083\097\108\101\115',['\082\101\115\102\114\105\097\114']='\067\111\111\108\105\110\103',['\067\111\109\112\114\097\115']='\083\104\111\112',['\077\105\115\115\111\101\115']
-='\081\117\101\115\116\115',['\065\106\117\115\116\101\115']='\083\101\116\116\105\110\103\115',['\086\105\115\097\111\032\103\101\114\097\108']='\079\118\101\114\118\105\101\119',['\067\111\108\101\116\097\032\101\032\097\108\118\111\115']=
+bD,2)end)end end a['\112\111\116\097\116\111\047\099\104\097\112\116\101\114\050\046\108\117\097']=function(...)local function aa(ab)if
+ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')then return end local ac=Instance.new(
+'\084\101\120\116\066\117\116\116\111\110')ac.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ac.Size=UDim2.new(1,-12,0,66)ac.
+LayoutOrder=-10000 ac.BackgroundColor3=Color3.fromRGB(27,32,46)ac.TextColor3=
+Color3.fromRGB(230,235,255)ac.Font=Enum.Font.GothamMedium ac.TextSize=14 ac.
+TextWrapped=true ac.Parent=ab local ad=Instance.new('\085\073\067\111\114\110\101\114')ad.CornerRadius=
+UDim.new(0,12)ad.Parent=ac local ae=Instance.new('\085\073\083\116\114\111\107\101')ae.Thickness=1.5 ae.
+Parent=ac local af=false local ag=nil local ah={}local ai=game:GetService(
+'\080\108\097\121\101\114\115').LocalPlayer local function aj(ak)ac.Text='\065\110\116\105\045\065\070\075\032\032\u{b7}\032\032'..(af
+and'\079\078'or'\079\070\070')..'\n'..(ak or'\084\111\113\117\101\032\112\097\114\097\032\097\108\116\101\114\110\097\114\032\047\032\084\097\112\032\116\111\032\116\111\103\103\108\101')ae.Color=af
+and Color3.fromRGB(115,235,190)or Color3.fromRGB(100,110,140)end local function
+ak()af=false if ag then ag:Disconnect()ag=nil end for al,am in ipairs(ah)do
+pcall(function()am:Enable()end)end table.clear(ah)end local function al()if not
+af then return end local am=nil local an=pcall(function()am=Instance.new(
+'\086\105\114\116\117\097\108\073\110\112\117\116\077\097\110\097\103\101\114')for an,ao in ipairs({true,false})do am:
+SendMouseButtonEvent(0,0,0,ao,game,0)end end)if am then pcall(function()am:
+Destroy()end)end if not an then an=pcall(function()local ao=game:GetService(
+'\086\105\114\116\117\097\108\085\115\101\114')ao:CaptureController()ao:ClickButton2(Vector2.zero)end)end if an
+then aj('\083\105\110\097\108\032\101\110\118\105\097\100\111\032\047\032\073\110\112\117\116\032\115\101\110\116')elseif#ah>0 then aj(
+'\080\114\111\116\101\u{e7}\u{e3}\111\032\112\111\114\032\099\111\110\101\120\u{f5}\101\115\032\047\032\067\111\110\110\101\099\116\105\111\110\032\112\114\111\116\101\099\116\105\111\110')else ak()aj(
+'\069\120\101\099\117\116\111\114\032\105\110\099\111\109\112\097\116\u{ed}\118\101\108\032\047\032\085\110\115\117\112\112\111\114\116\101\100\032\101\120\101\099\117\116\111\114')end end ac.Activated:
+Connect(function()if af then ak()aj()return end local am=getconnections or
+get_signal_cons if type(am)=='\102\117\110\099\116\105\111\110'then local an,ao=pcall(am,ai.Idled)if an
+and type(ao)=='\116\097\098\108\101'then for ap,aq in ipairs(ao)do pcall(function()if aq.
+Enabled==true and type(aq.Disable)=='\102\117\110\099\116\105\111\110'and type(aq.Enable)=='\102\117\110\099\116\105\111\110'
+then aq:Disable()table.insert(ah,aq)end end)end end end af=true ag=ai.Idled:
+Connect(al)aj('\065\116\105\118\111\032\047\032\065\099\116\105\118\101')end)ac.Destroying:Connect(ak)aj()end local ab=...
+if type(ab)~='\116\097\098\108\101'or type(ab.access)~='\116\097\098\108\101'then return end local ac={[
+'\073\110\105\099\105\111']='\072\111\109\101',['\067\111\108\101\116\097']='\067\111\108\108\101\099\116',['\067\111\114\116\101']='\067\117\116',['\086\101\110\100\097\115']='\083\097\108\101\115',[
+'\082\101\115\102\114\105\097\114']='\067\111\111\108\105\110\103',['\067\111\109\112\114\097\115']='\083\104\111\112',['\077\105\115\115\111\101\115']='\081\117\101\115\116\115',['\065\106\117\115\116\101\115']=
+'\083\101\116\116\105\110\103\115',['\086\105\115\097\111\032\103\101\114\097\108']='\079\118\101\114\118\105\101\119',['\067\111\108\101\116\097\032\101\032\097\108\118\111\115']=
 '\067\111\108\108\101\099\116\105\111\110\032\097\110\100\032\116\097\114\103\101\116\115',['\077\101\115\097\032\100\101\032\099\111\114\116\101']='\067\117\116\116\105\110\103\032\116\097\098\108\101',['\067\111\110\116\114\111\108\101\032\100\101\032\099\097\108\111\114']
 ='\072\101\097\116\032\099\111\110\116\114\111\108',['\069\113\117\105\112\097\109\101\110\116\111\115']='\069\113\117\105\112\109\101\110\116',['\080\114\101\102\101\114\101\110\099\105\097\115']='\080\114\101\102\101\114\101\110\099\101\115',[
 '\077\105\115\115\111\101\115\032\101\032\112\097\115\115\101']='\081\117\101\115\116\115\032\097\110\100\032\112\097\115\115',['\073\078\073\067\073\079']='\072\079\077\069',['\067\079\076\069\084\065']='\067\079\076\076\069\067\084',[
@@ -5224,70 +5268,80 @@ local ce=a7 or'\099\111\108\108\101\099\116'a7=nil a6.stop()bj('\070\097\108\104
 '\101\114\114\111\114')if a4.autoRecover then bi[ce]=(bi[ce]or 0)+1 a6.recover(ce,bi[ce])else
 bo('\070\097\108\104\097\032\100\101\032\101\120\101\099\117\099\097\111\059\032\099\111\110\116\114\111\108\101\115\032\114\101\115\116\097\117\114\097\100\111\115\046')end end task.wait(ar.
 tickInterval(a4))end end)end aG()end a['\117\110\105\118\101\114\115\097\108\047\109\097\105\110\046\108\117\097']=function(...)local
-function aa(ab)local ac=ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if ac then return
-end local ad=Instance.new('\084\101\120\116\066\117\116\116\111\110')ad.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ad.Size=UDim2.
-new(1,-12,0,44)ad.LayoutOrder=-10000 ad.BackgroundColor3=Color3.fromRGB(32,37,49
-)ad.TextColor3=Color3.fromRGB(235,239,250)ad.Font=Enum.Font.GothamMedium ad.
-TextSize=14 ad.AutoButtonColor=true ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'ad.Parent=ab
-local ae=Instance.new('\085\073\067\111\114\110\101\114')ae.CornerRadius=UDim.new(0,9)ae.Parent=ad local
-af=Instance.new('\085\073\083\116\114\111\107\101')af.Color=Color3.fromRGB(90,110,150)af.Thickness=1 af.
-Parent=ad local ag=false local ah=nil local ai=-60 local aj=game:GetService(
-'\080\108\097\121\101\114\115').LocalPlayer local function ak()ag=false if ah then ah:Disconnect()ah=
-nil end end ad.Activated:Connect(function()if ag then ak()ad.Text=
-'\u{2610}\032\032\065\110\116\105\045\065\070\075'return end ag=true ad.Text='\u{2611}\032\032\065\110\116\105\045\065\070\075'ah=aj.Idled:
-Connect(function()if not ag or os.clock()-ai<30 then return end ai=os.clock()
-local al=pcall(function()local al=game:GetService('\086\105\114\116\117\097\108\085\115\101\114')al:
-CaptureController()al:ClickButton2(Vector2.new(0,0))end)if not al then ak()ad.
-Text='\u{2610}\032\032\065\110\116\105\045\065\070\075\032\u{b7}\032\105\110\100\105\115\112\111\110\u{ed}\118\101\108\032\047\032\117\110\097\118\097\105\108\097\098\108\101'end end)end)ad.
-Destroying:Connect(ak)end local ab='\048\046\051\055\046\056'local ac=...if type(ac)~='\116\097\098\108\101'then
-return end local ad=game:GetService('\080\108\097\121\101\114\115')local ae=game:GetService(
-'\082\117\110\083\101\114\118\105\099\101')local af=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local ag=game:
-GetService('\087\111\114\107\115\112\097\099\101')local ah=af.TouchEnabled local function ai()return ah and
-(af.PreferredInput==nil or af.PreferredInput==Enum.PreferredInput.Touch)end
-local aj=ai()local ak=game.GameId~=8795154789 and game.PlaceId~=136801880565837
-and game.GameId~=6035872082 and game.PlaceId~=17625359962 local al=ad.
-LocalPlayer local am=ac.ui local an=am.color local function ao(ap,aq)return ac.
-language=='\112\116'and ap or aq end local ap={theme='\099\097\114\098\111\110',width=560,height=610,
-scale=aj and 70 or 100,launcher=48,opacity=100,panelX=0.5,panelY=0.5,buttonX=0,
-buttonY=1,espMode='\111\117\116\108\105\110\101',espColor='\116\104\101\109\101',espHex='\070\070\055\065\056\068',espRange=850,
-espThrough=true,espNick='\100\105\115\112\108\097\121',espDistance=true,espTeam=true,espLabels=
-'\115\099\114\101\101\110',espCustomRigs=true,aimActivation='\097\117\116\111',aimResponse='\115\109\111\111\116\104',
-aimTouchSide='\108\101\102\116',aimAdaptiveFov=true,aimPriority='\099\101\110\116\101\114',aimPart='\104\101\097\100',
-aimCircle='\101\110\097\098\108\101\100',aimCircleColor='\116\104\101\109\101',aimRadius=175,aimOffsetX=0,aimOffsetY
-=0,aimWidth=1,aimRange=850,aimSpeed=24,cameraFov=80,aimTeam=true,aimObstacles=
-'\118\105\115\105\098\108\101',aimSticky=true,aimCustomCamera=true,aimLabel=true}local aq={width={300
-,900},height={340,880},scale={65,140},launcher={40,90},opacity={60,100},panelX={
-0,1},panelY={0,1},buttonX={0,1},buttonY={0,1},espRange={100,1500},aimRadius={30,
-500},aimOffsetX={-130,130},aimOffsetY={-130,130},aimWidth={1,4},aimRange={75,
-1500},aimSpeed={3,70},cameraFov={35,120}}local ar={{'\111\117\116\108\105\110\101','\067\111\110\116\111\114\110\111',
-'\079\117\116\108\105\110\101'},{'\098\111\120','\067\097\105\120\097\032\050\068','\050\068\032\098\111\120'},{'\110\097\109\101\115','\078\111\109\101\032\101\032\100\105\115\116\u{e2}\110\099\105\097',
-'\078\097\109\101\032\097\110\100\032\100\105\115\116\097\110\099\101'},{'\102\117\108\108','\067\111\109\112\108\101\116\111','\070\117\108\108'}}local as={{'\116\104\101\109\101','\084\101\109\097',
-'\084\104\101\109\101'},{'\116\101\097\109','\069\113\117\105\112\101','\084\101\097\109'},{'\114\101\100','\086\101\114\109\101\108\104\111','\082\101\100','\070\070\054\055\055\056'},{'\099\121\097\110',
-'\067\105\097\110\111','\067\121\097\110','\053\055\069\053\070\070'},{'\108\105\109\101','\076\105\109\097','\076\105\109\101','\066\051\070\055\054\048'},{'\103\111\108\100','\068\111\117\114\097\100\111',
-'\071\111\108\100','\070\070\068\049\054\054'},{'\118\105\111\108\101\116','\086\105\111\108\101\116\097','\086\105\111\108\101\116','\067\069\057\066\070\070'},{'\119\104\105\116\101','\066\114\097\110\099\111',
-'\087\104\105\116\101','\070\057\070\056\070\070'},{'\099\117\115\116\111\109','\072\101\120\097\100\101\099\105\109\097\108','\067\117\115\116\111\109\032\104\101\120'}}local at={{'\100\105\115\112\108\097\121',
-'\078\111\109\101\032\100\101\032\101\120\105\098\105\u{e7}\u{e3}\111','\068\105\115\112\108\097\121\032\110\097\109\101'},{'\117\115\101\114\110\097\109\101','\064\085\115\117\u{e1}\114\105\111',
-'\064\085\115\101\114\110\097\109\101'},{'\098\111\116\104','\078\111\109\101\032\043\032\064\117\115\117\u{e1}\114\105\111','\078\097\109\101\032\043\032\064\117\115\101\114\110\097\109\101'},{'\111\102\102',
-'\079\099\117\108\116\097\114\032\110\111\109\101','\072\105\100\101\032\110\097\109\101'}}local au={{'\097\117\116\111','\065\117\116\111\109\u{e1}\116\105\099\111','\065\117\116\111\109\097\116\105\099'},{
-'\104\111\108\100','\083\101\103\117\114\097\114','\072\111\108\100'},{'\116\111\103\103\108\101','\084\111\113\117\101\032\097\108\116\101\114\110\097','\084\097\112\032\116\111\032\116\111\103\103\108\101'},{'\097\108\119\097\121\115',
-'\067\111\110\116\u{ed}\110\117\097','\067\111\110\116\105\110\117\111\117\115'}}local av={{'\108\101\102\116','\069\115\113\117\101\114\100\097','\076\101\102\116'},{'\114\105\103\104\116',
-'\068\105\114\101\105\116\097','\082\105\103\104\116'}}local aw={{'\115\109\111\111\116\104','\083\117\097\118\101','\083\109\111\111\116\104'},{'\115\110\097\112','\068\105\114\101\116\097',
-'\068\105\114\101\099\116'}}if ak then table.insert(aw,{'\115\105\108\101\110\116','\083\105\108\101\110\099\105\111\115\097','\083\105\108\101\110\116'})end local
-ax={{'\118\105\115\105\098\108\101','\076\105\110\104\097\032\108\105\118\114\101','\067\108\101\097\114\032\108\105\110\101'},{'\101\102\102\101\099\116\115','\073\103\110\111\114\097\114\032\101\102\101\105\116\111\115',
-'\073\103\110\111\114\101\032\101\102\102\101\099\116\115'},{'\116\104\114\111\117\103\104','\065\116\114\u{e1}\115\032\100\101\032\111\098\115\116\u{e1}\099\117\108\111\115','\066\101\104\105\110\100\032\111\098\115\116\097\099\108\101\115'}
-}local ay={{'\115\099\114\101\101\110','\078\097\032\116\101\108\097\032\040\050\068\041','\083\099\114\101\101\110\032\040\050\068\041'},{'\119\111\114\108\100','\078\111\032\112\101\114\115\111\110\097\103\101\109\032\040\051\068\041'
-,'\079\110\032\099\104\097\114\097\099\116\101\114\032\040\051\068\041'}}local az={{'\099\101\110\116\101\114','\080\101\114\116\111\032\100\097\032\109\105\114\097','\078\101\097\114\032\099\114\111\115\115\104\097\105\114'},{
-'\100\105\115\116\097\110\099\101','\080\101\114\116\111\032\100\111\032\106\111\103\097\100\111\114','\078\101\097\114\032\112\108\097\121\101\114'}}local aA={{'\104\101\097\100','\067\097\098\101\u{e7}\097',
-'\072\101\097\100'},{'\098\111\100\121','\084\114\111\110\099\111','\084\111\114\115\111'},{'\114\111\111\116','\067\101\110\116\114\111','\082\111\111\116'}}local aB={{'\101\110\097\098\108\101\100',
-'\065\111\032\108\105\103\097\114\032\097\032\109\105\114\097','\087\104\105\108\101\032\101\110\097\098\108\101\100'},{'\097\099\116\105\118\101','\083\u{f3}\032\097\111\032\109\105\114\097\114','\087\104\105\108\101\032\097\105\109\105\110\103'},
-{'\111\102\102','\079\099\117\108\116\111','\072\105\100\100\101\110'}}local aC={as[1],as[3],as[4],as[8]}local function aD(aE
-,aF)for aG,aH in ipairs(aE)do if aH[1]==aF then return aH end end end local
-function aE(aF)local aG=type(aF)=='\115\116\114\105\110\103'and aF:match(
-'\094\037\115\042\035\063\040\037\120\037\120\037\120\037\120\037\120\037\120\041\037\115\042\036')return aG and aG:upper()or nil end local aF=table.
-clone(ap)local aG=type(ac.settings)=='\116\097\098\108\101'and ac.settings or{}for aH,aI in
-pairs(aq)do local aJ=aG[aH]if aH=='\115\099\097\108\101'then if aj then aJ=aG.mobileScale else
-aJ=aG.desktopScale or aJ end end if type(aJ)=='\110\117\109\098\101\114'and aJ==aJ then aF[aH]=
-math.clamp(aJ,aI[1],aI[2])end end if aD(am.themes,aG.theme)then aF.theme=aG.
+function aa(ab)if ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')then return end local ac=
+Instance.new('\084\101\120\116\066\117\116\116\111\110')ac.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ac.Size=UDim2.new(1,-12,0,66)
+ac.LayoutOrder=-10000 ac.BackgroundColor3=Color3.fromRGB(27,32,46)ac.TextColor3=
+Color3.fromRGB(230,235,255)ac.Font=Enum.Font.GothamMedium ac.TextSize=14 ac.
+TextWrapped=true ac.Parent=ab local ad=Instance.new('\085\073\067\111\114\110\101\114')ad.CornerRadius=
+UDim.new(0,12)ad.Parent=ac local ae=Instance.new('\085\073\083\116\114\111\107\101')ae.Thickness=1.5 ae.
+Parent=ac local af=false local ag=nil local ah={}local ai=game:GetService(
+'\080\108\097\121\101\114\115').LocalPlayer local function aj(ak)ac.Text='\065\110\116\105\045\065\070\075\032\032\u{b7}\032\032'..(af
+and'\079\078'or'\079\070\070')..'\n'..(ak or'\084\111\113\117\101\032\112\097\114\097\032\097\108\116\101\114\110\097\114\032\047\032\084\097\112\032\116\111\032\116\111\103\103\108\101')ae.Color=af
+and Color3.fromRGB(115,235,190)or Color3.fromRGB(100,110,140)end local function
+ak()af=false if ag then ag:Disconnect()ag=nil end for al,am in ipairs(ah)do
+pcall(function()am:Enable()end)end table.clear(ah)end local function al()if not
+af then return end local am=nil local an=pcall(function()am=Instance.new(
+'\086\105\114\116\117\097\108\073\110\112\117\116\077\097\110\097\103\101\114')for an,ao in ipairs({true,false})do am:
+SendMouseButtonEvent(0,0,0,ao,game,0)end end)if am then pcall(function()am:
+Destroy()end)end if not an then an=pcall(function()local ao=game:GetService(
+'\086\105\114\116\117\097\108\085\115\101\114')ao:CaptureController()ao:ClickButton2(Vector2.zero)end)end if an
+then aj('\083\105\110\097\108\032\101\110\118\105\097\100\111\032\047\032\073\110\112\117\116\032\115\101\110\116')elseif#ah>0 then aj(
+'\080\114\111\116\101\u{e7}\u{e3}\111\032\112\111\114\032\099\111\110\101\120\u{f5}\101\115\032\047\032\067\111\110\110\101\099\116\105\111\110\032\112\114\111\116\101\099\116\105\111\110')else ak()aj(
+'\069\120\101\099\117\116\111\114\032\105\110\099\111\109\112\097\116\u{ed}\118\101\108\032\047\032\085\110\115\117\112\112\111\114\116\101\100\032\101\120\101\099\117\116\111\114')end end ac.Activated:
+Connect(function()if af then ak()aj()return end local am=getconnections or
+get_signal_cons if type(am)=='\102\117\110\099\116\105\111\110'then local an,ao=pcall(am,ai.Idled)if an
+and type(ao)=='\116\097\098\108\101'then for ap,aq in ipairs(ao)do pcall(function()if aq.
+Enabled==true and type(aq.Disable)=='\102\117\110\099\116\105\111\110'and type(aq.Enable)=='\102\117\110\099\116\105\111\110'
+then aq:Disable()table.insert(ah,aq)end end)end end end af=true ag=ai.Idled:
+Connect(al)aj('\065\116\105\118\111\032\047\032\065\099\116\105\118\101')end)ac.Destroying:Connect(ak)aj()end local ab=
+'\048\046\051\055\046\056'local ac=...if type(ac)~='\116\097\098\108\101'then return end local ad=game:
+GetService('\080\108\097\121\101\114\115')local ae=game:GetService('\082\117\110\083\101\114\118\105\099\101')local af=game:
+GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local ag=game:GetService('\087\111\114\107\115\112\097\099\101')local ah=af.
+TouchEnabled local function ai()return ah and(af.PreferredInput==nil or af.
+PreferredInput==Enum.PreferredInput.Touch)end local aj=ai()local ak=game.GameId
+~=8795154789 and game.PlaceId~=136801880565837 and game.GameId~=6035872082 and
+game.PlaceId~=17625359962 local al=ad.LocalPlayer local am=ac.ui local an=am.
+color local function ao(ap,aq)return ac.language=='\112\116'and ap or aq end local ap=
+{theme='\099\097\114\098\111\110',width=560,height=610,scale=aj and 70 or 100,launcher=48,opacity=
+100,panelX=0.5,panelY=0.5,buttonX=0,buttonY=1,espMode='\111\117\116\108\105\110\101',espColor='\116\104\101\109\101'
+,espHex='\070\070\055\065\056\068',espRange=850,espThrough=true,espNick='\100\105\115\112\108\097\121',espDistance=true
+,espTeam=true,espLabels='\115\099\114\101\101\110',espCustomRigs=true,aimActivation='\097\117\116\111',
+aimResponse='\115\109\111\111\116\104',aimTouchSide='\108\101\102\116',aimAdaptiveFov=true,aimPriority=
+'\099\101\110\116\101\114',aimPart='\104\101\097\100',aimCircle='\101\110\097\098\108\101\100',aimCircleColor='\116\104\101\109\101',aimRadius=175
+,aimOffsetX=0,aimOffsetY=0,aimWidth=1,aimRange=850,aimSpeed=24,cameraFov=80,
+aimTeam=true,aimObstacles='\118\105\115\105\098\108\101',aimSticky=true,aimCustomCamera=true,aimLabel
+=true}local aq={width={300,900},height={340,880},scale={65,140},launcher={40,90}
+,opacity={60,100},panelX={0,1},panelY={0,1},buttonX={0,1},buttonY={0,1},espRange
+={100,1500},aimRadius={30,500},aimOffsetX={-130,130},aimOffsetY={-130,130},
+aimWidth={1,4},aimRange={75,1500},aimSpeed={3,70},cameraFov={35,120}}local ar={{
+'\111\117\116\108\105\110\101','\067\111\110\116\111\114\110\111','\079\117\116\108\105\110\101'},{'\098\111\120','\067\097\105\120\097\032\050\068','\050\068\032\098\111\120'},{'\110\097\109\101\115',
+'\078\111\109\101\032\101\032\100\105\115\116\u{e2}\110\099\105\097','\078\097\109\101\032\097\110\100\032\100\105\115\116\097\110\099\101'},{'\102\117\108\108','\067\111\109\112\108\101\116\111','\070\117\108\108'}}local as
+={{'\116\104\101\109\101','\084\101\109\097','\084\104\101\109\101'},{'\116\101\097\109','\069\113\117\105\112\101','\084\101\097\109'},{'\114\101\100','\086\101\114\109\101\108\104\111','\082\101\100',
+'\070\070\054\055\055\056'},{'\099\121\097\110','\067\105\097\110\111','\067\121\097\110','\053\055\069\053\070\070'},{'\108\105\109\101','\076\105\109\097','\076\105\109\101','\066\051\070\055\054\048'},{
+'\103\111\108\100','\068\111\117\114\097\100\111','\071\111\108\100','\070\070\068\049\054\054'},{'\118\105\111\108\101\116','\086\105\111\108\101\116\097','\086\105\111\108\101\116','\067\069\057\066\070\070'},{
+'\119\104\105\116\101','\066\114\097\110\099\111','\087\104\105\116\101','\070\057\070\056\070\070'},{'\099\117\115\116\111\109','\072\101\120\097\100\101\099\105\109\097\108','\067\117\115\116\111\109\032\104\101\120'}}local
+at={{'\100\105\115\112\108\097\121','\078\111\109\101\032\100\101\032\101\120\105\098\105\u{e7}\u{e3}\111','\068\105\115\112\108\097\121\032\110\097\109\101'},{'\117\115\101\114\110\097\109\101',
+'\064\085\115\117\u{e1}\114\105\111','\064\085\115\101\114\110\097\109\101'},{'\098\111\116\104','\078\111\109\101\032\043\032\064\117\115\117\u{e1}\114\105\111','\078\097\109\101\032\043\032\064\117\115\101\114\110\097\109\101'},
+{'\111\102\102','\079\099\117\108\116\097\114\032\110\111\109\101','\072\105\100\101\032\110\097\109\101'}}local au={{'\097\117\116\111','\065\117\116\111\109\u{e1}\116\105\099\111',
+'\065\117\116\111\109\097\116\105\099'},{'\104\111\108\100','\083\101\103\117\114\097\114','\072\111\108\100'},{'\116\111\103\103\108\101','\084\111\113\117\101\032\097\108\116\101\114\110\097','\084\097\112\032\116\111\032\116\111\103\103\108\101'
+},{'\097\108\119\097\121\115','\067\111\110\116\u{ed}\110\117\097','\067\111\110\116\105\110\117\111\117\115'}}local av={{'\108\101\102\116','\069\115\113\117\101\114\100\097','\076\101\102\116'},{
+'\114\105\103\104\116','\068\105\114\101\105\116\097','\082\105\103\104\116'}}local aw={{'\115\109\111\111\116\104','\083\117\097\118\101','\083\109\111\111\116\104'},{'\115\110\097\112',
+'\068\105\114\101\116\097','\068\105\114\101\099\116'}}if ak then table.insert(aw,{'\115\105\108\101\110\116','\083\105\108\101\110\099\105\111\115\097','\083\105\108\101\110\116'})
+end local ax={{'\118\105\115\105\098\108\101','\076\105\110\104\097\032\108\105\118\114\101','\067\108\101\097\114\032\108\105\110\101'},{'\101\102\102\101\099\116\115',
+'\073\103\110\111\114\097\114\032\101\102\101\105\116\111\115','\073\103\110\111\114\101\032\101\102\102\101\099\116\115'},{'\116\104\114\111\117\103\104','\065\116\114\u{e1}\115\032\100\101\032\111\098\115\116\u{e1}\099\117\108\111\115',
+'\066\101\104\105\110\100\032\111\098\115\116\097\099\108\101\115'}}local ay={{'\115\099\114\101\101\110','\078\097\032\116\101\108\097\032\040\050\068\041','\083\099\114\101\101\110\032\040\050\068\041'},{'\119\111\114\108\100',
+'\078\111\032\112\101\114\115\111\110\097\103\101\109\032\040\051\068\041','\079\110\032\099\104\097\114\097\099\116\101\114\032\040\051\068\041'}}local az={{'\099\101\110\116\101\114','\080\101\114\116\111\032\100\097\032\109\105\114\097',
+'\078\101\097\114\032\099\114\111\115\115\104\097\105\114'},{'\100\105\115\116\097\110\099\101','\080\101\114\116\111\032\100\111\032\106\111\103\097\100\111\114','\078\101\097\114\032\112\108\097\121\101\114'}}local aA={{
+'\104\101\097\100','\067\097\098\101\u{e7}\097','\072\101\097\100'},{'\098\111\100\121','\084\114\111\110\099\111','\084\111\114\115\111'},{'\114\111\111\116','\067\101\110\116\114\111','\082\111\111\116'}}
+local aB={{'\101\110\097\098\108\101\100','\065\111\032\108\105\103\097\114\032\097\032\109\105\114\097','\087\104\105\108\101\032\101\110\097\098\108\101\100'},{'\097\099\116\105\118\101',
+'\083\u{f3}\032\097\111\032\109\105\114\097\114','\087\104\105\108\101\032\097\105\109\105\110\103'},{'\111\102\102','\079\099\117\108\116\111','\072\105\100\100\101\110'}}local aC={as[1],as[
+3],as[4],as[8]}local function aD(aE,aF)for aG,aH in ipairs(aE)do if aH[1]==aF
+then return aH end end end local function aE(aF)local aG=type(aF)=='\115\116\114\105\110\103'and
+aF:match('\094\037\115\042\035\063\040\037\120\037\120\037\120\037\120\037\120\037\120\041\037\115\042\036')return aG and aG:upper()or nil end local aF=
+table.clone(ap)local aG=type(ac.settings)=='\116\097\098\108\101'and ac.settings or{}for aH,aI
+in pairs(aq)do local aJ=aG[aH]if aH=='\115\099\097\108\101'then if aj then aJ=aG.mobileScale
+else aJ=aG.desktopScale or aJ end end if type(aJ)=='\110\117\109\098\101\114'and aJ==aJ then aF[aH
+]=math.clamp(aJ,aI[1],aI[2])end end if aD(am.themes,aG.theme)then aF.theme=aG.
 theme end if aD(ar,aG.espMode)then aF.espMode=aG.espMode end if aD(as,aG.
 espColor)then aF.espColor=aG.espColor end aF.espHex=aE(aG.espHex)or ap.espHex
 for aH,aI in pairs({espNick=at,espLabels=ay,aimActivation=au,aimResponse=aw,
@@ -5879,44 +5933,54 @@ aimSticky)and os.clock()>=o then o=os.clock()+0.06 for E,F in ipairs(ad:
 GetPlayers())do if F~=bl then local G,H=cV(q,F,u,B,A,x,D)if G then C,D,bl=G,H,F
 end end end end if ak and aF.aimResponse=='\115\105\108\101\110\116'then k(x,C,q)elseif C then n(q
 ,C,u,r,p)end m(r,u,t,true,C)end)ac.ready()end a['\104\105\108\108\099\108\105\109\098\047\109\097\105\110\046\108\117\097']=function(
-...)local function aa(ab)local ac=ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if ac then
-return end local ad=Instance.new('\084\101\120\116\066\117\116\116\111\110')ad.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ad.Size=
-UDim2.new(1,-12,0,44)ad.LayoutOrder=-10000 ad.BackgroundColor3=Color3.fromRGB(32
-,37,49)ad.TextColor3=Color3.fromRGB(235,239,250)ad.Font=Enum.Font.GothamMedium
-ad.TextSize=14 ad.AutoButtonColor=true ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'ad.Parent=ab
-local ae=Instance.new('\085\073\067\111\114\110\101\114')ae.CornerRadius=UDim.new(0,9)ae.Parent=ad local
-af=Instance.new('\085\073\083\116\114\111\107\101')af.Color=Color3.fromRGB(90,110,150)af.Thickness=1 af.
-Parent=ad local ag=false local ah=nil local ai=-60 local aj=game:GetService(
-'\080\108\097\121\101\114\115').LocalPlayer local function ak()ag=false if ah then ah:Disconnect()ah=
-nil end end ad.Activated:Connect(function()if ag then ak()ad.Text=
-'\u{2610}\032\032\065\110\116\105\045\065\070\075'return end ag=true ad.Text='\u{2611}\032\032\065\110\116\105\045\065\070\075'ah=aj.Idled:
-Connect(function()if not ag or os.clock()-ai<30 then return end ai=os.clock()
-local al=pcall(function()local al=game:GetService('\086\105\114\116\117\097\108\085\115\101\114')al:
-CaptureController()al:ClickButton2(Vector2.new(0,0))end)if not al then ak()ad.
-Text='\u{2610}\032\032\065\110\116\105\045\065\070\075\032\u{b7}\032\105\110\100\105\115\112\111\110\u{ed}\118\101\108\032\047\032\117\110\097\118\097\105\108\097\098\108\101'end end)end)ad.
-Destroying:Connect(ak)end local ab='\048\046\051\056\046\049\051'local ac=...assert(type(ac)=='\116\097\098\108\101'
-and ac.access,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local ad=game:GetService('\080\108\097\121\101\114\115')
-local ae=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local af=game:GetService(
-'\072\116\116\112\083\101\114\118\105\099\101')local ag=game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local ah=ad.LocalPlayer
-local ai,aj={},{}local ak,al local am=true local an={dark=Color3.fromRGB(12,12,
-16),tile=Color3.fromRGB(39,24,53),edge=Color3.fromRGB(150,60,220),text=Color3.
-fromRGB(255,245,255),muted=Color3.fromRGB(202,180,216),accent=Color3.fromRGB(235
-,165,255)}an.sidebar=Color3.fromRGB(25,15,35)local ao=setmetatable({},{__mode=
-'\107'})local ap=an.accent local function aq(ar,as)return ac.language=='\112\116'and ar
-or as end local function ar(as,at,au)local av=Instance.new(as)if av:IsA(
-'\071\117\105\079\098\106\101\099\116')then av.BorderSizePixel=0 end for aw,ax in pairs(at)do av[aw]=ax if
-typeof(ax)=='\067\111\108\111\114\051'then for ay,az in pairs(an)do if ax==az then ao[av]=ao[av]or
-{}ao[av][aw]=ay break end end end end if av:IsA('\084\101\120\116\076\097\098\101\108')or av:IsA(
-'\084\101\120\116\066\117\116\116\111\110')or av:IsA('\084\101\120\116\066\111\120')then av.AutoLocalize=false end av.Parent=au
-return av end local function as(at,au)ai[#ai+1]=at:Connect(au)end local function
-at(au,av)ag:Create(au,TweenInfo.new(0.18,Enum.EasingStyle.Quad,Enum.
-EasingDirection.Out),av):Play()end local function au(av,aw)ar('\085\073\067\111\114\110\101\114',{
-CornerRadius=UDim.new(0,aw or 10)},av)end local function av(aw)return ar(
-'\085\073\083\116\114\111\107\101',{Color=an.edge,Thickness=1,ApplyStrokeMode=Enum.ApplyStrokeMode.
-Border},aw)end local aw=ar('\083\099\114\101\101\110\071\117\105',{Name='\065\110\111\110\072\117\098\072\105\108\108\067\108\105\109\098',ResetOnSpawn=
-false,DisplayOrder=10032,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},ah:
-WaitForChild('\080\108\097\121\101\114\071\117\105'))local ax=ar('\070\114\097\109\101',{AnchorPoint=Vector2.new(0.5,0.5),
-Size=UDim2.fromScale(0.94,0.88),Position=UDim2.fromScale(0.5,0.5),
+...)local function aa(ab)if ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')then return end
+local ac=Instance.new('\084\101\120\116\066\117\116\116\111\110')ac.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ac.Size=UDim2.new(1,
+-12,0,66)ac.LayoutOrder=-10000 ac.BackgroundColor3=Color3.fromRGB(27,32,46)ac.
+TextColor3=Color3.fromRGB(230,235,255)ac.Font=Enum.Font.GothamMedium ac.TextSize
+=14 ac.TextWrapped=true ac.Parent=ab local ad=Instance.new('\085\073\067\111\114\110\101\114')ad.
+CornerRadius=UDim.new(0,12)ad.Parent=ac local ae=Instance.new('\085\073\083\116\114\111\107\101')ae.
+Thickness=1.5 ae.Parent=ac local af=false local ag=nil local ah={}local ai=game:
+GetService('\080\108\097\121\101\114\115').LocalPlayer local function aj(ak)ac.Text=
+'\065\110\116\105\045\065\070\075\032\032\u{b7}\032\032'..(af and'\079\078'or'\079\070\070')..'\n'..(ak or
+'\084\111\113\117\101\032\112\097\114\097\032\097\108\116\101\114\110\097\114\032\047\032\084\097\112\032\116\111\032\116\111\103\103\108\101')ae.Color=af and Color3.fromRGB(115,235,190
+)or Color3.fromRGB(100,110,140)end local function ak()af=false if ag then ag:
+Disconnect()ag=nil end for al,am in ipairs(ah)do pcall(function()am:Enable()end)
+end table.clear(ah)end local function al()if not af then return end local am=nil
+local an=pcall(function()am=Instance.new('\086\105\114\116\117\097\108\073\110\112\117\116\077\097\110\097\103\101\114')for an,ao in
+ipairs({true,false})do am:SendMouseButtonEvent(0,0,0,ao,game,0)end end)if am
+then pcall(function()am:Destroy()end)end if not an then an=pcall(function()local
+ao=game:GetService('\086\105\114\116\117\097\108\085\115\101\114')ao:CaptureController()ao:ClickButton2(Vector2.
+zero)end)end if an then aj('\083\105\110\097\108\032\101\110\118\105\097\100\111\032\047\032\073\110\112\117\116\032\115\101\110\116')elseif#ah>0 then aj(
+'\080\114\111\116\101\u{e7}\u{e3}\111\032\112\111\114\032\099\111\110\101\120\u{f5}\101\115\032\047\032\067\111\110\110\101\099\116\105\111\110\032\112\114\111\116\101\099\116\105\111\110')else ak()aj(
+'\069\120\101\099\117\116\111\114\032\105\110\099\111\109\112\097\116\u{ed}\118\101\108\032\047\032\085\110\115\117\112\112\111\114\116\101\100\032\101\120\101\099\117\116\111\114')end end ac.Activated:
+Connect(function()if af then ak()aj()return end local am=getconnections or
+get_signal_cons if type(am)=='\102\117\110\099\116\105\111\110'then local an,ao=pcall(am,ai.Idled)if an
+and type(ao)=='\116\097\098\108\101'then for ap,aq in ipairs(ao)do pcall(function()if aq.
+Enabled==true and type(aq.Disable)=='\102\117\110\099\116\105\111\110'and type(aq.Enable)=='\102\117\110\099\116\105\111\110'
+then aq:Disable()table.insert(ah,aq)end end)end end end af=true ag=ai.Idled:
+Connect(al)aj('\065\116\105\118\111\032\047\032\065\099\116\105\118\101')end)ac.Destroying:Connect(ak)aj()end local ab=
+'\048\046\051\056\046\049\051'local ac=...assert(type(ac)=='\116\097\098\108\101'and ac.access,
+'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local ad=game:GetService('\080\108\097\121\101\114\115')local ae=game:
+GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local af=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local ag=
+game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local ah=ad.LocalPlayer local ai,aj={},{}local ak
+,al local am=true local an={dark=Color3.fromRGB(12,12,16),tile=Color3.fromRGB(39
+,24,53),edge=Color3.fromRGB(150,60,220),text=Color3.fromRGB(255,245,255),muted=
+Color3.fromRGB(202,180,216),accent=Color3.fromRGB(235,165,255)}an.sidebar=Color3
+.fromRGB(25,15,35)local ao=setmetatable({},{__mode='\107'})local ap=an.accent local
+function aq(ar,as)return ac.language=='\112\116'and ar or as end local function ar(as,
+at,au)local av=Instance.new(as)if av:IsA('\071\117\105\079\098\106\101\099\116')then av.BorderSizePixel=0
+end for aw,ax in pairs(at)do av[aw]=ax if typeof(ax)=='\067\111\108\111\114\051'then for ay,az in
+pairs(an)do if ax==az then ao[av]=ao[av]or{}ao[av][aw]=ay break end end end end
+if av:IsA('\084\101\120\116\076\097\098\101\108')or av:IsA('\084\101\120\116\066\117\116\116\111\110')or av:IsA('\084\101\120\116\066\111\120')then av.
+AutoLocalize=false end av.Parent=au return av end local function as(at,au)ai[#ai
++1]=at:Connect(au)end local function at(au,av)ag:Create(au,TweenInfo.new(0.18,
+Enum.EasingStyle.Quad,Enum.EasingDirection.Out),av):Play()end local function au(
+av,aw)ar('\085\073\067\111\114\110\101\114',{CornerRadius=UDim.new(0,aw or 10)},av)end local function av
+(aw)return ar('\085\073\083\116\114\111\107\101',{Color=an.edge,Thickness=1,ApplyStrokeMode=Enum.
+ApplyStrokeMode.Border},aw)end local aw=ar('\083\099\114\101\101\110\071\117\105',{Name='\065\110\111\110\072\117\098\072\105\108\108\067\108\105\109\098',
+ResetOnSpawn=false,DisplayOrder=10032,ZIndexBehavior=Enum.ZIndexBehavior.Sibling
+},ah:WaitForChild('\080\108\097\121\101\114\071\117\105'))local ax=ar('\070\114\097\109\101',{AnchorPoint=Vector2.new(0.5,
+0.5),Size=UDim2.fromScale(0.94,0.88),Position=UDim2.fromScale(0.5,0.5),
 BackgroundColor3=an.dark,ClipsDescendants=true},aw)au(ax,9)av(ax)ar('\085\073\071\114\097\100\105\101\110\116'
 ,{Color=ColorSequence.new(an.tile,an.dark),Rotation=90},ax)local ay=ar('\070\114\097\109\101',{
 Size=UDim2.new(0,174,1,0),BackgroundColor3=an.sidebar},ax)ar('\084\101\120\116\076\097\098\101\108',{Text=
@@ -6293,45 +6357,55 @@ or bI)aF.Text=bJ warn('\091\065\110\111\110\072\117\098\032'..ab..'\093\032'..bJ
 '\089\111\117\114\032\112\097\110\101\108\032\105\115\032\114\101\097\100\121')bd=true if bg()then bh:Destroy()else task.spawn(function()
 while am and bh.Parent and not bg()do task.wait(0.05)end if am and bh.Parent
 then bh:Destroy()end end)end pcall(ac.ready)if bE then task.defer(function()bD(
-bE,2)end)end end a['\101\097\114\116\104\099\111\114\101\047\109\097\105\110\046\108\117\097']=function(...)local function aa(ab)local
-ac=ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if ac then return end local ad=Instance.
-new('\084\101\120\116\066\117\116\116\111\110')ad.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ad.Size=UDim2.new(1,-12,0,44)ad.
-LayoutOrder=-10000 ad.BackgroundColor3=Color3.fromRGB(32,37,49)ad.TextColor3=
-Color3.fromRGB(235,239,250)ad.Font=Enum.Font.GothamMedium ad.TextSize=14 ad.
-AutoButtonColor=true ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'ad.Parent=ab local ae=Instance.
-new('\085\073\067\111\114\110\101\114')ae.CornerRadius=UDim.new(0,9)ae.Parent=ad local af=Instance.new(
-'\085\073\083\116\114\111\107\101')af.Color=Color3.fromRGB(90,110,150)af.Thickness=1 af.Parent=ad local
-ag=false local ah=nil local ai=-60 local aj=game:GetService('\080\108\097\121\101\114\115').
-LocalPlayer local function ak()ag=false if ah then ah:Disconnect()ah=nil end end
-ad.Activated:Connect(function()if ag then ak()ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'return
-end ag=true ad.Text='\u{2611}\032\032\065\110\116\105\045\065\070\075'ah=aj.Idled:Connect(function()if not ag
-or os.clock()-ai<30 then return end ai=os.clock()local al=pcall(function()local
-al=game:GetService('\086\105\114\116\117\097\108\085\115\101\114')al:CaptureController()al:ClickButton2(Vector2.
-new(0,0))end)if not al then ak()ad.Text=
-'\u{2610}\032\032\065\110\116\105\045\065\070\075\032\u{b7}\032\105\110\100\105\115\112\111\110\u{ed}\118\101\108\032\047\032\117\110\097\118\097\105\108\097\098\108\101'end end)end)ad.
-Destroying:Connect(ak)end local ab='\048\046\052\049\046\050'local ac=...assert(type(ac)=='\116\097\098\108\101'
-and ac.access,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local ad=game:GetService('\080\108\097\121\101\114\115')
-local ae=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local af=game:GetService(
-'\072\116\116\112\083\101\114\118\105\099\101')local ag=game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local ah=ad.LocalPlayer
-local ai,aj={},{}local ak,al local am=true local an={dark=Color3.fromRGB(12,12,
-16),tile=Color3.fromRGB(39,24,53),edge=Color3.fromRGB(150,60,220),text=Color3.
-fromRGB(255,245,255),muted=Color3.fromRGB(202,180,216),accent=Color3.fromRGB(235
-,165,255)}an.sidebar=Color3.fromRGB(25,15,35)local ao=setmetatable({},{__mode=
-'\107'})local ap=an.accent local function aq(ar,as)return ac.language=='\112\116'and ar
-or as end local function ar(as,at,au)local av=Instance.new(as)if av:IsA(
-'\071\117\105\079\098\106\101\099\116')then av.BorderSizePixel=0 end for aw,ax in pairs(at)do av[aw]=ax if
-typeof(ax)=='\067\111\108\111\114\051'then for ay,az in pairs(an)do if ax==az then ao[av]=ao[av]or
-{}ao[av][aw]=ay break end end end end if av:IsA('\084\101\120\116\076\097\098\101\108')or av:IsA(
-'\084\101\120\116\066\117\116\116\111\110')or av:IsA('\084\101\120\116\066\111\120')then av.AutoLocalize=false end av.Parent=au
-return av end local function as(at,au)ai[#ai+1]=at:Connect(au)end local function
-at(au,av)ag:Create(au,TweenInfo.new(0.18,Enum.EasingStyle.Quad,Enum.
-EasingDirection.Out),av):Play()end local function au(av,aw)ar('\085\073\067\111\114\110\101\114',{
-CornerRadius=UDim.new(0,aw or 10)},av)end local function av(aw)return ar(
-'\085\073\083\116\114\111\107\101',{Color=an.edge,Thickness=1,ApplyStrokeMode=Enum.ApplyStrokeMode.
-Border},aw)end local aw=ar('\083\099\114\101\101\110\071\117\105',{Name='\065\110\111\110\072\117\098\069\097\114\116\104\067\111\114\101',ResetOnSpawn=
-false,DisplayOrder=10032,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},ah:
-WaitForChild('\080\108\097\121\101\114\071\117\105'))local ax=ar('\070\114\097\109\101',{AnchorPoint=Vector2.new(0.5,0.5),
-Size=UDim2.fromScale(0.94,0.88),Position=UDim2.fromScale(0.5,0.5),
+bE,2)end)end end a['\101\097\114\116\104\099\111\114\101\047\109\097\105\110\046\108\117\097']=function(...)local function aa(ab)if ab
+:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')then return end local ac=Instance.new(
+'\084\101\120\116\066\117\116\116\111\110')ac.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ac.Size=UDim2.new(1,-12,0,66)ac.
+LayoutOrder=-10000 ac.BackgroundColor3=Color3.fromRGB(27,32,46)ac.TextColor3=
+Color3.fromRGB(230,235,255)ac.Font=Enum.Font.GothamMedium ac.TextSize=14 ac.
+TextWrapped=true ac.Parent=ab local ad=Instance.new('\085\073\067\111\114\110\101\114')ad.CornerRadius=
+UDim.new(0,12)ad.Parent=ac local ae=Instance.new('\085\073\083\116\114\111\107\101')ae.Thickness=1.5 ae.
+Parent=ac local af=false local ag=nil local ah={}local ai=game:GetService(
+'\080\108\097\121\101\114\115').LocalPlayer local function aj(ak)ac.Text='\065\110\116\105\045\065\070\075\032\032\u{b7}\032\032'..(af
+and'\079\078'or'\079\070\070')..'\n'..(ak or'\084\111\113\117\101\032\112\097\114\097\032\097\108\116\101\114\110\097\114\032\047\032\084\097\112\032\116\111\032\116\111\103\103\108\101')ae.Color=af
+and Color3.fromRGB(115,235,190)or Color3.fromRGB(100,110,140)end local function
+ak()af=false if ag then ag:Disconnect()ag=nil end for al,am in ipairs(ah)do
+pcall(function()am:Enable()end)end table.clear(ah)end local function al()if not
+af then return end local am=nil local an=pcall(function()am=Instance.new(
+'\086\105\114\116\117\097\108\073\110\112\117\116\077\097\110\097\103\101\114')for an,ao in ipairs({true,false})do am:
+SendMouseButtonEvent(0,0,0,ao,game,0)end end)if am then pcall(function()am:
+Destroy()end)end if not an then an=pcall(function()local ao=game:GetService(
+'\086\105\114\116\117\097\108\085\115\101\114')ao:CaptureController()ao:ClickButton2(Vector2.zero)end)end if an
+then aj('\083\105\110\097\108\032\101\110\118\105\097\100\111\032\047\032\073\110\112\117\116\032\115\101\110\116')elseif#ah>0 then aj(
+'\080\114\111\116\101\u{e7}\u{e3}\111\032\112\111\114\032\099\111\110\101\120\u{f5}\101\115\032\047\032\067\111\110\110\101\099\116\105\111\110\032\112\114\111\116\101\099\116\105\111\110')else ak()aj(
+'\069\120\101\099\117\116\111\114\032\105\110\099\111\109\112\097\116\u{ed}\118\101\108\032\047\032\085\110\115\117\112\112\111\114\116\101\100\032\101\120\101\099\117\116\111\114')end end ac.Activated:
+Connect(function()if af then ak()aj()return end local am=getconnections or
+get_signal_cons if type(am)=='\102\117\110\099\116\105\111\110'then local an,ao=pcall(am,ai.Idled)if an
+and type(ao)=='\116\097\098\108\101'then for ap,aq in ipairs(ao)do pcall(function()if aq.
+Enabled==true and type(aq.Disable)=='\102\117\110\099\116\105\111\110'and type(aq.Enable)=='\102\117\110\099\116\105\111\110'
+then aq:Disable()table.insert(ah,aq)end end)end end end af=true ag=ai.Idled:
+Connect(al)aj('\065\116\105\118\111\032\047\032\065\099\116\105\118\101')end)ac.Destroying:Connect(ak)aj()end local ab=
+'\048\046\052\049\046\050'local ac=...assert(type(ac)=='\116\097\098\108\101'and ac.access,
+'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local ad=game:GetService('\080\108\097\121\101\114\115')local ae=game:
+GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local af=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local ag=
+game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local ah=ad.LocalPlayer local ai,aj={},{}local ak
+,al local am=true local an={dark=Color3.fromRGB(12,12,16),tile=Color3.fromRGB(39
+,24,53),edge=Color3.fromRGB(150,60,220),text=Color3.fromRGB(255,245,255),muted=
+Color3.fromRGB(202,180,216),accent=Color3.fromRGB(235,165,255)}an.sidebar=Color3
+.fromRGB(25,15,35)local ao=setmetatable({},{__mode='\107'})local ap=an.accent local
+function aq(ar,as)return ac.language=='\112\116'and ar or as end local function ar(as,
+at,au)local av=Instance.new(as)if av:IsA('\071\117\105\079\098\106\101\099\116')then av.BorderSizePixel=0
+end for aw,ax in pairs(at)do av[aw]=ax if typeof(ax)=='\067\111\108\111\114\051'then for ay,az in
+pairs(an)do if ax==az then ao[av]=ao[av]or{}ao[av][aw]=ay break end end end end
+if av:IsA('\084\101\120\116\076\097\098\101\108')or av:IsA('\084\101\120\116\066\117\116\116\111\110')or av:IsA('\084\101\120\116\066\111\120')then av.
+AutoLocalize=false end av.Parent=au return av end local function as(at,au)ai[#ai
++1]=at:Connect(au)end local function at(au,av)ag:Create(au,TweenInfo.new(0.18,
+Enum.EasingStyle.Quad,Enum.EasingDirection.Out),av):Play()end local function au(
+av,aw)ar('\085\073\067\111\114\110\101\114',{CornerRadius=UDim.new(0,aw or 10)},av)end local function av
+(aw)return ar('\085\073\083\116\114\111\107\101',{Color=an.edge,Thickness=1,ApplyStrokeMode=Enum.
+ApplyStrokeMode.Border},aw)end local aw=ar('\083\099\114\101\101\110\071\117\105',{Name='\065\110\111\110\072\117\098\069\097\114\116\104\067\111\114\101',
+ResetOnSpawn=false,DisplayOrder=10032,ZIndexBehavior=Enum.ZIndexBehavior.Sibling
+},ah:WaitForChild('\080\108\097\121\101\114\071\117\105'))local ax=ar('\070\114\097\109\101',{AnchorPoint=Vector2.new(0.5,
+0.5),Size=UDim2.fromScale(0.94,0.88),Position=UDim2.fromScale(0.5,0.5),
 BackgroundColor3=an.dark,ClipsDescendants=true},aw)au(ax,9)av(ax)ar('\085\073\071\114\097\100\105\101\110\116'
 ,{Color=ColorSequence.new(an.tile,an.dark),Rotation=90},ax)local ay=ar('\070\114\097\109\101',{
 Size=UDim2.new(0,174,1,0),BackgroundColor3=an.sidebar},ax)ar('\084\101\120\116\076\097\098\101\108',{Text=
@@ -8378,55 +8452,65 @@ or bV)aF.Text=bX warn('\091\065\110\111\110\072\117\098\032'..ab..'\093\032'..bX
 '\089\111\117\114\032\112\097\110\101\108\032\105\115\032\114\101\097\100\121')bf=true if bh()then bi:Destroy()else task.spawn(function()
 while am and bi.Parent and not bh()do task.wait(0.05)end if am and bi.Parent
 then bi:Destroy()end end)end pcall(ac.ready)if bR then task.defer(function()bQ(
-bR,2)end)end end a['\101\110\100\108\101\115\115\102\111\114\103\101\047\109\097\105\110\046\108\117\097']=function(...)local function aa(ab)
-local ac=ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')if ac then return end local ad=
-Instance.new('\084\101\120\116\066\117\116\116\111\110')ad.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ad.Size=UDim2.new(1,-12,0,44)
-ad.LayoutOrder=-10000 ad.BackgroundColor3=Color3.fromRGB(32,37,49)ad.TextColor3=
-Color3.fromRGB(235,239,250)ad.Font=Enum.Font.GothamMedium ad.TextSize=14 ad.
-AutoButtonColor=true ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'ad.Parent=ab local ae=Instance.
-new('\085\073\067\111\114\110\101\114')ae.CornerRadius=UDim.new(0,9)ae.Parent=ad local af=Instance.new(
-'\085\073\083\116\114\111\107\101')af.Color=Color3.fromRGB(90,110,150)af.Thickness=1 af.Parent=ad local
-ag=false local ah=nil local ai=-60 local aj=game:GetService('\080\108\097\121\101\114\115').
-LocalPlayer local function ak()ag=false if ah then ah:Disconnect()ah=nil end end
-ad.Activated:Connect(function()if ag then ak()ad.Text='\u{2610}\032\032\065\110\116\105\045\065\070\075'return
-end ag=true ad.Text='\u{2611}\032\032\065\110\116\105\045\065\070\075'ah=aj.Idled:Connect(function()if not ag
-or os.clock()-ai<30 then return end ai=os.clock()local al=pcall(function()local
-al=game:GetService('\086\105\114\116\117\097\108\085\115\101\114')al:CaptureController()al:ClickButton2(Vector2.
-new(0,0))end)if not al then ak()ad.Text=
-'\u{2610}\032\032\065\110\116\105\045\065\070\075\032\u{b7}\032\105\110\100\105\115\112\111\110\u{ed}\118\101\108\032\047\032\117\110\097\118\097\105\108\097\098\108\101'end end)end)ad.
-Destroying:Connect(ak)end local ab='\048\046\052\050\046\056'local ac=...assert(type(ac)=='\116\097\098\108\101'
-and ac.access,'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local ad=game:GetService('\080\108\097\121\101\114\115')
-local ae=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local af=game:GetService(
-'\072\116\116\112\083\101\114\118\105\099\101')local ag=game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local ah=ad.LocalPlayer
-local ai,aj={},{}local ak,al local am=true local an={dark=Color3.fromRGB(12,12,
-16),tile=Color3.fromRGB(39,24,53),edge=Color3.fromRGB(150,60,220),text=Color3.
-fromRGB(255,245,255),muted=Color3.fromRGB(202,180,216),accent=Color3.fromRGB(235
-,165,255)}an.sidebar=Color3.fromRGB(25,15,35)local ao=setmetatable({},{__mode=
-'\107'})local ap=an.accent local function aq(ar,as)return ac.language=='\112\116'and ar
-or as end local function ar(as,at,au)local av=Instance.new(as)if av:IsA(
-'\071\117\105\079\098\106\101\099\116')then av.BorderSizePixel=0 end for aw,ax in pairs(at)do av[aw]=ax if
-typeof(ax)=='\067\111\108\111\114\051'then for ay,az in pairs(an)do if ax==az then ao[av]=ao[av]or
-{}ao[av][aw]=ay break end end end end if av:IsA('\084\101\120\116\076\097\098\101\108')or av:IsA(
-'\084\101\120\116\066\117\116\116\111\110')or av:IsA('\084\101\120\116\066\111\120')then av.AutoLocalize=false end av.Parent=au
-return av end local function as(at,au)ai[#ai+1]=at:Connect(au)end local function
-at(au,av)ag:Create(au,TweenInfo.new(0.18,Enum.EasingStyle.Quad,Enum.
-EasingDirection.Out),av):Play()end local function au(av,aw)ar('\085\073\067\111\114\110\101\114',{
-CornerRadius=UDim.new(0,aw or 10)},av)end local function av(aw)return ar(
-'\085\073\083\116\114\111\107\101',{Color=an.edge,Thickness=1,ApplyStrokeMode=Enum.ApplyStrokeMode.
-Border},aw)end local aw=ar('\083\099\114\101\101\110\071\117\105',{Name='\065\110\111\110\072\117\098\069\110\100\108\101\115\115\070\111\114\103\101',ResetOnSpawn=
-false,DisplayOrder=10032,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},ah:
-WaitForChild('\080\108\097\121\101\114\071\117\105'))local ax=ar('\070\114\097\109\101',{AnchorPoint=Vector2.new(0.5,0.5),
-Size=UDim2.fromScale(0.94,0.88),Position=UDim2.fromScale(0.5,0.5),
-BackgroundColor3=an.dark,ClipsDescendants=true},aw)au(ax,9)av(ax)ar('\085\073\071\114\097\100\105\101\110\116'
-,{Color=ColorSequence.new(an.tile,an.dark),Rotation=90},ax)local ay=ar('\070\114\097\109\101',{
-Size=UDim2.new(0,174,1,0),BackgroundColor3=an.sidebar},ax)ar('\084\101\120\116\076\097\098\101\108',{Text=
-'\065\078\079\078\072\085\066',Position=UDim2.fromOffset(17,24),Size=UDim2.fromOffset(145,28),
-BackgroundTransparency=1,TextColor3=an.text,Font=Enum.Font.GothamBold,TextSize=
-20,TextXAlignment=Enum.TextXAlignment.Left},ay)ar('\084\101\120\116\076\097\098\101\108',{Text=
-'\069\078\068\076\069\083\083\032\070\079\082\071\069\032\047\032\067\079\078\084\082\079\076',Position=UDim2.fromOffset(18,56),Size=UDim2.
-fromOffset(146,20),BackgroundTransparency=1,TextColor3=ap,Font=Enum.Font.Code,
-TextSize=9,TextXAlignment=Enum.TextXAlignment.Left},ay)ar('\084\101\120\116\076\097\098\101\108',{Text=ah.
-DisplayName,Position=UDim2.new(0,16,1,-62),Size=UDim2.new(1,-32,0,24),
+bR,2)end)end end a['\101\110\100\108\101\115\115\102\111\114\103\101\047\109\097\105\110\046\108\117\097']=function(...)local function aa(ab)if
+ab:FindFirstChild('\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101')then return end local ac=Instance.new(
+'\084\101\120\116\066\117\116\116\111\110')ac.Name='\065\110\111\110\072\117\098\065\110\116\105\073\100\108\101'ac.Size=UDim2.new(1,-12,0,66)ac.
+LayoutOrder=-10000 ac.BackgroundColor3=Color3.fromRGB(27,32,46)ac.TextColor3=
+Color3.fromRGB(230,235,255)ac.Font=Enum.Font.GothamMedium ac.TextSize=14 ac.
+TextWrapped=true ac.Parent=ab local ad=Instance.new('\085\073\067\111\114\110\101\114')ad.CornerRadius=
+UDim.new(0,12)ad.Parent=ac local ae=Instance.new('\085\073\083\116\114\111\107\101')ae.Thickness=1.5 ae.
+Parent=ac local af=false local ag=nil local ah={}local ai=game:GetService(
+'\080\108\097\121\101\114\115').LocalPlayer local function aj(ak)ac.Text='\065\110\116\105\045\065\070\075\032\032\u{b7}\032\032'..(af
+and'\079\078'or'\079\070\070')..'\n'..(ak or'\084\111\113\117\101\032\112\097\114\097\032\097\108\116\101\114\110\097\114\032\047\032\084\097\112\032\116\111\032\116\111\103\103\108\101')ae.Color=af
+and Color3.fromRGB(115,235,190)or Color3.fromRGB(100,110,140)end local function
+ak()af=false if ag then ag:Disconnect()ag=nil end for al,am in ipairs(ah)do
+pcall(function()am:Enable()end)end table.clear(ah)end local function al()if not
+af then return end local am=nil local an=pcall(function()am=Instance.new(
+'\086\105\114\116\117\097\108\073\110\112\117\116\077\097\110\097\103\101\114')for an,ao in ipairs({true,false})do am:
+SendMouseButtonEvent(0,0,0,ao,game,0)end end)if am then pcall(function()am:
+Destroy()end)end if not an then an=pcall(function()local ao=game:GetService(
+'\086\105\114\116\117\097\108\085\115\101\114')ao:CaptureController()ao:ClickButton2(Vector2.zero)end)end if an
+then aj('\083\105\110\097\108\032\101\110\118\105\097\100\111\032\047\032\073\110\112\117\116\032\115\101\110\116')elseif#ah>0 then aj(
+'\080\114\111\116\101\u{e7}\u{e3}\111\032\112\111\114\032\099\111\110\101\120\u{f5}\101\115\032\047\032\067\111\110\110\101\099\116\105\111\110\032\112\114\111\116\101\099\116\105\111\110')else ak()aj(
+'\069\120\101\099\117\116\111\114\032\105\110\099\111\109\112\097\116\u{ed}\118\101\108\032\047\032\085\110\115\117\112\112\111\114\116\101\100\032\101\120\101\099\117\116\111\114')end end ac.Activated:
+Connect(function()if af then ak()aj()return end local am=getconnections or
+get_signal_cons if type(am)=='\102\117\110\099\116\105\111\110'then local an,ao=pcall(am,ai.Idled)if an
+and type(ao)=='\116\097\098\108\101'then for ap,aq in ipairs(ao)do pcall(function()if aq.
+Enabled==true and type(aq.Disable)=='\102\117\110\099\116\105\111\110'and type(aq.Enable)=='\102\117\110\099\116\105\111\110'
+then aq:Disable()table.insert(ah,aq)end end)end end end af=true ag=ai.Idled:
+Connect(al)aj('\065\116\105\118\111\032\047\032\065\099\116\105\118\101')end)ac.Destroying:Connect(ak)aj()end local ab=
+'\048\046\052\050\046\056'local ac=...assert(type(ac)=='\116\097\098\108\101'and ac.access,
+'\065\098\114\097\032\112\101\108\111\032\108\111\097\100\101\114\032\097\117\116\101\110\116\105\099\097\100\111')local ad=game:GetService('\080\108\097\121\101\114\115')local ae=game:
+GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local af=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local ag=
+game:GetService('\084\119\101\101\110\083\101\114\118\105\099\101')local ah=ad.LocalPlayer local ai,aj={},{}local ak
+,al local am=true local an={dark=Color3.fromRGB(12,12,16),tile=Color3.fromRGB(39
+,24,53),edge=Color3.fromRGB(150,60,220),text=Color3.fromRGB(255,245,255),muted=
+Color3.fromRGB(202,180,216),accent=Color3.fromRGB(235,165,255)}an.sidebar=Color3
+.fromRGB(25,15,35)local ao=setmetatable({},{__mode='\107'})local ap=an.accent local
+function aq(ar,as)return ac.language=='\112\116'and ar or as end local function ar(as,
+at,au)local av=Instance.new(as)if av:IsA('\071\117\105\079\098\106\101\099\116')then av.BorderSizePixel=0
+end for aw,ax in pairs(at)do av[aw]=ax if typeof(ax)=='\067\111\108\111\114\051'then for ay,az in
+pairs(an)do if ax==az then ao[av]=ao[av]or{}ao[av][aw]=ay break end end end end
+if av:IsA('\084\101\120\116\076\097\098\101\108')or av:IsA('\084\101\120\116\066\117\116\116\111\110')or av:IsA('\084\101\120\116\066\111\120')then av.
+AutoLocalize=false end av.Parent=au return av end local function as(at,au)ai[#ai
++1]=at:Connect(au)end local function at(au,av)ag:Create(au,TweenInfo.new(0.18,
+Enum.EasingStyle.Quad,Enum.EasingDirection.Out),av):Play()end local function au(
+av,aw)ar('\085\073\067\111\114\110\101\114',{CornerRadius=UDim.new(0,aw or 10)},av)end local function av
+(aw)return ar('\085\073\083\116\114\111\107\101',{Color=an.edge,Thickness=1,ApplyStrokeMode=Enum.
+ApplyStrokeMode.Border},aw)end local aw=ar('\083\099\114\101\101\110\071\117\105',{Name=
+'\065\110\111\110\072\117\098\069\110\100\108\101\115\115\070\111\114\103\101',ResetOnSpawn=false,DisplayOrder=10032,ZIndexBehavior=Enum.
+ZIndexBehavior.Sibling},ah:WaitForChild('\080\108\097\121\101\114\071\117\105'))local ax=ar('\070\114\097\109\101',{
+AnchorPoint=Vector2.new(0.5,0.5),Size=UDim2.fromScale(0.94,0.88),Position=UDim2.
+fromScale(0.5,0.5),BackgroundColor3=an.dark,ClipsDescendants=true},aw)au(ax,9)
+av(ax)ar('\085\073\071\114\097\100\105\101\110\116',{Color=ColorSequence.new(an.tile,an.dark),Rotation=90},ax)
+local ay=ar('\070\114\097\109\101',{Size=UDim2.new(0,174,1,0),BackgroundColor3=an.sidebar},ax)
+ar('\084\101\120\116\076\097\098\101\108',{Text='\065\078\079\078\072\085\066',Position=UDim2.fromOffset(17,24),Size=UDim2.
+fromOffset(145,28),BackgroundTransparency=1,TextColor3=an.text,Font=Enum.Font.
+GothamBold,TextSize=20,TextXAlignment=Enum.TextXAlignment.Left},ay)ar(
+'\084\101\120\116\076\097\098\101\108',{Text='\069\078\068\076\069\083\083\032\070\079\082\071\069\032\047\032\067\079\078\084\082\079\076',Position=UDim2.fromOffset(18,56),
+Size=UDim2.fromOffset(146,20),BackgroundTransparency=1,TextColor3=ap,Font=Enum.
+Font.Code,TextSize=9,TextXAlignment=Enum.TextXAlignment.Left},ay)ar('\084\101\120\116\076\097\098\101\108',
+{Text=ah.DisplayName,Position=UDim2.new(0,16,1,-62),Size=UDim2.new(1,-32,0,24),
 BackgroundTransparency=1,TextColor3=an.text,Font=Enum.Font.GothamMedium,TextSize
 =12,TextTruncate=Enum.TextTruncate.AtEnd,TextXAlignment=Enum.TextXAlignment.Left
 },ay)local az=ar('\070\114\097\109\101',{Size=UDim2.new(1,0,0,68),BackgroundTransparency=1,
@@ -9287,9 +9371,9 @@ or bL)aF.Text=bM warn('\091\065\110\111\110\072\117\098\032'..ab..'\093\032'..bM
 '\089\111\117\114\032\112\097\110\101\108\032\105\115\032\114\101\097\100\121')bf=true if bh()then bi:Destroy()else task.spawn(function()
 while am and bi.Parent and not bh()do task.wait(0.05)end if am and bi.Parent
 then bi:Destroy()end end)end pcall(ac.ready)if bH then task.defer(function()bG(
-bH,2)end)end end local aa='\048\046\052\050\046\049\056'local ab={[767752328]={name=
-'\083\117\112\101\114\032\080\111\119\101\114\032\084\114\097\105\110\105\110\103\032\083\105\109\117\108\097\116\111\114',version='\048\046\052\050\046\049\056',online=true,place=2202352383,
-path='\116\114\097\105\110\105\110\103\045\115\105\109\117\108\097\116\111\114\047\109\097\105\110\046\108\117\097',cache='\065\110\111\110\072\117\098\095\084\114\097\105\110\105\110\103\095\048\052\050\049\056\046\108\117\097',theme=
+bH,2)end)end end local aa='\048\046\052\050\046\049\057'local ab={[767752328]={name=
+'\083\117\112\101\114\032\080\111\119\101\114\032\084\114\097\105\110\105\110\103\032\083\105\109\117\108\097\116\111\114',version='\048\046\052\050\046\049\057',online=true,place=2202352383,
+path='\116\114\097\105\110\105\110\103\045\115\105\109\117\108\097\116\111\114\047\109\097\105\110\046\108\117\097',cache='\065\110\111\110\072\117\098\095\084\114\097\105\110\105\110\103\095\048\052\050\049\057\046\108\117\097',theme=
 '\097\109\101\116\104\121\115\116'},[10771858221]={name='\069\110\100\108\101\115\115\032\070\111\114\103\101',version='\048\046\052\050\046\056',online=true,
 place=134300430579862,places={[134300430579862]=true,[106591831833975]=true},
 path='\101\110\100\108\101\115\115\102\111\114\103\101\047\109\097\105\110\046\108\117\097',cache='\065\110\111\110\072\117\098\095\069\110\100\108\101\115\115\070\111\114\103\101\095\048\052\050\048\056\046\108\117\097',theme=
