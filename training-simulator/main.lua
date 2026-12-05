@@ -295,8 +295,76 @@ local a1={}local a2={}local a3=0 local a4={'\070\083','\066\084','\080\080','\07
 aH('\070\111\114\u{e7}\097','\083\116\114\101\110\103\116\104'),aH('\082\101\115\105\115\116\u{ea}\110\099\105\097','\084\111\117\103\104\110\101\115\115'),aH(
 '\080\115\u{ed}\113\117\105\099\111','\080\115\121\099\104\105\099'),aH('\086\101\108\111\099\105\100\097\100\101','\083\112\101\101\100'),aH('\083\097\108\116\111','\074\117\109\112')}local a6=
 {'\070\105\115\116\083\116\114\101\110\103\116\104','\066\111\100\121\084\111\117\103\104\110\101\115\115','\080\115\121\099\104\105\099\080\111\119\101\114','\077\111\118\101\109\101\110\116\083\112\101\101\100','\074\117\109\112\070\111\114\099\101'}local
-a7,a8=nil,os.clock()local a9=nil local ba=nil local bb=0 local function bc(bd,be
-)table.insert(a2,bd:Connect(be))end local function bd()if type(_G.ClientPlrData)
+a7,a8=nil,os.clock()local a9=nil local ba=nil local bb=0 local savedControls = {}
+local restoreControls = {}
+local settingsHttp = game:GetService("\072\116\116\112\083\101\114\118\105\099\101")
+local settingsPath = "\065\110\111\110\072\117\098\095\084\114\097\105\110\105\110\103\095\067\111\110\116\114\111\108\115\095" .. game:GetService("\080\108\097\121\101\114\115").LocalPlayer.UserId .. "\046\106\115\111\110"
+if type(readfile) == "\102\117\110\099\116\105\111\110" then
+    local ok, result = pcall(function()
+        return settingsHttp:JSONDecode(readfile(settingsPath))
+    end)
+    if ok and type(result) == "\116\097\098\108\101" and result.version == 1 and type(result.controls) == "\116\097\098\108\101" then
+        savedControls = result.controls
+    end
+end
+local function saveControl(key, value)
+    savedControls[key] = value
+    if type(writefile) == "\102\117\110\099\116\105\111\110" then
+        pcall(function()
+            writefile(settingsPath, settingsHttp:JSONEncode({version = 1, controls = savedControls}))
+        end)
+    end
+end
+local originalUi = aG
+aG = table.clone(originalUi)
+aG.checkbox = function(parent, text, order)
+    local button, paint = originalUi.checkbox(parent, text, order)
+    local key = "\099\104\101\099\107\098\111\120\058" .. tostring(order)
+    local firstPaint = true
+    local function persistedPaint(value)
+        paint(value)
+        if firstPaint then
+            firstPaint = false
+            if type(savedControls[key]) == "\098\111\111\108\101\097\110" and savedControls[key] ~= value then
+                restoreControls[button.Activated] = function(callback) callback() end
+            end
+        else
+            saveControl(key, value)
+        end
+    end
+    return button, persistedPaint
+end
+aG.label = function(parent, className, text, height, order)
+    local control = originalUi.label(parent, className, text, height, order)
+    if className == "\084\101\120\116\066\111\120" then
+        local key = "\110\117\109\098\101\114\058" .. tostring(order)
+        restoreControls[control.FocusLost] = function(callback)
+            local value = savedControls[key]
+            if type(value) == "\110\117\109\098\101\114" and value == value and math.abs(value) < math.huge then
+                control.Text = tostring(value)
+                callback()
+            end
+        end
+        control.FocusLost:Connect(function()
+            task.defer(function()
+                local value = tonumber(control.Text)
+                if value and value == value and math.abs(value) < math.huge then
+                    saveControl(key, value)
+                end
+            end)
+        end)
+    end
+    return control
+end
+
+local function bc(bd,be
+)table.insert(a2,bd:Connect(be))
+local restore = restoreControls[bd]
+if restore then
+restoreControls[bd]=nil
+task.defer(restore,be)
+end
+end local function bd()if type(_G.ClientPlrData)
 =='\116\097\098\108\101'then return _G.ClientPlrData end if ba and type(ba.ClientPlrData)==
 '\116\097\098\108\101'then return ba.ClientPlrData end if os.clock()<bb then return nil end bb=
 os.clock()+5 local be=aJ:FindFirstChild('\080\108\097\121\101\114\083\099\114\105\112\116\115')local bf=be and be:
