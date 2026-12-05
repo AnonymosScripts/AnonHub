@@ -93,20 +93,24 @@ TextXAlignment.Left,TextTruncate=Enum.TextTruncate.AtEnd},x)local G=r(
 '\084\101\120\116\066\117\116\116\111\110',{Text='\065',Size=UDim2.fromOffset(52,52),Position=UDim2.fromScale(
 0.02,0.7),BackgroundColor3=p,TextColor3=n.dark,TextSize=20,Font=Enum.Font.
 GothamBlack},w)u(G,16)v(G)if c.decorateLauncher then c.decorateLauncher(G)end
-local H=r('\070\114\097\109\101',{Size=UDim2.new(1,-32,0,44),Position=UDim2.fromOffset(16,72),
-BackgroundColor3=n.tile},x)u(H)local I,J={},{}local K='\070\097\114\109'local L={Farm='\070\097\114\109'
-,Cartas='\067\097\114\100\115',Combate='\067\111\109\098\097\116',Ajustes='\083\101\116\116\105\110\103\115'}local function M(N)K=N for O
-,P in pairs(I)do P.Visible=O==N t(J[O],{BackgroundColor3=O==N and p or n.tile,
-TextColor3=O==N and n.dark or n.muted})if O==N then local Q=P.Position P.
-Position=Q+UDim2.fromOffset(6,0)t(P,{Position=Q})end end end local function N(O)
-if I[O]then return I[O]end local P=r('\083\099\114\111\108\108\105\110\103\070\114\097\109\101',{Name=O,Size=UDim2.new(1,-
-32,1,-166),Position=UDim2.fromOffset(16,126),BackgroundTransparency=1,
-ScrollBarThickness=3,ScrollBarImageColor3=p,CanvasSize=UDim2.new(),
-AutomaticCanvasSize=Enum.AutomaticSize.Y,Visible=O=='\070\097\114\109'},x)r('\085\073\076\105\115\116\076\097\121\111\117\116',{
-Padding=UDim.new(0,8),SortOrder=Enum.SortOrder.LayoutOrder},P)r('\085\073\080\097\100\100\105\110\103',{
-PaddingTop=UDim.new(0,2),PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,2)}
-,P)local Q={Farm=q('\084\114\101\105\110\111\032\101\032\109\117\108\116\105\112\108\105\099\097\100\111\114\101\115','\084\114\097\105\110\105\110\103\032\097\110\100\032\109\117\108\116\105\112\108\105\101\114\115'),Cartas
-=q('\079\114\103\097\110\105\122\101\032\115\117\097\032\099\111\108\101\u{e7}\u{e3}\111\032\101\032\097\117\116\111\109\097\116\105\122\101\032\097\115\032\109\101\108\104\111\114\105\097\115\046',
+local H=r('\083\099\114\111\108\108\105\110\103\070\114\097\109\101',{CanvasSize=UDim2.new(),ScrollBarThickness=2,
+BorderSizePixel=0,ClipsDescendants=true,Size=UDim2.new(1,-32,0,44),Position=
+UDim2.fromOffset(16,72),BackgroundColor3=n.tile},x)u(H)local I,J={},{}local K=
+'\070\097\114\109'local L={Progresso='\080\114\111\103\114\101\115\115',ESP='\069\083\080',Farm='\070\097\114\109',Cartas='\067\097\114\100\115',Combate
+='\067\111\109\098\097\116',Ajustes='\083\101\116\116\105\110\103\115'}local function M(N)K=N for O,P in pairs(I)do P.
+Visible=O==N t(J[O],{BackgroundColor3=O==N and p or n.tile,TextColor3=O==N and n
+.dark or n.muted})if O==N then local Q=P.Position P.Position=Q+UDim2.fromOffset(
+6,0)t(P,{Position=Q})end end end local function N(O)if I[O]then return I[O]end
+local P=r('\083\099\114\111\108\108\105\110\103\070\114\097\109\101',{Name=O,Size=UDim2.new(1,-32,1,-166),Position=UDim2.
+fromOffset(16,126),BackgroundTransparency=1,ScrollBarThickness=3,
+ScrollBarImageColor3=p,CanvasSize=UDim2.new(),AutomaticCanvasSize=Enum.
+AutomaticSize.Y,Visible=O=='\070\097\114\109'},x)r('\085\073\076\105\115\116\076\097\121\111\117\116',{Padding=UDim.new(0,8),
+SortOrder=Enum.SortOrder.LayoutOrder},P)r('\085\073\080\097\100\100\105\110\103',{PaddingTop=UDim.new(0,2),
+PaddingBottom=UDim.new(0,12),PaddingLeft=UDim.new(0,2)},P)local Q={Progresso=q(
+'\080\114\111\103\114\101\115\115\111\044\032\112\101\114\102\105\115\032\101\032\114\101\116\111\109\097\100\097\046','\080\114\111\103\114\101\115\115\044\032\112\114\111\102\105\108\101\115\032\097\110\100\032\114\101\115\117\109\101\046'),ESP=q(
+'\070\105\108\116\114\111\115\032\118\105\115\117\097\105\115\032\101\032\097\116\097\108\104\111\115\032\109\u{f3}\118\101\105\115\046','\086\105\115\117\097\108\032\102\105\108\116\101\114\115\032\097\110\100\032\109\111\098\105\108\101\032\115\104\111\114\116\099\117\116\115\046')
+,Farm=q('\084\114\101\105\110\111\032\101\032\109\117\108\116\105\112\108\105\099\097\100\111\114\101\115','\084\114\097\105\110\105\110\103\032\097\110\100\032\109\117\108\116\105\112\108\105\101\114\115'),Cartas=q(
+'\079\114\103\097\110\105\122\101\032\115\117\097\032\099\111\108\101\u{e7}\u{e3}\111\032\101\032\097\117\116\111\109\097\116\105\122\101\032\097\115\032\109\101\108\104\111\114\105\097\115\046',
 '\077\097\110\097\103\101\032\121\111\117\114\032\099\111\108\108\101\099\116\105\111\110\032\097\110\100\032\097\117\116\111\109\097\116\101\032\117\112\103\114\097\100\101\115\046'),Combate=q(
 '\067\111\110\116\114\111\108\101\115\032\100\101\032\099\111\109\098\097\116\101\032\101\032\104\097\098\105\108\105\100\097\100\101\115\046','\067\111\109\098\097\116\032\097\110\100\032\097\098\105\108\105\116\121\032\099\111\110\116\114\111\108\115\046'),Ajustes=q(
 '\080\101\114\115\111\110\097\108\105\122\101\032\111\032\112\097\105\110\101\108\032\101\032\097\115\032\114\101\103\114\097\115\032\100\101\032\097\117\116\111\109\097\u{e7}\u{e3}\111\046',
@@ -161,40 +165,42 @@ local W=r('\085\073\083\099\097\108\101',{Scale=1},x)local function X()local Y=w
 and 0 or 174,0)z.Size=UDim2.new(1,Z.compact and 0 or-174,0,76)H.Parent=x H.
 Position=Z.compact and UDim2.new(0,12,1,-84)or UDim2.fromOffset(12,100)H.Size=Z.
 compact and UDim2.new(1,-24,0,44)or UDim2.new(0,150,1,-180)H.
-BackgroundTransparency=1 for _,aa in ipairs({'\070\097\114\109','\065\106\117\115\116\101\115'})do local ab=J[aa]
-if ab then ab.Size=Z.compact and UDim2.new(0.5,-6,0,42)or UDim2.new(1,0,0,44)ab.
-Position=Z.compact and UDim2.new((_-1)*0.5,0,0,0)or UDim2.fromOffset(0,(_-1)*52)
-ab.Text=Z.compact and(c.language=='\112\116'and aa or L[aa])or string.format(
-'\037\048\050\100\032\u{b7}\032\037\115',_,c.language=='\112\116'and aa or L[aa])ab.TextXAlignment=Z.compact
-and Enum.TextXAlignment.Center or Enum.TextXAlignment.Left end end for aa,ab in
-pairs(I)do ab.Position=UDim2.fromOffset(Z.compact and 16 or 190,88)ab.Size=UDim2
-.new(1,Z.compact and-32 or-206,1,Z.compact and-184 or-136)end F.Position=UDim2.
-new(0,Z.compact and 16 or 190,1,-34)F.Size=UDim2.new(1,Z.compact and-40 or-214,0
-,26)G.Size=UDim2.fromOffset(T.launcher,T.launcher)end s(w:
-GetPropertyChangedSignal('\065\098\115\111\108\117\116\101\083\105\122\101'),X)local aa={}local function ab(Y)O.
-label(Y,'\084\101\120\116\076\097\098\101\108',q('\084\069\076\065\032\069\032\084\079\081\085\069','\068\073\083\080\076\065\089\032\038\032\084\079\085\067\072'),32,-10)O.label(Y,
-'\084\101\120\116\076\097\098\101\108',q(
+BackgroundTransparency=1 do local _={'\070\097\114\109','\080\114\111\103\114\101\115\115\111','\069\083\080','\065\106\117\115\116\101\115'}local aa
+=#_ local ab=Z.compact local ac=108 H.ScrollingDirection=ab and Enum.
+ScrollingDirection.X or Enum.ScrollingDirection.Y H.CanvasSize=ab and UDim2.
+fromOffset(aa*(ac+8),0)or UDim2.fromOffset(0,aa*52)for ad,ae in ipairs(_)do
+local af=J[ae]if af then af.Size=ab and UDim2.fromOffset(ac,40)or UDim2.new(1,-4
+,0,44)af.Position=ab and UDim2.fromOffset((ad-1)*(ac+8),0)or UDim2.fromOffset(0,
+(ad-1)*52)af.Text=c.language=='\112\116'and ae or(L[ae]or ae)af.TextXAlignment=ab and
+Enum.TextXAlignment.Center or Enum.TextXAlignment.Left af.TextTruncate=Enum.
+TextTruncate.AtEnd end end end for aa,ab in pairs(I)do ab.Position=UDim2.
+fromOffset(Z.compact and 16 or 190,88)ab.Size=UDim2.new(1,Z.compact and-32 or-
+206,1,Z.compact and-184 or-136)end F.Position=UDim2.new(0,Z.compact and 16 or
+190,1,-34)F.Size=UDim2.new(1,Z.compact and-40 or-214,0,26)G.Size=UDim2.
+fromOffset(T.launcher,T.launcher)end s(w:GetPropertyChangedSignal('\065\098\115\111\108\117\116\101\083\105\122\101'
+),X)local aa={}local function ab(ac)O.label(ac,'\084\101\120\116\076\097\098\101\108',q('\084\069\076\065\032\069\032\084\079\081\085\069',
+'\068\073\083\080\076\065\089\032\038\032\084\079\085\067\072'),32,-10)O.label(ac,'\084\101\120\116\076\097\098\101\108',q(
 '\065\114\114\097\115\116\101\032\111\032\099\097\098\101\u{e7}\097\108\104\111\032\112\097\114\097\032\109\111\118\101\114\046\032\085\115\101\032\111\032\099\097\110\116\111\032\105\110\102\101\114\105\111\114\032\112\097\114\097\032\114\101\100\105\109\101\110\115\105\111\110\097\114\046\032\079\115\032\097\106\117\115\116\101\115\032\115\u{e3}\111\032\115\097\108\118\111\115\032\097\117\116\111\109\097\116\105\099\097\109\101\110\116\101\046'
 ,
 "\068\114\097\103\032\116\104\101\032\104\101\097\100\101\114\032\116\111\032\109\111\118\101\046\032\085\115\101\032\116\104\101\032\098\111\116\116\111\109\032\099\111\114\110\101\114\032\116\111\032\114\101\115\105\122\101\046\032\067\104\097\110\103\101\115\032\097\114\101\032\115\097\118\101\100\032\097\117\116\111\109\097\116\105\099\097\108\108\121\046"
-),64,-9)for Z,_ in ipairs({{'\115\099\097\108\101','\069\115\099\097\108\097\032\100\097\032\105\110\116\101\114\102\097\099\101','\073\110\116\101\114\102\097\099\101\032\115\099\097\108\101',5,
+),64,-9)for ad,ae in ipairs({{'\115\099\097\108\101','\069\115\099\097\108\097\032\100\097\032\105\110\116\101\114\102\097\099\101','\073\110\116\101\114\102\097\099\101\032\115\099\097\108\101',5,
 '\037'},{'\119\105\100\116\104','\076\097\114\103\117\114\097\032\100\111\032\112\097\105\110\101\108','\080\097\110\101\108\032\119\105\100\116\104',10,'\032\112\120'},{'\104\101\105\103\104\116',
 '\065\108\116\117\114\097\032\100\111\032\112\097\105\110\101\108','\080\097\110\101\108\032\104\101\105\103\104\116',10,'\032\112\120'},{'\108\097\117\110\099\104\101\114','\084\097\109\097\110\104\111\032\100\111\032\102\108\117\116\117\097\110\116\101',
-'\070\108\111\097\116\105\110\103\032\098\117\116\116\111\110\032\115\105\122\101',2,'\032\112\120'}})do local ac=_[1]local ad=r('\070\114\097\109\101',{Size=UDim2.
-new(1,-8,0,76),BackgroundColor3=n.tile,LayoutOrder=-8+Z},Y)u(ad,10)v(ad)local ae
-=O.label(ad,'\084\101\120\116\076\097\098\101\108',q(_[2],_[3]),28,0)ae.Size=UDim2.new(1,0,0,28)local af=O.
-button(ad,'\u{2212}',0)af.Size=UDim2.fromOffset(42,36)af.Position=UDim2.
-fromOffset(12,32)af.TextXAlignment=Enum.TextXAlignment.Center local ag=O.label(
-ad,'\084\101\120\116\066\111\120','',36,0)ag.Position=UDim2.fromOffset(62,32)ag.Size=UDim2.new(1,-124
-,0,36)ag.TextXAlignment=Enum.TextXAlignment.Center local ah=O.button(ad,'\043',0)ah
-.Size=UDim2.fromOffset(42,36)ah.Position=UDim2.new(1,-54,0,32)ah.TextXAlignment=
-Enum.TextXAlignment.Center local function ai()ag.Text=tostring(math.floor(T[ac])
-).._[5]end aa[#aa+1]=ai local function aj(ak)if ak and ak==ak then T[ac]=math.
-clamp(ak,U[ac][1],U[ac][2])X()V()end ai()end s(af.Activated,function()aj(T[ac]-_
-[4])end)s(ah.Activated,function()aj(T[ac]+_[4])end)s(ag.FocusLost,function()aj(
-tonumber(ag.Text:match('\091\037\100\037\046\093\043')))end)ai()end local ac=O.button(Y,q(
-'\067\101\110\116\114\097\108\105\122\097\114\032\101\032\114\101\115\116\097\117\114\097\114\032\116\097\109\097\110\104\111','\067\101\110\116\101\114\032\097\110\100\032\114\101\115\116\111\114\101\032\115\105\122\101'),-3)s(ac.Activated,
-function()T=table.clone(S)X()V()for ad,ae in ipairs(aa)do ae()end end)end local
+'\070\108\111\097\116\105\110\103\032\098\117\116\116\111\110\032\115\105\122\101',2,'\032\112\120'}})do local af=ae[1]local Y=r('\070\114\097\109\101',{Size=UDim2.
+new(1,-8,0,76),BackgroundColor3=n.tile,LayoutOrder=-8+ad},ac)u(Y,10)v(Y)local Z=
+O.label(Y,'\084\101\120\116\076\097\098\101\108',q(ae[2],ae[3]),28,0)Z.Size=UDim2.new(1,0,0,28)local _=O.
+button(Y,'\u{2212}',0)_.Size=UDim2.fromOffset(42,36)_.Position=UDim2.fromOffset(
+12,32)_.TextXAlignment=Enum.TextXAlignment.Center local ag=O.label(Y,'\084\101\120\116\066\111\120',
+'',36,0)ag.Position=UDim2.fromOffset(62,32)ag.Size=UDim2.new(1,-124,0,36)ag.
+TextXAlignment=Enum.TextXAlignment.Center local ah=O.button(Y,'\043',0)ah.Size=
+UDim2.fromOffset(42,36)ah.Position=UDim2.new(1,-54,0,32)ah.TextXAlignment=Enum.
+TextXAlignment.Center local function ai()ag.Text=tostring(math.floor(T[af]))..ae
+[5]end aa[#aa+1]=ai local function aj(ak)if ak and ak==ak then T[af]=math.clamp(
+ak,U[af][1],U[af][2])X()V()end ai()end s(_.Activated,function()aj(T[af]-ae[4])
+end)s(ah.Activated,function()aj(T[af]+ae[4])end)s(ag.FocusLost,function()aj(
+tonumber(ag.Text:match('\091\037\100\037\046\093\043')))end)ai()end local ad=O.button(ac,q(
+'\067\101\110\116\114\097\108\105\122\097\114\032\101\032\114\101\115\116\097\117\114\097\114\032\116\097\109\097\110\104\111','\067\101\110\116\101\114\032\097\110\100\032\114\101\115\116\111\114\101\032\115\105\122\101'),-3)s(ad.Activated,
+function()T=table.clone(S)X()V()for ae,af in ipairs(aa)do af()end end)end local
 ac=r('\084\101\120\116\066\117\116\116\111\110',{Text='\u{25e2}',TextSize=20,TextColor3=n.muted,
 BackgroundTransparency=1,Size=UDim2.fromOffset(30,30),Position=UDim2.new(1,-30,1
 ,-30)},x)local ad local function ae(af,ag)if af.UserInputType~=Enum.
@@ -297,22 +303,22 @@ a1={}local a2=0 local a3={'\070\083','\066\084','\080\080','\077\083','\074\070'
 '\066\111\100\121\084\111\117\103\104\110\101\115\115','\080\115\121\099\104\105\099\080\111\119\101\114','\077\111\118\101\109\101\110\116\083\112\101\101\100','\074\117\109\112\070\111\114\099\101'}local a6,a7=nil,os.
 clock()local a8=nil local a9=nil local ba=0 local bb={}local bc={}local bd,be,bf
 ,bg,bh={},{},{},{},{}local bi={}local bj=function(bj,bk)local bl,bm=bj.ui,bj.T
-local bn=bj.section(bm('\080\114\111\103\114\101\115\115\111\032\101\032\112\101\114\102\105\115','\080\114\111\103\114\101\115\115\032\038\032\112\114\111\102\105\108\101\115'))local bo=game
-:GetService('\080\108\097\121\101\114\115').LocalPlayer local bp=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local
-bq=game:GetService('\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local br,bs=true,{}local function bt(bu,bv
-)table.insert(bs,bu:Connect(bv))end local bu='\065\110\111\110\072\117\098\095\084\114\097\105\110\105\110\103\095\080\114\111\102\105\108\101\115\095'..bo.
-UserId..'\046\106\115\111\110'local bv={profiles={},mobile={},color='\067\049\065\054\070\070',npcColor='\070\070\066\056\054\067',
-filter=1,size=48,adaptive=false,npcs=false}if type(readfile)=='\102\117\110\099\116\105\111\110'then
-local bw,bx=pcall(function()return bp:JSONDecode(readfile(bu))end)if bw and
-type(bx)=='\116\097\098\108\101'then for by,bz in pairs(bv)do if type(bx[by])==type(bz)then bv[
-by]=bx[by]end end end end bv.size=math.clamp(tonumber(bv.size)or 48,32,96)bv.
-filter=math.clamp(math.floor(tonumber(bv.filter)or 1),1,3)local function bw()if
-type(writefile)~='\102\117\110\099\116\105\111\110'then return false end return pcall(function()
-writefile(bu,bp:JSONEncode(bv))end)end local bx=0 local function by(bz,bA)bx+=1
-return bl.label(bn,'\084\101\120\116\076\097\098\101\108',bz,bA or 44,bx)end local function bz(bA,bB)bx+=1
-local bC=bl.button(bn,bA,bx)bt(bC.Activated,bB)return bC end local function bA(
-bB,bC,bD)bx+=1 local bE,bF=bl.checkbox(bn,bB,bx)bF(bC)local bG=bC bt(bE.
-Activated,function()bG=not bG bF(bG)bD(bG)end)end local bB=by(bm(
+local bn=bj.section('\080\114\111\103\114\101\115\115\111')local bo=game:GetService('\080\108\097\121\101\114\115').LocalPlayer
+local bp=game:GetService('\072\116\116\112\083\101\114\118\105\099\101')local bq=game:GetService(
+'\085\115\101\114\073\110\112\117\116\083\101\114\118\105\099\101')local br,bs=true,{}local function bt(bu,bv)table.insert(bs,bu
+:Connect(bv))end local bu='\065\110\111\110\072\117\098\095\084\114\097\105\110\105\110\103\095\080\114\111\102\105\108\101\115\095'..bo.UserId..'\046\106\115\111\110'local
+bv={profiles={},mobile={},color='\067\049\065\054\070\070',npcColor='\070\070\066\056\054\067',filter=1,size=48,
+adaptive=false,npcs=false}if type(readfile)=='\102\117\110\099\116\105\111\110'then local bw,bx=pcall(
+function()return bp:JSONDecode(readfile(bu))end)if bw and type(bx)=='\116\097\098\108\101'then
+for by,bz in pairs(bv)do if type(bx[by])==type(bz)then bv[by]=bx[by]end end end
+end bv.size=math.clamp(tonumber(bv.size)or 48,32,96)bv.filter=math.clamp(math.
+floor(tonumber(bv.filter)or 1),1,3)local function bw()if type(writefile)~=
+'\102\117\110\099\116\105\111\110'then return false end return pcall(function()writefile(bu,bp:
+JSONEncode(bv))end)end local bx=0 local function by(bz,bA)bx+=1 return bl.label(
+bn,'\084\101\120\116\076\097\098\101\108',bz,bA or 44,bx)end local function bz(bA,bB)bx+=1 local bC=bl.
+button(bn,bA,bx)bt(bC.Activated,bB)return bC end local function bA(bB,bC,bD)bx+=
+1 local bE,bF=bl.checkbox(bn,bB,bx)bF(bC)local bG=bC bt(bE.Activated,function()
+bG=not bG bF(bG)bD(bG)end)end local bB=by(bm(
 '\067\111\110\102\105\103\117\114\097\u{e7}\u{f5}\101\115\032\115\097\108\118\097\115\032\110\101\115\116\101\032\100\105\115\112\111\115\105\116\105\118\111\046',
 '\083\101\116\116\105\110\103\115\032\115\097\118\101\100\032\111\110\032\116\104\105\115\032\100\101\118\105\099\101\046'))if type(writefile)~='\102\117\110\099\116\105\111\110'then bB.Text=bm(
 '\069\115\116\101\032\101\120\101\099\117\116\111\114\032\110\u{e3}\111\032\112\101\114\109\105\116\101\032\115\097\108\118\097\114\032\097\114\113\117\105\118\111\115\046',
@@ -407,70 +413,69 @@ end end end if cd then bU={part=cd,time=b_,value=cc,health=b2.Health/b2.
 MaxHealth,character=b1}bk.choose(cd,b4)end end bL.Text=bU and bm(
 '\077\101\100\105\110\100\111\032\103\097\110\104\111\032\101\032\112\101\114\100\097\032\100\101\032\118\105\100\097\032\101\109\032','\077\101\097\115\117\114\105\110\103\032\103\097\105\110\115\032\097\110\100\032\104\101\097\108\116\104\032\108\111\115\115\032\097\116\032')..bU.
 part.Name or bm('\078\101\110\104\117\109\097\032\122\111\110\097\032\108\105\098\101\114\097\100\097\032\099\097\114\114\101\103\097\100\097\046','\078\111\032\101\108\105\103\105\098\108\101\032\108\111\097\100\101\100\032\122\111\110\101\046')
-end local b_=bj.section(bm('\069\083\080\032\101\032\097\116\097\108\104\111\115','\069\083\080\032\038\032\115\104\111\114\116\099\117\116\115'))local b0=0 local
-function b1(b2,b3,b4)b0+=1 local b5,b6=bl.checkbox(b_,b2,b0)b6(b3)local b7=b3
-bt(b5.Activated,function()b7=not b7 b6(b7)b4(b7)end)end local function b2(b3,b4,
-b5)b0+=1 bl.label(b_,'\084\101\120\116\076\097\098\101\108',b3,34,b0)b0+=1 local b6=bl.label(b_,'\084\101\120\116\066\111\120',
-b4,38,b0)bt(b6.FocusLost,function()b6.Text=b5(b6.Text)bw()end)end local function
-b3(b4)b4=tostring(b4):gsub('\035',''):upper()if not b4:match('\094\037\120\037\120\037\120\037\120\037\120\037\120\036')then
-return nil end return Color3.fromRGB(tonumber(b4:sub(1,2),16),tonumber(b4:sub(3,
-4),16),tonumber(b4:sub(5,6),16))end b2(bm('\067\111\114\032\100\101\032\106\111\103\097\100\111\114\101\115\032\u{b7}\032\072\069\088',
-'\080\108\097\121\101\114\032\099\111\108\111\114\032\u{b7}\032\072\069\088'),bv.color,function(b4)if b3(b4)then bv.color=b4:gsub(
-'\035',''):upper()end return bv.color end)b2(bm('\067\111\114\032\100\101\032\078\080\067\115\032\u{b7}\032\072\069\088',
-'\078\080\067\032\099\111\108\111\114\032\u{b7}\032\072\069\088'),bv.npcColor,function(b4)if b3(b4)then bv.npcColor=b4:
-gsub('\035',''):upper()end return bv.npcColor end)local b4={bm('\084\111\100\111\115\032\111\115\032\106\111\103\097\100\111\114\101\115'
-,'\065\108\108\032\112\108\097\121\101\114\115'),bm('\069\113\117\105\112\101\032\100\105\102\101\114\101\110\116\101','\079\116\104\101\114\032\116\101\097\109\115'),bm('\065\108\118\111\032\115\101\108\101\099\105\111\110\097\100\111',
-'\083\101\108\101\099\116\101\100\032\116\097\114\103\101\116')}b0+=1 local b5=bl.button(b_,b4[bv.filter],b0)bt(b5.Activated,
-function()bv.filter=bv.filter%3+1 b5.Text=b4[bv.filter]bw()end)b1(bm(
-'\069\083\080\032\100\101\032\078\080\067\115\032\118\105\118\111\115','\076\105\118\105\110\103\032\078\080\067\032\069\083\080'),bv.npcs==true,function(b6)bv.npcs=b6 bw()
-end)b2(bm('\084\097\109\097\110\104\111\032\100\111\115\032\097\116\097\108\104\111\115\032\040\051\050\u{2013}\057\054\041','\083\104\111\114\116\099\117\116\032\115\105\122\101\032\040\051\050\u{2013}\057\054\041'),
-tostring(bv.size),function(b6)bv.size=math.clamp(tonumber(b6)or bv.size,32,96)
-return tostring(bv.size)end)local b6=Instance.new('\083\099\114\101\101\110\071\117\105')b6.Name=
-'\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\083\104\111\114\116\099\117\116\115'b6.ResetOnSpawn=false b6.IgnoreGuiInset=false b6.
-Parent=bo:WaitForChild('\080\108\097\121\101\114\071\117\105')local b7={}local b8=nil local function b9(ca,
-cb)local cc=workspace.CurrentCamera local cd=cc and cc.ViewportSize or Vector2.
-new(800,600)return Vector2.new(math.clamp(ca.X,0,math.max(0,cd.X-cb)),math.
-clamp(ca.Y,0,math.max(0,cd.Y-cb-40)))end for ca,cb in ipairs(bk.optionKeys())do
-local cc=type(bv.mobile[cb])=='\116\097\098\108\101'and bv.mobile[cb]or{}bv.mobile[cb]=cc cc.x=
-tonumber(cc.x)or 12+((ca-1)%4)*58 cc.y=tonumber(cc.y)or 120+math.floor((ca-1)/4)
-*58 local cd=bk.optionName(cb)local ce=Instance.new('\084\101\120\116\066\117\116\116\111\110')ce.Name=cb ce.
-Text=cd ce.TextWrapped=true ce.Font=Enum.Font.GothamMedium ce.TextSize=12 ce.
-TextColor3=Color3.new(1,1,1)ce.Visible=cc.visible==true ce.Parent=b6 local cf=
-Instance.new('\085\073\067\111\114\110\101\114')cf.CornerRadius=UDim.new(0,12)cf.Parent=ce local cg=
-Instance.new('\085\073\083\116\114\111\107\101')cg.Color=Color3.fromRGB(193,166,255)cg.Parent=ce b7[cb]=
-ce b1(cd..'\032\u{b7}\032'..bm('\097\116\097\108\104\111\032\110\097\032\116\101\108\097','\115\099\114\101\101\110\032\115\104\111\114\116\099\117\116'),ce.Visible,function
-(ch)cc.visible=ch ce.Visible=ch bw()end)bt(ce.InputBegan,function(ch)if ch.
-UserInputType==Enum.UserInputType.MouseButton1 or ch.UserInputType==Enum.
-UserInputType.Touch then b8={key=cb,event=ch,start=Vector2.new(ch.Position.X,ch.
-Position.Y),origin=ce.AbsolutePosition,moved=false}end end)end bt(bq.
-InputChanged,function(ca)if not b8 then return end if ca~=b8.event and ca.
-UserInputType~=Enum.UserInputType.MouseMovement then return end local cb=Vector2
-.new(ca.Position.X,ca.Position.Y)-b8.start if cb.Magnitude>8 then b8.moved=true
-end if b8.moved then local cc=b9(b8.origin+cb,bv.size)local cd=bv.mobile[b8.key]
-cd.x=cc.X cd.y=cc.Y b7[b8.key].Position=UDim2.fromOffset(cc.X,cc.Y)end end)bt(bq
-.InputEnded,function(ca)if not b8 or ca~=b8.event then return end local cb=b8.
-key if not b8.moved then bk.toggle(cb)end b8=nil bw()end)local ca={}local
-function cb()local cc=bo.Character local cd=cc and cc:GetPivot().Position for ce
-,cf in pairs(b7)do local cg=bv.mobile[ce]local ch=b9(Vector2.new(tonumber(cg.x)
-or 12,tonumber(cg.y)or 120),bv.size)cf.Size=UDim2.fromOffset(bv.size,bv.size)cf.
-Position=UDim2.fromOffset(ch.X,ch.Y)cf.BackgroundColor3=bk.options()[ce]and
-Color3.fromRGB(91,54,156)or Color3.fromRGB(26,25,36)end for ce,cf in ipairs(game
-:GetService('\080\108\097\121\101\114\115'):GetPlayers())do local cg=cf.Character local ch=cg and cg:
-FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local ci=ch and ch:FindFirstChild(
-'\065\110\111\110\072\117\098\080\108\097\121\101\114\069\083\080')local cj=cg and cg:FindFirstChild('\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\069\083\080')local
-ck=bv.filter==1 or bv.filter==2 and(cf.Team==nil or cf.Team~=bo.Team)or bv.
-filter==3 and cf==bk.target()if ci then ci.Enabled=ck local cl=ci:
-FindFirstChild('\084\101\120\116\067\111\108\117\109\110')if cl then cl.Title.TextColor3=b3(bv.color)or Color3
-.new(1,1,1)end end if cj then cj.OutlineColor=b3(bv.color)or Color3.new(1,1,1)cj
-.Enabled=ck and cd~=nil and ch~=nil and(ch.Position-cd).Magnitude<=bk.
-espDistance()end end local ce=workspace:FindFirstChild('\077\111\110\115\116\101\114\115')for cf,cg in
-ipairs(bv.npcs and ce and ce:GetChildren()or{})do local ch=cg:
-FindFirstChildOfClass('\072\117\109\097\110\111\105\100')local ci=cg:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')
-if ch and ch.Health>0 and ci and cd and(ci.Position-cd).Magnitude<=bk.
-espDistance()and not ca[cg]then local cj=Instance.new('\066\105\108\108\098\111\097\114\100\071\117\105')cj.Name=
-'\065\110\111\110\072\117\098\078\112\099\068\101\116\097\105\108\115'cj.Adornee=ci cj.AlwaysOnTop=true cj.StudsOffsetWorldSpace=
-Vector3.new(0,4,0)cj.Size=UDim2.fromOffset(230,48)local ck=Instance.new(
-'\084\101\120\116\076\097\098\101\108')ck.Name='\067\097\112\116\105\111\110'ck.Size=UDim2.fromScale(1,1)ck.
+end local b_=bj.section('\069\083\080')local b0=0 local function b1(b2,b3,b4)b0+=1 local
+b5,b6=bl.checkbox(b_,b2,b0)b6(b3)local b7=b3 bt(b5.Activated,function()b7=not b7
+b6(b7)b4(b7)end)end local function b2(b3,b4,b5)b0+=1 bl.label(b_,'\084\101\120\116\076\097\098\101\108',b3,
+34,b0)b0+=1 local b6=bl.label(b_,'\084\101\120\116\066\111\120',b4,38,b0)bt(b6.FocusLost,function()b6
+.Text=b5(b6.Text)bw()end)end local function b3(b4)b4=tostring(b4):gsub('\035',''):
+upper()if not b4:match('\094\037\120\037\120\037\120\037\120\037\120\037\120\036')then return nil end return Color3.
+fromRGB(tonumber(b4:sub(1,2),16),tonumber(b4:sub(3,4),16),tonumber(b4:sub(5,6),
+16))end b2(bm('\067\111\114\032\100\101\032\106\111\103\097\100\111\114\101\115\032\u{b7}\032\072\069\088','\080\108\097\121\101\114\032\099\111\108\111\114\032\u{b7}\032\072\069\088'),bv.color,
+function(b4)if b3(b4)then bv.color=b4:gsub('\035',''):upper()end return bv.color
+end)b2(bm('\067\111\114\032\100\101\032\078\080\067\115\032\u{b7}\032\072\069\088','\078\080\067\032\099\111\108\111\114\032\u{b7}\032\072\069\088'),bv.npcColor,function(
+b4)if b3(b4)then bv.npcColor=b4:gsub('\035',''):upper()end return bv.npcColor end)
+local b4={bm('\084\111\100\111\115\032\111\115\032\106\111\103\097\100\111\114\101\115','\065\108\108\032\112\108\097\121\101\114\115'),bm('\069\113\117\105\112\101\032\100\105\102\101\114\101\110\116\101',
+'\079\116\104\101\114\032\116\101\097\109\115'),bm('\065\108\118\111\032\115\101\108\101\099\105\111\110\097\100\111','\083\101\108\101\099\116\101\100\032\116\097\114\103\101\116')}b0+=1 local b5=bl.
+button(b_,b4[bv.filter],b0)bt(b5.Activated,function()bv.filter=bv.filter%3+1 b5.
+Text=b4[bv.filter]bw()end)b1(bm('\069\083\080\032\100\101\032\078\080\067\115\032\118\105\118\111\115','\076\105\118\105\110\103\032\078\080\067\032\069\083\080'),bv.npcs==
+true,function(b6)bv.npcs=b6 bw()end)b2(bm('\084\097\109\097\110\104\111\032\100\111\115\032\097\116\097\108\104\111\115\032\040\051\050\u{2013}\057\054\041',
+'\083\104\111\114\116\099\117\116\032\115\105\122\101\032\040\051\050\u{2013}\057\054\041'),tostring(bv.size),function(b6)bv.size=math.
+clamp(tonumber(b6)or bv.size,32,96)return tostring(bv.size)end)local b6=Instance
+.new('\083\099\114\101\101\110\071\117\105')b6.Name='\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\083\104\111\114\116\099\117\116\115'b6.ResetOnSpawn=false b6.
+IgnoreGuiInset=false b6.Parent=bo:WaitForChild('\080\108\097\121\101\114\071\117\105')local b7={}local b8=
+nil local function b9(ca,cb)local cc=workspace.CurrentCamera local cd=cc and cc.
+ViewportSize or Vector2.new(800,600)return Vector2.new(math.clamp(ca.X,0,math.
+max(0,cd.X-cb)),math.clamp(ca.Y,0,math.max(0,cd.Y-cb-40)))end for ca,cb in
+ipairs(bk.optionKeys())do local cc=type(bv.mobile[cb])=='\116\097\098\108\101'and bv.mobile[cb]
+or{}bv.mobile[cb]=cc cc.x=tonumber(cc.x)or 12+((ca-1)%4)*58 cc.y=tonumber(cc.y)
+or 120+math.floor((ca-1)/4)*58 local cd=bk.optionName(cb)local ce=Instance.new(
+'\084\101\120\116\066\117\116\116\111\110')ce.Name=cb ce.Text=cd ce.TextWrapped=true ce.Font=Enum.Font.
+GothamMedium ce.TextSize=12 ce.TextColor3=Color3.new(1,1,1)ce.Visible=cc.visible
+==true ce.Parent=b6 local cf=Instance.new('\085\073\067\111\114\110\101\114')cf.CornerRadius=UDim.new(0,
+12)cf.Parent=ce local cg=Instance.new('\085\073\083\116\114\111\107\101')cg.Color=Color3.fromRGB(193,166
+,255)cg.Parent=ce b7[cb]=ce b1(cd..'\032\u{b7}\032'..bm('\097\116\097\108\104\111\032\110\097\032\116\101\108\097',
+'\115\099\114\101\101\110\032\115\104\111\114\116\099\117\116'),ce.Visible,function(ch)cc.visible=ch ce.Visible=ch bw()end)
+bt(ce.InputBegan,function(ch)if ch.UserInputType==Enum.UserInputType.
+MouseButton1 or ch.UserInputType==Enum.UserInputType.Touch then b8={key=cb,event
+=ch,start=Vector2.new(ch.Position.X,ch.Position.Y),origin=ce.AbsolutePosition,
+moved=false}end end)end bt(bq.InputChanged,function(ca)if not b8 then return end
+if ca~=b8.event and ca.UserInputType~=Enum.UserInputType.MouseMovement then
+return end local cb=Vector2.new(ca.Position.X,ca.Position.Y)-b8.start if cb.
+Magnitude>8 then b8.moved=true end if b8.moved then local cc=b9(b8.origin+cb,bv.
+size)local cd=bv.mobile[b8.key]cd.x=cc.X cd.y=cc.Y b7[b8.key].Position=UDim2.
+fromOffset(cc.X,cc.Y)end end)bt(bq.InputEnded,function(ca)if not b8 or ca~=b8.
+event then return end local cb=b8.key if not b8.moved then bk.toggle(cb)end b8=
+nil bw()end)local ca={}local function cb()local cc=bo.Character local cd=cc and
+cc:GetPivot().Position for ce,cf in pairs(b7)do local cg=bv.mobile[ce]local ch=
+b9(Vector2.new(tonumber(cg.x)or 12,tonumber(cg.y)or 120),bv.size)cf.Size=UDim2.
+fromOffset(bv.size,bv.size)cf.Position=UDim2.fromOffset(ch.X,ch.Y)cf.
+BackgroundColor3=bk.options()[ce]and Color3.fromRGB(91,54,156)or Color3.fromRGB(
+26,25,36)end for ce,cf in ipairs(game:GetService('\080\108\097\121\101\114\115'):GetPlayers())do
+local cg=cf.Character local ch=cg and cg:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')local
+ci=ch and ch:FindFirstChild('\065\110\111\110\072\117\098\080\108\097\121\101\114\069\083\080')local cj=cg and cg:
+FindFirstChild('\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\069\083\080')local ck=bv.filter==1 or bv.filter==2 and(cf
+.Team==nil or cf.Team~=bo.Team)or bv.filter==3 and cf==bk.target()if ci then ci.
+Enabled=ck local cl=ci:FindFirstChild('\084\101\120\116\067\111\108\117\109\110')if cl then cl.Title.
+TextColor3=b3(bv.color)or Color3.new(1,1,1)end end if cj then cj.OutlineColor=
+b3(bv.color)or Color3.new(1,1,1)cj.Enabled=ck and cd~=nil and ch~=nil and(ch.
+Position-cd).Magnitude<=bk.espDistance()end end local ce=workspace:
+FindFirstChild('\077\111\110\115\116\101\114\115')for cf,cg in ipairs(bv.npcs and ce and ce:GetChildren(
+)or{})do local ch=cg:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')local ci=cg:
+FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if ch and ch.Health>0 and ci and cd and(ci.
+Position-cd).Magnitude<=bk.espDistance()and not ca[cg]then local cj=Instance.
+new('\066\105\108\108\098\111\097\114\100\071\117\105')cj.Name='\065\110\111\110\072\117\098\078\112\099\068\101\116\097\105\108\115'cj.Adornee=ci cj.AlwaysOnTop=true
+cj.StudsOffsetWorldSpace=Vector3.new(0,4,0)cj.Size=UDim2.fromOffset(230,48)local
+ck=Instance.new('\084\101\120\116\076\097\098\101\108')ck.Name='\067\097\112\116\105\111\110'ck.Size=UDim2.fromScale(1,1)ck.
 BackgroundTransparency=1 ck.TextStrokeTransparency=0.2 ck.Font=Enum.Font.
 GothamMedium ck.Parent=cj cj.Parent=ci ca[cg]=cj end end for cf,cg in pairs(ca)
 do local ch=cf:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')local ci=cf:FindFirstChild(
