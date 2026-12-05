@@ -290,7 +290,7 @@ FindFirstChild('\082\101\109\111\116\101\069\118\101\110\116')local aM=true loca
 npcs=false,aim=false,patrol=false,alerts=false,dodge=false,recovery=false,avoid=
 false,rewards=false,bring=false,bp=false,sp=false}local aO=false local aP=nil
 local aQ=nil local aR=nil local aS=20 local aT=85 local aU=50 local aV=0 local
-aW=0 local aX={}local aY=1 local aZ=true local a_=true local a0=13 local a1=0
+aW=0 local aX={}local aY=1 local aZ=true local a0=13 local a1=0
 local a2={}local a3={}local a4=0 local a5={'\070\083','\066\084','\080\080','\077\083','\074\070'}local a6={
 aI('\070\111\114\u{e7}\097','\083\116\114\101\110\103\116\104'),aI('\082\101\115\105\115\116\u{ea}\110\099\105\097','\084\111\117\103\104\110\101\115\115'),aI(
 '\080\115\u{ed}\113\117\105\099\111','\080\115\121\099\104\105\099'),aI('\086\101\108\111\099\105\100\097\100\101','\083\112\101\101\100'),aI('\083\097\108\116\111','\074\117\109\112')}local a7=
@@ -343,9 +343,7 @@ function(bp)aV=bp end)bo('\073\110\116\101\114\118\097\108\111\032\100\101\032\1
 '\084\097\109\097\110\104\111\032\100\111\032\116\101\120\116\111\032\069\083\080','\069\083\080\032\116\101\120\116\032\115\105\122\101',13,10,24,61,function(bp)a0=bp end)local
 bp=aH.button(aJ,aI('\082\097\110\107\032\110\111\032\069\083\080\058\032\079\078','\069\083\080\032\114\097\110\107\058\032\079\078'),63)bd(bp.Activated,function
 ()aZ=not aZ bp.Text=aI('\082\097\110\107\032\110\111\032\069\083\080\058\032','\069\083\080\032\114\097\110\107\058\032')..(aZ and'\079\078'or'\079\070\070')end)
-local bq=aH.button(aJ,aI('\080\111\100\101\114\032\110\111\032\069\083\080\058\032\079\078','\069\083\080\032\112\111\119\101\114\058\032\079\078'),64)bd(bq.Activated,
-function()a_=not a_ bq.Text=aI('\080\111\100\101\114\032\110\111\032\069\083\080\058\032','\069\083\080\032\112\111\119\101\114\058\032')..(a_ and'\079\078'or
-'\079\070\070')end)bo('\068\105\115\116\u{e2}\110\099\105\097\032\109\u{e1}\120\105\109\097\032\100\111\032\069\083\080','\077\097\120\105\109\117\109\032\069\083\080\032\100\105\115\116\097\110\099\101',1500,50,
+bo('\068\105\115\116\u{e2}\110\099\105\097\032\109\u{e1}\120\105\109\097\032\100\111\032\069\083\080','\077\097\120\105\109\117\109\032\069\083\080\032\100\105\115\116\097\110\099\101',1500,50,
 10000,57,function(br)bn=br end)local br=aH.button(aJ,aI(
 '\083\097\108\118\097\114\032\108\111\099\097\108\032\100\101\032\114\101\099\117\112\101\114\097\u{e7}\u{e3}\111','\083\097\118\101\032\114\101\099\111\118\101\114\121\032\108\111\099\097\116\105\111\110'),50)bd(br.
 Activated,function()local bs=aK.Character if bs then aP=bs:GetPivot()aQ=bs bf.
@@ -628,31 +626,94 @@ and cE and cE.Health>0 and not b7[cD]then local cF=Instance.new('\072\105\103\10
 Name='\065\110\111\110\072\117\098\084\114\097\105\110\105\110\103\069\083\080'cF.FillColor=Color3.fromRGB(150,110,255)cF.
 FillTransparency=1 cF.OutlineTransparency=0.1 cF.Adornee=cD cF.Parent=cD local
 cG=cD:FindFirstChild('\072\117\109\097\110\111\105\100\082\111\111\116\080\097\114\116')if cG then local cH=Instance.new(
-'\066\105\108\108\098\111\097\114\100\071\117\105')cH.Name='\073\110\102\111'cH.Adornee=cG cH.StudsOffsetWorldSpace=Vector3.new(
-0,4,0)cH.Size=UDim2.fromOffset(270,90)cH.AlwaysOnTop=true local cI=Instance.new(
-'\084\101\120\116\076\097\098\101\108')cI.Name='\067\097\112\116\105\111\110'cI.Size=UDim2.new(1,-60,1,0)cI.Position=UDim2.
-fromOffset(60,0)cI.TextXAlignment=Enum.TextXAlignment.Left cI.TextTruncate=Enum.
-TextTruncate.AtEnd cI.BackgroundColor3=Color3.fromRGB(20,18,32)cI.
-BackgroundTransparency=1 cI.TextColor3=Color3.fromRGB(225,210,255)cI.TextSize=13
-cI.Font=Enum.Font.GothamMedium cI.TextStrokeTransparency=0.1 cI.Parent=cH cH:
+'\066\105\108\108\098\111\097\114\100\071\117\105')
+cH.Name = "\065\110\111\110\072\117\098\080\108\097\121\101\114\069\083\080"
+cH.Adornee = cG
+cH.StudsOffsetWorldSpace = Vector3.new(0, 6.5, 0)
+cH.Size = UDim2.fromOffset(236, 64)
+cH.AlwaysOnTop = true
+cH.LightInfluence = 0
+
+do
+    local avatar = Instance.new("\073\109\097\103\101\076\097\098\101\108")
+    avatar.Name = "\065\118\097\116\097\114"
+    avatar.BackgroundTransparency = 1
+    avatar.Size = UDim2.fromOffset(40, 40)
+    avatar.AnchorPoint = Vector2.new(0, 0.5)
+    avatar.Position = UDim2.new(0, 3, 0.5, 0)
+    avatar.Parent = cH
+
+    local corner = Instance.new("\085\073\067\111\114\110\101\114")
+    corner.CornerRadius = UDim.new(1, 0)
+    corner.Parent = avatar
+
+    local ring = Instance.new("\085\073\083\116\114\111\107\101")
+    ring.Color = Color3.fromRGB(191, 168, 255)
+    ring.Transparency = 0.25
+    ring.Parent = avatar
+    bE(avatar, cC.UserId)
+
+    local textColumn = Instance.new("\070\114\097\109\101")
+    textColumn.Name = "\084\101\120\116\067\111\108\117\109\110"
+    textColumn.BackgroundTransparency = 1
+    textColumn.AnchorPoint = Vector2.new(0, 0.5)
+    textColumn.Position = UDim2.new(0, 54, 0.5, 0)
+    textColumn.Size = UDim2.new(1, -57, 0, 0)
+    textColumn.AutomaticSize = Enum.AutomaticSize.Y
+    textColumn.Parent = cH
+
+    local stack = Instance.new("\085\073\076\105\115\116\076\097\121\111\117\116")
+    stack.SortOrder = Enum.SortOrder.LayoutOrder
+    stack.Padding = UDim.new(0, 2)
+    stack.Parent = textColumn
+
+    for order, name in ipairs({"\084\105\116\108\101", "\068\101\116\097\105\108\115", "\082\097\110\107"}) do
+        local label = Instance.new("\084\101\120\116\076\097\098\101\108")
+        label.Name = name
+        label.BackgroundTransparency = 1
+        label.LayoutOrder = order
+        label.Size = UDim2.new(1, 0, 0, 18)
+        label.Font = order == 1 and Enum.Font.GothamBold or Enum.Font.GothamMedium
+        label.TextColor3 = order == 3 and Color3.fromRGB(217, 193, 255)
+            or Color3.fromRGB(245, 245, 255)
+        label.TextStrokeColor3 = Color3.fromRGB(12, 9, 22)
+        label.TextStrokeTransparency = 0.18
+        label.TextXAlignment = Enum.TextXAlignment.Left
+        label.TextTruncate = Enum.TextTruncate.AtEnd
+        label.Text = order == 1 and cC.DisplayName or ""
+        label.Visible = order == 1
+        label.Parent = textColumn
+    end
+end
+cH:
 SetAttribute('\080\108\097\121\101\114\078\097\109\101',cC.DisplayName)cH:SetAttribute('\085\115\101\114\073\100',cC.UserId)cH.
 Parent=cG local cJ=Instance.new('\079\098\106\101\099\116\086\097\108\117\101')cJ.Name='\073\110\102\111\082\101\102'cJ.Value=cH cJ.
-Parent=cF local cK=Instance.new('\073\109\097\103\101\076\097\098\101\108')cK.Name='\065\118\097\116\097\114'cK.
-BackgroundTransparency=1 cK.Size=UDim2.fromOffset(52,52)cK.Position=UDim2.new(0,
-0,0.5,-26)cK.Parent=cH local cL=Instance.new('\085\073\067\111\114\110\101\114')cL.CornerRadius=UDim.
-new(1,0)cL.Parent=cK bE(cK,cC.UserId)end b7[cD]=cF end end for cB,cC in pairs(b7
+Parent=cF end b7[cD]=cF end end for cB,cC in pairs(b7
 )do local cD=cB:FindFirstChildOfClass('\072\117\109\097\110\111\105\100')if not cB.Parent or not cD or
 cD.Health<=0 then local cE=cC:FindFirstChild('\073\110\102\111\082\101\102')if cE and cE.Value then
 cE.Value:Destroy()end cC:Destroy()b7[cB]=nil elseif cA then local cE=(cB:
 GetPivot().Position-cA:GetPivot().Position).Magnitude cC.Enabled=cE<=bn local cF
 =cC:FindFirstChild('\073\110\102\111\082\101\102')local cG=cF and cF.Value if cG then cG.MaxDistance=
 bn local cH=game:GetService('\080\108\097\121\101\114\115'):GetPlayerByUserId(cG:GetAttribute(
-'\085\115\101\114\073\100'))local cI=tostring(cG:GetAttribute('\080\108\097\121\101\114\078\097\109\101'))..'\032\u{b7}\032'..math.
-floor(cE)..'\032\115\116\117\100\115\n'..math.ceil(cD.Health)..'\032\047\032'..math.ceil(cD.MaxHealth)..
-'\032\072\080'if cH and aZ then cI..='\n\082\097\110\107\058\032'..cr(cH,{'\082\097\110\107','\067\108\097\115\115'})end if cH and a_
-then cI..='\n'..aI('\080\111\100\101\114\058\032','\080\111\119\101\114\058\032')..cr(cH,{'\084\111\116\097\108\080\111\119\101\114','\084\111\116\097\108\032\080\111\119\101\114',
-'\070\105\115\116\083\116\114\101\110\103\116\104','\083\116\114\101\110\103\116\104'})end cG.Caption.Text=cI cG.Caption.TextSize=a0 cG.Size
-=UDim2.fromOffset(270,math.max(70,a0*4+14))end end end else cq()end task.wait(
+'\085\115\101\114\073\100'))
+local textColumn = cG.TextColumn
+local rankName = cH and aZ and cr(cH, {"\082\097\110\107", "\067\108\097\115\115"}) or ""
+local hasRank = rankName ~= "" and rankName ~= "\226\128\148"
+local rowHeight = a0 + 4
+textColumn.Title.TextSize = a0 + 2
+textColumn.Title.Size = UDim2.new(1, 0, 0, rowHeight + 2)
+textColumn.Details.Text = string.format("\037\100\032\115\116\117\100\115\032\032\194\183\032\032\037\100\032\047\032\037\100\032\072\080",
+    math.floor(cE), math.ceil(cD.Health), math.ceil(cD.MaxHealth))
+textColumn.Details.TextSize = a0
+textColumn.Details.Size = UDim2.new(1, 0, 0, rowHeight)
+textColumn.Details.Visible = true
+textColumn.Rank.Text = hasRank and rankName or ""
+textColumn.Rank.TextSize = a0
+textColumn.Rank.Size = UDim2.new(1, 0, 0, rowHeight)
+textColumn.Rank.Visible = hasRank
+cG.Size = UDim2.fromOffset(math.max(236, a0 * 12 + 54),
+    math.max(48, rowHeight * (hasRank and 3 or 2) + (hasRank and 6 or 4)))
+end end end else cq()end task.wait(
 0.5)end end)aG.quick(bl)aG.attach(function()aM=false bs=false if bt then pcall(
 task.cancel,bt)bt=nil end cq()cs()bX()for cA,cB in ipairs(a3)do cB:Disconnect()
 end end)local function cA(cB)if aL and aL:IsA('\082\101\109\111\116\101\069\118\101\110\116')then aL:FireServer(
